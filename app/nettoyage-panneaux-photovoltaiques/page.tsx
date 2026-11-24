@@ -46,7 +46,8 @@ const jsonLdService = {
   },
 };
 
-const devisUrl = "/devis?service=solaire&utm_source=organic&utm_medium=lp&utm_campaign=pv-b2b";
+// Lien interne : pas d’UTM (ils écraseraient la vraie source de la visite dans GA4), seulement « from ».
+const devisUrl = "/devis?service=solaire&from=lp-pv-b2b";
 
 const faqs = [
   {
@@ -93,6 +94,8 @@ export default function NettoyagePanneauxPhotovoltaiques() {
             alt="Avant après nettoyage panneaux solaires"
             fill
             priority
+            sizes="100vw"
+            quality={60}
             className="object-cover"
           />
         </div>
@@ -177,7 +180,7 @@ export default function NettoyagePanneauxPhotovoltaiques() {
           <div className="grid md:grid-cols-3 gap-6">
             <div className="border border-slate-200 rounded-2xl overflow-hidden">
               <div className="relative h-48 bg-slate-100">
-                <Image src="/images/Dji matrice.jpg" alt="Drone professionnel DJI Matrice" fill className="object-cover" />
+                <Image src="/images/Dji matrice.jpg" alt="Drone professionnel DJI Matrice" fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
               </div>
               <div className="p-6">
                 <h3 className="text-xl font-black text-slate-900 mb-2">🚁 Drone pour les hauteurs</h3>
@@ -189,7 +192,7 @@ export default function NettoyagePanneauxPhotovoltaiques() {
 
             <div className="border border-slate-200 rounded-2xl overflow-hidden">
               <div className="relative h-48 bg-slate-100">
-                <Image src="/images/robot-centrale-sol.jpg" alt="Robot Ellipsys nettoyage panneaux solaires" fill className="object-cover" />
+                <Image src="/images/robot-centrale-sol.jpg" alt="Robot Ellipsys nettoyage panneaux solaires" fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
               </div>
               <div className="p-6">
                 <h3 className="text-xl font-black text-slate-900 mb-2">🤖 Robot pour les surfaces</h3>
@@ -201,7 +204,7 @@ export default function NettoyagePanneauxPhotovoltaiques() {
 
             <div className="border border-slate-200 rounded-2xl overflow-hidden">
               <div className="relative h-48 bg-slate-100">
-                <Image src="/images/apres solaire.webp" alt="Panneaux photovoltaïques nettoyés, rendement restauré" fill className="object-cover" />
+                <Image src="/images/apres solaire.webp" alt="Panneaux photovoltaïques nettoyés, rendement restauré" fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
               </div>
               <div className="p-6">
                 <h3 className="text-xl font-black text-slate-900 mb-2">🛡️ Garanties préservées</h3>

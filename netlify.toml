@@ -10,3 +10,10 @@
 
 [[plugins]]
   package = "@netlify/plugin-nextjs"
+
+# Images de /public : cache navigateur et CDN d'une semaine, revalidées en arrière-plan.
+# (Pas « immutable » : un fichier remplacé sous le même nom doit être repris sous 7 jours.)
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800, stale-while-revalidate=86400"

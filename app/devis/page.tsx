@@ -100,6 +100,7 @@ export default function DevisPage() {
         utm_source: params.get("utm_source") ?? undefined,
         utm_medium: params.get("utm_medium") ?? undefined,
         utm_campaign: params.get("utm_campaign") ?? undefined,
+        from: params.get("from") ?? undefined,
       });
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps

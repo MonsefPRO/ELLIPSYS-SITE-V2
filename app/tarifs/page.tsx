@@ -24,7 +24,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://ellipsys-solutions.com/tarifs" },
 };
 
-const devisUrl = "/devis?utm_source=organic&utm_medium=tarifs&utm_campaign=seo-prix";
+// Lien interne : pas d’UTM (ils écraseraient la vraie source de la visite dans GA4), seulement « from ».
+const devisUrl = "/devis?from=tarifs";
 
 const facteurs = [
   {
