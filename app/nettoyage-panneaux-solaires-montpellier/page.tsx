@@ -72,7 +72,7 @@ export default function Page() {
         },
         {
           label: "Centrale au sol",
-          prix: "contrat €/MWc/an",
+          prix: "sur devis",
           note: "1 à 4 passages par an selon l'exposition. Audit de soiling offert.",
         },
       ]}

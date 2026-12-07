@@ -518,11 +518,11 @@ export const translations = {
         pricingTitle: 'Tarifs indicatifs',
         pricing1: {
           label: 'Toiture < 100m²',
-          price: 'Dès 6€/m²'
+          price: 'Sur devis'
         },
         pricing2: {
           label: 'Toiture 100-200m²',
-          price: 'Dès 5€/m²'
+          price: 'Sur devis'
         },
         pricing3: {
           label: 'Toiture > 200m²',
@@ -1364,11 +1364,11 @@ export const translations = {
         pricingTitle: 'Indicative Rates',
         pricing1: {
           label: 'Roof < 100m²',
-          price: 'From €6/m²'
+          price: 'On quote'
         },
         pricing2: {
           label: 'Roof 100-200m²',
-          price: 'From €5/m²'
+          price: 'On quote'
         },
         pricing3: {
           label: 'Roof > 200m²',

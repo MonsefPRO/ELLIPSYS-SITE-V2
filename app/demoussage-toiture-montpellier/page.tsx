@@ -61,12 +61,12 @@ export default function Page() {
       prix={[
         {
           label: "Maison individuelle",
-          prix: "à partir de 12 €/m²",
+          prix: "sur devis",
           note: "Démoussage seul, toiture accessible, selon l'état d'encrassement et la pente.",
         },
         {
           label: "Démoussage + hydrofuge",
-          prix: "à partir de 18 €/m²",
+          prix: "sur devis",
           note: "Traitement complet avec protection longue durée. Le plus demandé.",
         },
         {

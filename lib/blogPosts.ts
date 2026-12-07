@@ -1578,13 +1578,7 @@ export const blogPosts: BlogPost[] = [
 <p>Lors de notre intervention sur une toiture en tuiles canal à Aimargues, le propriétaire avait une surface fortement encrassée depuis plusieurs années. En une seule journée d'intervention, sans aucune haute pression, le résultat était spectaculaire. Notre cliente Nathalie Gombart témoigne : <em>"Démoussage de ma toiture, elle est comme neuve !! Un personnel de qualité, compétent et agréable."</em></p>
 
 <h2>Combien coûte un démoussage de toiture professionnel en 2026 ?</h2>
-<p>Les tarifs varient selon la surface et l'accessibilité, mais à titre indicatif :</p>
-<ul>
-  <li><strong>Petite toiture (50-100 m²)</strong> : 300 à 600 €</li>
-  <li><strong>Toiture moyenne (100-200 m²)</strong> : 500 à 900 €</li>
-  <li><strong>Grande toiture (200 m² et +)</strong> : sur devis</li>
-</ul>
-<p>Ces tarifs incluent le produit biocide, l'application, la main-d'œuvre et les déplacements en Occitanie et PACA. À mettre en perspective avec le coût d'une tuile fissurée ou d'une infiltration : facilement 2 000 à 10 000 €.</p>
+<p>Le prix dépend de la surface, de la pente, de l'état de la toiture et du choix démoussage seul ou avec hydrofuge. Nous ne publions pas de grille : chaque toiture est chiffrée sur <a href="/devis">devis gratuit</a>, sous 24 h. Pour vous faire une idée des prix pratiqués sur le marché, voyez notre page <a href="/prix-demoussage-toiture-drone">prix du démoussage par drone</a>. À mettre en perspective avec le coût d'une tuile fissurée ou d'une infiltration : facilement 2 000 à 10 000 €.</p>
 
 <h2>Questions fréquentes</h2>
 <h3>Peut-on démousser une toiture au nettoyeur haute pression ?</h3>
@@ -1676,8 +1670,8 @@ export const blogPosts: BlogPost[] = [
   <li>Production annuelle nominale : ~55 000 kWh</li>
   <li>Perte moyenne sans nettoyage annuel : ~10 % soit 5 500 kWh</li>
   <li>Manque à gagner : 5 500 × 0,12 € = <strong>660 €/an</strong></li>
-  <li>Coût d'un nettoyage professionnel 50 kWc : ~350 à 500 €</li>
-  <li><strong>ROI du nettoyage : positif dès la première année</strong></li>
+  <li>Coût d'un nettoyage professionnel : sur <a href="/devis">devis gratuit</a>, à comparer à ce manque à gagner</li>
+  <li><strong>Le nettoyage est rentable dès que son coût reste inférieur à la production récupérée</strong></li>
 </ul>
 
 <h2>Questions fréquentes</h2>
@@ -1748,7 +1742,7 @@ export const blogPosts: BlogPost[] = [
   <li><strong>Avantages</strong> : Zéro emprise au sol, zéro risque humain en hauteur, déployable en 30 minutes, opérationnel jusqu'à 60 km/h de vent, aucune perturbation de l'activité du site</li>
   <li><strong>Inconvénients</strong> : Nécessite une zone de décollage de 5 m², réglementé (scénario STS, plan de vol), non adapté aux façades en surplomb extrême</li>
   <li><strong>Délai total pour 2 façades de 500 m²</strong> : 1 à 2 jours</li>
-  <li><strong>Budget indicatif</strong> : 2 000 à 5 000 €</li>
+  <li><strong>Budget</strong> : sur <a href="/devis">devis gratuit</a>, sans location d'échafaudage ni de nacelle à ajouter</li>
 </ul>
 
 <h2>Le drone Chronos : comment ça fonctionne ?</h2>
@@ -1851,11 +1845,7 @@ export const blogPosts: BlogPost[] = [
 <p>Après isolation ou remplacement des menuiseries, une seconde thermographie permet de vérifier l'efficacité des travaux et de documenter la progression vers les objectifs du Décret.</p>
 
 <h2>Tarifs et délais</h2>
-<ul>
-  <li><strong>Bâtiment &lt; 1 000 m² de façade</strong> : à partir de 800 € (rapport inclus)</li>
-  <li><strong>Bâtiment 1 000 à 5 000 m² de façade</strong> : 1 200 à 3 000 €</li>
-  <li><strong>Parc immobilier multi-sites</strong> : tarif dégressif sur devis</li>
-</ul>
+<p>Chaque mission est chiffrée sur <a href="/devis">devis gratuit</a>, selon la surface de façade et le nombre de bâtiments. Le rapport est toujours inclus.</p>
 <p>Délai de rendu du rapport : <strong>5 jours ouvrés</strong> après l'intervention.</p>
 
 <h2>Questions fréquentes</h2>
@@ -1925,12 +1915,8 @@ export const blogPosts: BlogPost[] = [
   <li><strong>Confirmation de neutralisation</strong> : contrôle visuel 24h après si nécessaire</li>
 </ol>
 
-<h2>Tarifs indicatifs (2026)</h2>
-<ul>
-  <li><strong>Nid accessible (&lt; 6 m de hauteur)</strong> : 80 à 150 €</li>
-  <li><strong>Nid en hauteur (6 à 15 m)</strong> : 150 à 250 €</li>
-  <li><strong>Nid difficile d'accès (&gt; 15 m ou localisation complexe)</strong> : sur devis</li>
-</ul>
+<h2>Tarifs</h2>
+<p>Chaque intervention est chiffrée sur <a href="/devis">devis gratuit</a>, selon la hauteur et l'accès au nid.</p>
 <p>Intervention disponible en Occitanie (Hérault, Gard, Aveyron, Pyrénées-Orientales...) et PACA. <strong>Délai d'intervention : moins de 48h en saison.</strong></p>
 
 <h2>Ne pas attendre : les nids grossissent exponentiellement</h2>
