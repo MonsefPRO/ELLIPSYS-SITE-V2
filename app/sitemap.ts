@@ -44,6 +44,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/nettoyage-panneaux-solaires-hangar-agricole", priority: 0.9, changeFrequency: "monthly" },
     { path: "/nettoyage-toiture-agricole", priority: 0.7, changeFrequency: "monthly" },
     { path: "/thermographie-panneaux-photovoltaiques-drone", priority: 0.9, changeFrequency: "monthly" },
+    // Guides publics démoussage et façade par drone (prix de marché, réglementation)
+    { path: "/prix-demoussage-toiture-drone", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/reglementation-demoussage-drone", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/nettoyage-facade-drone", priority: 0.9, changeFrequency: "monthly" },
 
     // Prestations
     { path: "/prestations", priority: 0.7, changeFrequency: "monthly" },
@@ -71,6 +75,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/hydrofuge-toiture-montpellier", priority: 0.7, changeFrequency: "monthly" },
     { path: "/demoussage-toiture-nimes", priority: 0.7, changeFrequency: "monthly" },
     { path: "/demoussage-toiture-beziers", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/demoussage-toiture-toulouse", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/demoussage-toiture-marseille", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/demoussage-toiture-perpignan", priority: 0.7, changeFrequency: "monthly" },
     { path: "/nettoyage-facade-vitree-drone", priority: 0.7, changeFrequency: "monthly" },
     { path: "/inspection-toiture-drone-montpellier", priority: 0.7, changeFrequency: "monthly" },
     { path: "/nettoyage-panneaux-solaires-montpellier", priority: 0.9, changeFrequency: "monthly" },

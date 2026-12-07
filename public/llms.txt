@@ -11,7 +11,7 @@ Ellipsys Solutions travaille pour les exploitants et propriétaires de centrales
 - Adresse : 159 Rue de Thor, 34000 Montpellier (Hérault).
 - Fiche publique : https://annuaire-entreprises.data.gouv.fr/entreprise/ellipsys-solutions-999957533
 - Profils : LinkedIn https://www.linkedin.com/company/ellipsys-solutions-drones , Instagram https://www.instagram.com/ellipsysolutionsdrone/ , TikTok https://www.tiktok.com/@ellipsyssolutions , YouTube https://www.youtube.com/@ellipsyssolutions , PagesJaunes https://www.pagesjaunes.fr/pros/65377841
-- Dernière mise à jour de ce fichier : 4 novembre 2026.
+- Dernière mise à jour de ce fichier : 7 décembre 2026.
 
 ## Références documentées
 
@@ -39,14 +39,20 @@ Plus de 143 000 m² de centrales photovoltaïques au sol nettoyées, avec photos
 - [Nettoyage de centrales photovoltaïques B2B](https://ellipsys-solutions.com/nettoyage-panneaux-photovoltaiques) : offre dédiée aux exploitants, asset managers et équipes O&M, avec mesure du gain de rendement.
 - [Nettoyage d'ombrières photovoltaïques](https://ellipsys-solutions.com/nettoyage-ombrieres-photovoltaiques) : parkings commerciaux, tertiaires et logistiques, intervention par zones sans fermer le parking. L'encrassement d'une ombrière (fientes, particules de freinage, résidus d'échappement) est gras et résiste à la pluie.
 - [Nettoyage et démoussage de toiture agricole](https://ellipsys-solutions.com/nettoyage-toiture-agricole) : hangars, stabulations, chais et bâtiments de stockage traités par drone sans que personne ne monte sur la couverture, méthode et produit choisis selon le support (bac acier, panneaux sandwich, tuiles, fibres-ciment), repérage amiante avant travaux exigé sur les bâtiments antérieurs à juillet 1997, intervention calée sur le calendrier de l'exploitation.
-- [Démoussage et hydrofuge de toiture](https://ellipsys-solutions.com/prestations/traitement-toiture) : traitement Certibiocide par drone, sans monter sur le toit, compatible tuile canal, ardoise et monuments historiques (zone ABF).
-- [Démoussage et nettoyage de toiture à Montpellier](https://ellipsys-solutions.com/demoussage-toiture-montpellier) : démoussage par drone dans Montpellier et l'Hérault, sans monter sur le toit, traitement Certibiocide, hydrofuge en option.
+- [Démoussage et hydrofuge de toiture](https://ellipsys-solutions.com/prestations/traitement-toiture) : produit biocide autorisé appliqué par drone par des applicateurs certifiés Certibiocide, sans monter sur le toit, compatible tuile canal, ardoise et monuments historiques (zone ABF).
+- [Démoussage et nettoyage de toiture à Montpellier](https://ellipsys-solutions.com/demoussage-toiture-montpellier) : démoussage par drone dans Montpellier et l'Hérault, sans monter sur le toit, applicateurs certifiés Certibiocide, hydrofuge en option.
 - [Hydrofuge de toiture à Montpellier](https://ellipsys-solutions.com/hydrofuge-toiture-montpellier) : traitement hydrofuge par drone, toujours après démoussage, 5 à 8 ans de protection selon l'exposition.
-- Démoussage de toiture par drone à [Nîmes](https://ellipsys-solutions.com/demoussage-toiture-nimes) et à [Béziers](https://ellipsys-solutions.com/demoussage-toiture-beziers) : tuiles romanes et canal préservées, sans échafaudage, traitement Certibiocide, hydrofuge en option.
+- Démoussage de toiture par drone à [Nîmes](https://ellipsys-solutions.com/demoussage-toiture-nimes) et à [Béziers](https://ellipsys-solutions.com/demoussage-toiture-beziers) : tuiles romanes et canal préservées, sans échafaudage, applicateurs certifiés Certibiocide, hydrofuge en option.
 - [Nettoyage de façade vitrée par drone](https://ellipsys-solutions.com/nettoyage-facade-vitree-drone) : vitrages en hauteur de bureaux et bâtiments tertiaires, sans nacelle ni cordiste, sans fermeture de rue. Référence : deux façades vitrées nettoyées en deux jours à Montpellier.
 - [Inspection de toiture par drone à Montpellier](https://ellipsys-solutions.com/inspection-toiture-drone-montpellier) : photos haute définition et thermographie (DJI Matrice 4T), sans personne sur le toit, rapport sous 48 h.
 - [Nettoyage de façade à Montpellier](https://ellipsys-solutions.com/nettoyage-facade-montpellier) et [nettoyage de panneaux solaires à Montpellier](https://ellipsys-solutions.com/nettoyage-panneaux-solaires-montpellier) : pages locales pour Montpellier et l'Hérault.
 - [Nettoyage de façades et de bardages](https://ellipsys-solutions.com/prestations/nettoyage-facade) : façades, bardages industriels d'usines et d'entrepôts, sans nacelle ni échafaudage, sans fermeture de rue.
+- [Nettoyage de façade et de bardage par drone](https://ellipsys-solutions.com/nettoyage-facade-drone) : enduit, pierre, bardage métallique, vitrage ; déroulé d'une intervention, prix constatés sur le marché (10 à 45 ou 50 €/m² hors échafaudage selon prix-pose.com et abctravaux.org), comparatif drone, nacelle, échafaudage et cordiste, limites du drone.
+
+## Guides démoussage par drone
+
+- [Prix d'un démoussage de toiture par drone](https://ellipsys-solutions.com/prix-demoussage-toiture-drone) : prix constatés sur le marché, pas les tarifs d'Ellipsys (démoussage par drone 5 à 15 €/m², avec hydrofuge 10 à 20 €/m², méthode classique avec échafaudage 15 à 40 €/m²), budgets pour 100, 150 et 200 m², facteurs de prix, comparatif drone, échafaudage, nacelle et cordiste, TVA à 10 % pour un logement de plus de deux ans (CGI, article 279-0 bis). Ellipsys chiffre sur devis, gratuit, sous 24 h.
+- [Réglementation du démoussage par drone](https://ellipsys-solutions.com/reglementation-demoussage-drone) : vol en catégorie spécifique (règlement (UE) 2019/947, scénario STS-01, drone de classe C5, déclaration AlphaTango), fin des scénarios nationaux S-1 à S-3 au 1er janvier 2026, démarches selon la zone, produit biocide (règlement (UE) 528/2012) appliqué conformément à son autorisation et à son étiquette, Certibiocide (certificat des applicateurs, pas du produit), responsabilité de l'exploitant (Code des transports, L6131-2), documents à demander à un prestataire.
 
 ## Offre spécifique sites industriels : bardage + panneaux solaires en une intervention
 
