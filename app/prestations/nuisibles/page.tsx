@@ -7,7 +7,7 @@ import { getLang } from "@/lib/getLang";
 
 export const metadata: Metadata = {
   title: "Destruction de nids de frelons par drone, Montpellier",
-  description: "Destruction de nids de frelons asiatiques en hauteur par drone, à Montpellier et dans l'Hérault. Produit Certibiocide injecté à distance, retrait du nid inclus.",
+  description: "Destruction de nids de frelons asiatiques en hauteur par drone, à Montpellier et dans l'Hérault. Produit biocide autorisé injecté à distance, retrait du nid inclus.",
   alternates: {
     canonical: "https://ellipsys-solutions.com/prestations/nuisibles",
   },
@@ -51,7 +51,7 @@ export default async function FrelonsPage() {
     { step: "02", badge: null,               title: "High-Altitude Intervention & Physical Nest Removal",              desc: <>After the safe remote injection of the <strong>approved biocidal product</strong>, we proceed with the <strong>meticulous physical removal of the nest</strong>. Without this removal, the site remains attractive to <strong>new swarms</strong> the following season.</> },
   ] : [
     { step: "01", badge: "PRODUIT · VOL", title: "Habilitation Certibiocide & Conformité Réglementaire (DGAC / EASA)", desc: <>Un nid de frelons asiatiques engage directement votre <strong>responsabilité civile</strong>. Notre habilitation <strong>Certibiocide</strong> garantit un traitement légal et efficace qui <strong>neutralise la menace à la source</strong>. Nos pilotes opèrent sous le strict contrôle de la <strong>DGAC</strong> pour tout survol en zone habitée, <strong>autorisations préfectorales gérées par nos soins</strong>.</> },
-    { step: "02", badge: null,            title: "Intervention en Grande Hauteur & Retrait Physique du Nid",          desc: <>Après l&apos;injection sécurisée du <strong>produit biocide homologué</strong> à distance, nous procédons à l&apos;<strong>enlèvement physique minutieux du nid</strong>. Sans ce retrait, le site reste attractif pour de <strong>nouveaux essaims</strong> la saison suivante.</> },
+    { step: "02", badge: null,            title: "Intervention en Grande Hauteur & Retrait Physique du Nid",          desc: <>Après l&apos;injection sécurisée du <strong>produit biocide autorisé</strong> à distance, nous procédons à l&apos;<strong>enlèvement physique minutieux du nid</strong>. Sans ce retrait, le site reste attractif pour de <strong>nouveaux essaims</strong> la saison suivante.</> },
   ];
 
   const avantages = isEn ? [

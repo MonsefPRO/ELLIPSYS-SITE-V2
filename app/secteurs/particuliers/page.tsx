@@ -22,7 +22,7 @@ export default async function ParticuliersPage() {
           bg: "bg-slate-50",
           border: "border-slate-200",
           title: "Roof Demossing & Waterproofing",
-          desc: "Certibiocide-approved biocide treatment and waterproof coating to eliminate moss and lichen. Gentle method, no high-pressure jet washing that damages roof tiles.",
+          desc: "Authorised biocide product, applied by Certibiocide-certified operators, and waterproof coating to eliminate moss and lichen. Gentle method, no high-pressure jet washing that damages roof tiles.",
           href: "/prestations/traitement-toiture",
         },
         {
@@ -49,7 +49,7 @@ export default async function ParticuliersPage() {
           bg: "bg-red-50",
           border: "border-red-200",
           title: "Hornet Emergency",
-          desc: "Asian hornet nest eradication at height by Certibiocide drone. Rapid response, guaranteed nest removal, fully safe for you and your household.",
+          desc: "Asian hornet nest eradication at height by drone, by Certibiocide-certified operators. Rapid response, guaranteed nest removal, fully safe for you and your household.",
           href: "/prestations/nuisibles",
         },
       ]
@@ -60,7 +60,7 @@ export default async function ParticuliersPage() {
           bg: "bg-slate-50",
           border: "border-slate-200",
           title: "Démoussage & Hydrofuge Toiture",
-          desc: "Traitement Certibiocide homologué et protection hydrofuge pour éliminer mousses et lichens. Méthode douce sans karcher haute pression qui endommage les tuiles.",
+          desc: "Produit biocide autorisé, appliqué par des applicateurs certifiés Certibiocide, et protection hydrofuge pour éliminer mousses et lichens. Méthode douce sans karcher haute pression qui endommage les tuiles.",
           href: "/prestations/traitement-toiture",
         },
         {
@@ -87,7 +87,7 @@ export default async function ParticuliersPage() {
           bg: "bg-red-50",
           border: "border-red-200",
           title: "Urgence Frelons",
-          desc: "Destruction de nids de frelons asiatiques en grande hauteur par drone Certibiocide. Intervention rapide, retrait du nid garanti, intervention sécurisée pour vous.",
+          desc: "Destruction de nids de frelons asiatiques en grande hauteur par drone, par des opérateurs certifiés Certibiocide. Intervention rapide, retrait du nid garanti, intervention sécurisée pour vous.",
           href: "/prestations/nuisibles",
         },
       ];
@@ -103,7 +103,7 @@ export default async function ParticuliersPage() {
       ]
     : [
         "Sans Javel ni produits agressifs",
-        "Produits biodégradables homologués",
+        "Produits biocides autorisés",
         "Devis clair et sans surprise",
         "Rapport photo avant/après fourni",
         "Pas de nacelle ni d'échafaudage",
@@ -142,14 +142,14 @@ export default async function ParticuliersPage() {
     ? [
         { icon: "🚫", text: <span><strong>No high-pressure jet washing</strong> that strips granules from your tiles and voids manufacturer warranties.</span> },
         { icon: "🚫", text: <span><strong>No scaffolding</strong> that damages your garden, blocks your access, and takes half a day to erect.</span> },
-        { icon: "✅", text: <span>An <strong>approved Certibiocide treatment</strong> that eliminates moss and lichen at the root without damaging your tiles.</span> },
+        { icon: "✅", text: <span>An <strong>authorised biocide product</strong>, applied by Certibiocide-certified operators, that eliminates moss and lichen at the root without damaging your tiles.</span> },
         { icon: "✅", text: <span>A <strong>breathable waterproof coating</strong> that protects your roof covering for 5 to 10 years without trapping moisture.</span> },
         { icon: "✅", text: <span>A <strong>before/after photo report</strong> to enhance your property value and support any insurance procedures.</span> },
       ]
     : [
         { icon: "🚫", text: <span><strong>Pas de karcher haute pression</strong> qui arrache les granulats de vos tuiles et annule les garanties fabricant.</span> },
         { icon: "🚫", text: <span><strong>Pas d&apos;échafaudage</strong> qui abîme votre jardin, bloque votre accès et mobilise une demi-journée de montage.</span> },
-        { icon: "✅", text: <span>Un traitement <strong>Certibiocide homologué</strong> qui élimine mousses et lichens à la racine, sans agresser vos tuiles.</span> },
+        { icon: "✅", text: <span>Un <strong>produit biocide autorisé</strong>, appliqué par des applicateurs certifiés Certibiocide, qui élimine mousses et lichens à la racine, sans agresser vos tuiles.</span> },
         { icon: "✅", text: <span>Un <strong>hydrofuge respirant</strong> qui protège votre couverture de 5 à 10 ans sans piéger l&apos;humidité.</span> },
         { icon: "✅", text: <span>Un <strong>rapport photo avant/après</strong> pour valoriser votre bien et faciliter vos démarches d&apos;assurance.</span> },
       ];

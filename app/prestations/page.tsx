@@ -33,7 +33,7 @@ export default async function PrestationsPage() {
       href: "/prestations/traitement-toiture",
       title: isEn ? "Roof Maintenance" : "Entretien de Toitures",
       subtitle: isEn ? "Roofs · Waterproofing · Heritage" : "Toitures · Hydrofuge · Patrimoine",
-      desc: isEn ? <><strong>Certibiocide</strong> <strong>moss removal</strong> and <strong>waterproofing</strong> by drone without setting foot on the roof. ABF and listed building compatible. 5 to 10 years protection, zero fall risk.</> : <><strong>Démoussage</strong> <strong>Certibiocide</strong> et <strong>hydrofuge</strong> par drone sans monter sur la couverture. Compatible ABF, monuments historiques. Protection 5 à 10 ans, aucun risque de chute.</>,
+      desc: isEn ? <><strong>Moss removal</strong> and <strong>waterproofing</strong> by drone, by <strong>Certibiocide</strong>-certified operators, without setting foot on the roof. ABF and listed building compatible. 5 to 10 years protection, zero fall risk.</> : <><strong>Démoussage</strong> et <strong>hydrofuge</strong> par drone, par des applicateurs certifiés <strong>Certibiocide</strong>, sans monter sur la couverture. Compatible ABF, monuments historiques. Protection 5 à 10 ans, aucun risque de chute.</>,
       img: "/images/drone-toiture-intervention.webp",
     },
     {

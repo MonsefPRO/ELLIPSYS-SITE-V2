@@ -18,7 +18,7 @@ const CHANTIERS = [
   { nom: "Nettoyage de la centrale solaire au sol de Vitry", lieu: "Vitry (71)", description: "Centrale photovoltaïque au sol de 31 000 m², repérage par drone puis nettoyage au robot." },
   { nom: "Nettoyage de la centrale solaire au sol de Montchanin", lieu: "Montchanin (71)", description: "Centrale photovoltaïque au sol de 22 000 m², nettoyée au robot sans détergent." },
   { nom: "Nettoyage des vitrages de façade d'un bâtiment professionnel par drone", lieu: "Montpellier (34)", description: "Vitrages de deux façades d'un bâtiment professionnel nettoyés par drone en 2 jours, sans nacelle." },
-  { nom: "Démoussage de toiture en tuiles canal", lieu: "Aimargues (30)", description: "Toiture d'un particulier démoussée en une journée : produit biocide homologué puis rinçage." },
+  { nom: "Démoussage de toiture en tuiles canal", lieu: "Aimargues (30)", description: "Toiture d'un particulier démoussée en une journée : produit biocide autorisé puis rinçage." },
 ];
 
 const jsonLd = {
@@ -234,7 +234,7 @@ export default async function RealisationsPage() {
               </div>
               <p className="text-sm text-slate-600 leading-relaxed mb-6">
                 <strong>{isEn ? "The challenge:" : "Le défi :"}</strong> {isEn ? "Canal-tiled roof of a private residence, heavily encrusted with mosses and lichens. Full intervention to be completed in a single day." : "Toiture en tuiles canal d'un particulier, fortement encrassée par mousses et lichens. Intervention complète à réaliser en une seule journée."}<br /><br />
-                <strong>{isEn ? "Our approach:" : "Notre action :"}</strong> {isEn ? <>Application of an approved <strong>Certibiocide</strong> biocide treatment, followed by a <strong>high-pressure</strong> rinse. Immediate result: full restoration of the natural tile colour, as evidenced by the before/after photo above.</> : <>Application d&apos;un produit choc biocide homologué <strong>Certibiocide</strong>, suivi d&apos;un rinçage à <strong>haute pression</strong>. Résultat immédiat : restitution totale de la couleur naturelle des tuiles, comme en témoigne la photo avant/après ci-dessus.</>}
+                <strong>{isEn ? "Our approach:" : "Notre action :"}</strong> {isEn ? <>Application of an approved <strong>Certibiocide</strong> biocide treatment, followed by a <strong>high-pressure</strong> rinse. Immediate result: full restoration of the natural tile colour, as evidenced by the before/after photo above.</> : <>Application d&apos;un produit choc biocide autorisé, par un applicateur certifié <strong>Certibiocide</strong>, suivi d&apos;un rinçage à <strong>haute pression</strong>. Résultat immédiat : restitution totale de la couleur naturelle des tuiles, comme en témoigne la photo avant/après ci-dessus.</>}
               </p>
               {/* Google review */}
               <div className="mt-6 pt-6 border-t border-slate-100">

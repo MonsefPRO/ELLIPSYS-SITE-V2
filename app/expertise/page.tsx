@@ -186,8 +186,8 @@ export default async function ExpertisePage() {
               <h4 className="font-bold text-lg">{isEn ? "Certibiocide Accreditation" : "Habilitation Certibiocide"}</h4>
               <p className="text-slate-400 text-sm leading-relaxed">
                 {isEn
-                  ? <>Staff trained and accredited <strong>Certibiocide</strong> for the strict and lawful application of treatment and disinfection products.</>
-                  : <>Personnel formé et agréé <strong>Certibiocide</strong> pour l&apos;application stricte et légale de produits de traitement et désinfection.</>}
+                  ? <>Staff trained and <strong>Certibiocide</strong>-certified for the strict and lawful application of treatment and disinfection products.</>
+                  : <>Personnel formé et certifié <strong>Certibiocide</strong> pour l&apos;application stricte et légale de produits de traitement et désinfection.</>}
               </p>
             </div>
           </div>

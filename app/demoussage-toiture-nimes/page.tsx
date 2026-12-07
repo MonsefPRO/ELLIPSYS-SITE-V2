@@ -34,7 +34,7 @@ export default function Page() {
       pointsCles={[
         "Sans échafaudage ni nacelle",
         "Personne ne marche sur les tuiles",
-        "Traitement Certibiocide homologué",
+        "Applicateurs certifiés Certibiocide",
         "Devis gratuit sous 24 h",
       ]}
       formTitre="Votre devis gratuit sous 24 h"
@@ -54,7 +54,7 @@ export default function Page() {
         {
           titre: "Jamais de haute pression sur la tuile",
           texte:
-            "Le nettoyeur haute pression arrache la couche superficielle de la tuile, ouvre sa porosité et accélère le retour des mousses. Nous pulvérisons à pression contrôlée un traitement Certibiocide homologué.",
+            "Le nettoyeur haute pression arrache la couche superficielle de la tuile, ouvre sa porosité et accélère le retour des mousses. Nous pulvérisons à pression contrôlée un produit biocide autorisé, appliqué par des applicateurs certifiés Certibiocide.",
         },
         {
           titre: "Adapté au bâti nîmois",
