@@ -8,7 +8,7 @@ import { LiensUtiles } from "@/components/LiensUtiles";
 
 export const metadata: Metadata = {
   title: "Démoussage de toiture par drone, sans échafaudage",
-  description: "Démoussage et hydrofuge de toiture par drone : traitement Certibiocide, personne sur les tuiles, aucune haute pression. Possible en zone ABF. Devis 24 h.",
+  description: "Démoussage et hydrofuge de toiture par drone : applicateurs certifiés Certibiocide, personne sur les tuiles, pas de haute pression. Devis 24 h.",
   alternates: {
     canonical: "https://ellipsys-solutions.com/prestations/traitement-toiture",
   },
@@ -88,12 +88,12 @@ export default async function TraitementToiturePage() {
   ];
 
   const demoussageFeatures = isEn ? [
-    { title: "Licensed Certibiocide Treatment", desc: <>Our teams hold the mandatory <strong>Certibiocide</strong> certification required for professional application of these treatments. They eliminate <strong>moss, lichens and algae at the root</strong> for lasting, long-term efficacy.</> },
+    { title: "Certibiocide-Certified Applicators", desc: <>Our teams hold the <strong>Certibiocide</strong> certificate required for the professional use of these products. The authorised biocide eliminates <strong>moss, lichens and algae at the root</strong> for lasting, long-term efficacy.</> },
     { title: "Zero Pressure, Zero Damage",      desc: <>By exerting <strong>no load on the roof covering</strong>, we eliminate all risk of tile or slate breakage. Unlike high-pressure washing which strips granules, our <strong>soft-wash method</strong> preserves the structural integrity of your roof. Our <strong>non-aggressive, contact-free approach</strong> is ideal for listed roofs or those in ABF-controlled zones. We operate on lauze stone, glazed tiles and natural slate with equal rigour.</> },
     { title: "Listed Heritage Compatibility (ABF)", desc: <>Our <strong>non-aggressive, contact-free approach</strong> is validated for listed roofs and those located in <strong>ABF-controlled zones</strong>. We operate on lauze stone, glazed tiles and natural slate with the same level of precision.</> },
     { title: "No Scaffolding, No Disruption",    desc: <>The use of <strong>drones and telescopic poles</strong> eliminates the need for <strong>scaffolding</strong>, preserving occupant activity and substantially reducing intervention costs.</> },
   ] : [
-    { title: "Traitement Certibiocide Homologué",        desc: <>Nos équipes disposent de l&apos;habilitation <strong>Certibiocide</strong> obligatoire pour l&apos;application professionnelle de ces traitements. Ils éliminent <strong>mousses, lichens et algues à la racine</strong> pour une efficacité durable sur la durée.</> },
+    { title: "Applicateurs Certifiés Certibiocide",      desc: <>Nos équipes détiennent le certificat <strong>Certibiocide</strong> exigé pour l&apos;utilisation professionnelle de ces produits. Le produit biocide autorisé élimine <strong>mousses, lichens et algues à la racine</strong> pour une efficacité durable sur la durée.</> },
     { title: "Aucune Pression, Aucun Dommage",           desc: <>En n&apos;exerçant <strong>aucun poids sur la couverture</strong>, nous annulons tout risque de bris de tuiles ou d&apos;ardoises. Contrairement au karcher haute pression qui arrache les granulats, notre <strong>méthode douce</strong> préserve l&apos;intégrité de votre couverture. Notre approche <strong>sans contact mécanique agressif</strong> est idéale pour les toitures classées ou situées en zone ABF. Nous intervenons sur des lauzes, tuiles vernissées et ardoises naturelles avec la même rigueur.</> },
     { title: "Compatibilité Monuments Historiques (ABF)", desc: <>Notre approche <strong>sans contact mécanique agressif</strong> est validée pour les toitures classées ou situées en <strong>zone ABF</strong>. Nous intervenons sur des lauzes, tuiles vernissées et ardoises naturelles avec la même rigueur.</> },
     { title: "Sans Échafaudage, Sans Interruption",       desc: <>Le recours aux <strong>drones et aux perches télescopiques</strong> élimine le besoin d&apos;<strong>échafaudage</strong>, préservant l&apos;activité des occupants et réduisant considérablement les coûts d&apos;intervention.</> },
@@ -114,6 +114,46 @@ export default async function TraitementToiturePage() {
     { icon: "🏛️", title: isEn ? "Heritage and Listed Building Compatibility" : "Patrimoine et Monuments Historiques", desc: isEn ? <>The drone treats listed and extremely fragile roofs (<strong>lauze stone, glazed tiles</strong>) by spraying at <strong>ultra-low pressure</strong> with no physical contact, preserving the absolute structural integrity of the building.</> : <>Le drone traite des toitures classées et extrêmement fragiles (<strong>lauzes, tuiles vernissées</strong>) en pulvérisant à <strong>très basse pression</strong> sans aucun contact physique, respectant l&apos;intégrité absolue de l&apos;édifice.</> },
     { icon: "⚡",  title: isEn ? "Rapid Execution"                           : "Rapidité d'Exécution",               desc: isEn ? <>A roof of <strong>200 m²</strong> is treated within a few hours, where a conventional crew would require <strong>2 days</strong> of scaffolding assembly plus intervention. Minimal downtime, identical results.</> : <>Une toiture de <strong>200 m²</strong> se traite en quelques heures là où une équipe classique mobilise <strong>2 jours</strong> de montage + intervention. Moins de temps d&apos;immobilisation, résultat identique.</> },
     { icon: "💧", title: isEn ? "Long-Term Protection"                       : "Protection Longue Durée",            desc: isEn ? <><strong>Moss removal + waterproofing</strong> as a complete package: biological growth is eliminated, then the roof is sealed. A dual-layer protection that safeguards your roof covering for <strong>5 to 10 years</strong>.</> : <><strong>Démoussage + hydrofuge</strong> en pack complet : la mousse est éliminée, puis la toiture est imperméabilisée. Une double protection qui protège votre couverture pendant <strong>5 à 10 ans</strong>.</> },
+  ];
+
+  const etapes = isEn ? [
+    { title: "Study from photos", desc: "Surface, pitch, tile type, condition and surroundings. We also check the flight restrictions at your address." },
+    { title: "Quote and paperwork", desc: "Firm price within 24 hours. Depending on the area, a prior declaration to the prefecture may be required: we handle it." },
+    { title: "On the day", desc: "Ground area marked off, weather checked (wind, rain), windows closed and vehicles moved away from the treated area." },
+    { title: "Application by drone", desc: "The drone sprays the roof at controlled pressure. The authorised biocide product is applied in accordance with its label." },
+    { title: "Time to act", desc: "The product works over several weeks. Dead moss and lichens come away gradually with the rain, without brushing or high pressure." },
+    { title: "Water repellent and report", desc: "If useful, the water repellent is applied later on a clean, dry roof. You receive a before/after photo report." },
+  ] : [
+    { title: "Étude sur photos", desc: "Surface, pente, type de tuile, état et environnement. Nous vérifions aussi les restrictions de vol à votre adresse." },
+    { title: "Devis et démarches", desc: "Prix ferme sous 24 h. Selon la zone, une déclaration préalable en préfecture peut être nécessaire : nous nous en chargeons." },
+    { title: "Le jour de l'intervention", desc: "Zone balisée au sol, contrôle de la météo (vent, pluie), fenêtres fermées et véhicules éloignés de la zone traitée." },
+    { title: "Application par drone", desc: "Le drone pulvérise la couverture à pression contrôlée. Le produit biocide autorisé est appliqué conformément à son étiquette." },
+    { title: "Le temps d'action", desc: "Le produit agit pendant plusieurs semaines. Mousses et lichens morts se détachent peu à peu avec les pluies, sans brossage ni haute pression." },
+    { title: "Hydrofuge et rapport", desc: "S'il est utile, l'hydrofuge est appliqué plus tard sur une toiture propre et sèche. Vous recevez un rapport photo avant/après." },
+  ];
+
+  const limites = isEn ? [
+    { title: "Wind", desc: "In strong wind the drone does not fly and the spray would drift. The date is moved at no cost." },
+    { title: "Rain", desc: "No application in the rain, nor when rain is expected within the time set by the product label." },
+    { title: "Airports and restricted areas", desc: "Near an airfield or in a restricted zone, flying is limited, subject to coordination, or impossible. We check your address before quoting." },
+    { title: "Asbestos roofs", desc: "On a fibre-cement roof of a building whose permit predates 1 July 1997, an asbestos survey before works is required. We do not start without it, and never use high pressure." },
+  ] : [
+    { title: "Le vent", desc: "Par vent fort, le drone ne vole pas et la pulvérisation dériverait. La date est déplacée sans frais." },
+    { title: "La pluie", desc: "Pas d'application sous la pluie, ni quand une pluie est annoncée dans le délai fixé par l'étiquette du produit." },
+    { title: "Aéroports et zones réglementées", desc: "Près d'un aérodrome ou dans une zone réglementée, le vol est limité, soumis à coordination ou impossible. Nous vérifions votre adresse avant le devis." },
+    { title: "Toiture amiantée", desc: "Sur une toiture en fibres-ciment dont le permis de construire est antérieur au 1er juillet 1997, un repérage amiante avant travaux est exigé. Nous n'intervenons pas sans lui, et jamais à haute pression." },
+  ];
+
+  const toitures = isEn ? [
+    { title: "Canal and Roman tiles", desc: "The most common case in the South. The drone avoids walking on tiles that crack and shift underfoot." },
+    { title: "Interlocking tiles", desc: "Flat or ribbed: a straightforward treatment, as long as the roof is not walked on." },
+    { title: "Natural slate", desc: "Fragile under foot, ideal for a contact-free treatment." },
+    { title: "Fibre cement and steel sheeting", desc: "Farm and industrial buildings: product chosen for the material, asbestos survey for older buildings." },
+  ] : [
+    { title: "Tuile canal et tuile romane", desc: "Le cas le plus courant dans le Sud. Le drone évite de marcher sur des tuiles qui se fêlent et se déplacent sous le pied." },
+    { title: "Tuile mécanique", desc: "Plate ou à côtes : un traitement simple, tant que personne ne circule dessus." },
+    { title: "Ardoise naturelle", desc: "Fragile sous le pied, elle se prête bien à un traitement sans contact." },
+    { title: "Fibres-ciment et bac acier", desc: "Bâtiments agricoles et industriels : produit choisi selon le support, repérage amiante pour les bâtiments anciens." },
   ];
 
   const materials = isEn
@@ -168,8 +208,8 @@ export default async function TraitementToiturePage() {
             <div>
               <p className="text-slate-600 leading-relaxed text-lg mb-6">
                 {isEn
-                  ? <>Time, pollution and micro-organisms silently degrade the watertightness of your roofs. Our specialist drones apply professional <strong className="text-slate-900">certified Certibiocide treatments</strong> remotely, without any contact with the roof covering. Moss, lichens and algae are eliminated at the root, then a <strong className="text-slate-900">breathable waterproofing agent</strong> seals the roof for 5 to 10 years.</>
-                  : <>Le temps, la pollution et les micro-organismes dégradent silencieusement l&apos;étanchéité de vos toitures. Nos drones spécialisés pulvérisent des traitements professionnels <strong className="text-slate-900">Certibiocide homologués</strong> à distance, sans poser un pied sur la couverture. Mousses, lichens et algues sont éliminés à la racine, puis un <strong className="text-slate-900">hydrofuge respirant</strong> scelle la couverture pour 5 à 10 ans.</>
+                  ? <>Time, pollution and micro-organisms silently degrade the watertightness of your roofs. Our specialist drones apply an <strong className="text-slate-900">authorised biocide product</strong>, handled by Certibiocide-certified operators, remotely, without any contact with the roof covering. Moss, lichens and algae are eliminated at the root, then a <strong className="text-slate-900">breathable waterproofing agent</strong> seals the roof for 5 to 10 years.</>
+                  : <>Le temps, la pollution et les micro-organismes dégradent silencieusement l&apos;étanchéité de vos toitures. Nos drones spécialisés pulvérisent à distance un <strong className="text-slate-900">produit biocide autorisé</strong>, mis en œuvre par des applicateurs certifiés Certibiocide, sans poser un pied sur la couverture. Mousses, lichens et algues sont éliminés à la racine, puis un <strong className="text-slate-900">hydrofuge respirant</strong> scelle la couverture pour 5 à 10 ans.</>
                 }
               </p>
               <div className="grid grid-cols-2 gap-3">
@@ -192,8 +232,8 @@ export default async function TraitementToiturePage() {
                 <h2 className="text-2xl font-bold text-white mb-3">{isEn ? "Precision Aerial Moss Removal" : "Démoussage Aérien de Précision"}</h2>
                 <p className="text-slate-300 leading-relaxed text-sm">
                   {isEn
-                    ? <><strong>Certibiocide-certified biocide</strong> applied by drone at <strong>ultra-low pressure</strong>. Root-level elimination of <strong>moss, lichens and algae</strong>. Zero load on the roof covering, compatible with slate, lauze stone and glazed tiles.</>
-                    : <><strong>Biocide Certibiocide</strong> homologué projeté par drone à <strong>très basse pression</strong>. Élimination à la racine des <strong>mousses, lichens et algues</strong>. Aucun poids sur la couverture, compatible ardoises, lauzes, tuiles vernissées.</>
+                    ? <><strong>Authorised biocide product</strong> applied by drone at <strong>ultra-low pressure</strong>. Root-level elimination of <strong>moss, lichens and algae</strong>. Zero load on the roof covering, compatible with slate, lauze stone and glazed tiles.</>
+                    : <><strong>Produit biocide autorisé</strong> projeté par drone à <strong>très basse pression</strong>. Élimination à la racine des <strong>mousses, lichens et algues</strong>. Aucun poids sur la couverture, compatible ardoises, lauzes, tuiles vernissées.</>
                   }
                 </p>
               </div>
@@ -344,6 +384,83 @@ export default async function TraitementToiturePage() {
         </div>
       </section>
 
+      {/* SECTION 3 BIS : DÉROULÉ D'UN DÉMOUSSAGE PAR DRONE */}
+      <section className="py-16 bg-slate-50 border-y border-slate-100">
+        <div className="container mx-auto px-4 max-w-7xl">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-slate-900 mb-2">{isEn ? "How a drone moss removal works" : "Comment se déroule un démoussage par drone"}</h2>
+            <p className="text-slate-500 text-sm max-w-xl mx-auto leading-relaxed">
+              {isEn
+                ? "From the first photo to the report, the main steps of an intervention."
+                : "De la première photo au rapport, les grandes étapes d'une intervention."}
+            </p>
+          </div>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {etapes.map((e, i) => (
+              <div key={e.title} className="bg-white rounded-2xl p-7 border border-slate-200">
+                <span className="inline-block px-2 py-1 rounded-lg text-xs font-bold bg-[#0e2f52] text-white mb-4">{isEn ? `Step ${i + 1}` : `Étape ${i + 1}`}</span>
+                <h3 className="text-lg font-bold text-slate-900 mb-3">{e.title}</h3>
+                <p className="text-slate-600 text-sm leading-relaxed">{e.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 3 TER : LIMITES DU DRONE + QUELLE TOITURE */}
+      <section className="py-16 bg-white">
+        <div className="container mx-auto px-4 max-w-7xl">
+          <div className="grid lg:grid-cols-2 gap-10 items-start">
+            <div>
+              <h2 className="text-3xl font-bold text-slate-900 mb-2">{isEn ? "The limits of the drone" : "Les limites du drone"}</h2>
+              <p className="text-slate-500 text-sm mb-6 leading-relaxed">
+                {isEn
+                  ? "The drone does not fit every situation. Here is when we postpone, adapt or decline."
+                  : "Le drone ne convient pas à toutes les situations. Voici quand nous reportons, adaptons ou refusons."}
+              </p>
+              <div className="space-y-3">
+                {limites.map((l) => (
+                  <div key={l.title} className="flex items-start gap-3 p-4 bg-slate-50 rounded-xl border border-slate-200">
+                    <AlertCircle className="w-5 h-5 text-brand-orange-500 shrink-0 mt-0.5" />
+                    <div>
+                      <h3 className="font-bold text-slate-900 text-sm mb-0.5">{l.title}</h3>
+                      <p className="text-xs text-slate-600 leading-relaxed">{l.desc}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div>
+              <h2 className="text-3xl font-bold text-slate-900 mb-2">{isEn ? "Which roofs?" : "Quelle toiture ?"}</h2>
+              <p className="text-slate-500 text-sm mb-6 leading-relaxed">
+                {isEn
+                  ? "The product and the way it is applied depend on the roof covering."
+                  : "Le produit et la façon de l'appliquer dépendent de la couverture."}
+              </p>
+              <div className="space-y-3">
+                {toitures.map((t) => (
+                  <div key={t.title} className="flex items-start gap-3 p-4 bg-slate-50 rounded-xl border border-slate-200">
+                    <CheckCircle2 className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" />
+                    <div>
+                      <h3 className="font-bold text-slate-900 text-sm mb-0.5">{t.title}</h3>
+                      <p className="text-xs text-slate-600 leading-relaxed">{t.desc}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+              {!isEn && (
+                <p className="text-sm text-slate-600 mt-6 leading-relaxed">
+                  Pour situer un devis, consultez les{" "}
+                  <Link href="/prix-demoussage-toiture-drone" className="text-brand-orange-600 hover:text-brand-orange-700 font-bold underline underline-offset-4">prix constatés sur le marché</Link>
+                  {" "}et la{" "}
+                  <Link href="/reglementation-demoussage-drone" className="text-brand-orange-600 hover:text-brand-orange-700 font-bold underline underline-offset-4">réglementation du démoussage par drone</Link>.
+                </p>
+              )}
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* SECTION 4 : AVANTAGES */}
       <section className="py-20 bg-slate-50 border-y border-slate-100">
         <div className="container mx-auto px-4 max-w-4xl">
@@ -391,8 +508,8 @@ export default async function TraitementToiturePage() {
                   <h3 className="text-lg font-bold text-slate-900 mb-3">{isEn ? "ABF & Listed Heritage Compatibility" : "Compatibilité ABF & Monuments"}</h3>
                   <p className="text-slate-600 text-sm leading-relaxed">
                     {isEn
-                      ? <>Our <strong>low-pressure, contact-free methods</strong> and <strong>certified biocide products</strong> are adapted to fragile and heritage materials. We operate on slate, canal tiles, zinc and other traditional materials, in coordination with the <strong>Architectes des Bâtiments de France</strong>.</>
-                      : <>Nos méthodes <strong>sans pression mécanique forte</strong> et nos <strong>produits biocides homologués</strong> sont adaptés aux matériaux fragiles ou anciens. Nous intervenons sur des toitures en ardoise, tuiles canal, zinc et autres matériaux patrimoniaux, en coordination avec les <strong>Architectes des Bâtiments de France</strong>.</>
+                      ? <>Our <strong>low-pressure, contact-free methods</strong> and <strong>authorised biocide products</strong> are adapted to fragile and heritage materials. We operate on slate, canal tiles, zinc and other traditional materials, in coordination with the <strong>Architectes des Bâtiments de France</strong>.</>
+                      : <>Nos méthodes <strong>sans pression mécanique forte</strong> et nos <strong>produits biocides autorisés</strong> sont adaptés aux matériaux fragiles ou anciens. Nous intervenons sur des toitures en ardoise, tuiles canal, zinc et autres matériaux patrimoniaux, en coordination avec les <strong>Architectes des Bâtiments de France</strong>.</>
                     }
                   </p>
                 </div>
@@ -417,6 +534,8 @@ export default async function TraitementToiturePage() {
         <LiensUtiles
           liens={[
             { href: "/demoussage-toiture-montpellier", label: "Démoussage de toiture à Montpellier", sub: "Notre offre locale, devis gratuit sous 24 h" },
+            { href: "/prix-demoussage-toiture-drone", label: "Prix d'un démoussage par drone", sub: "Prix constatés sur le marché, budgets indicatifs et TVA" },
+            { href: "/reglementation-demoussage-drone", label: "Réglementation du démoussage par drone", sub: "Vol, produit biocide, Certibiocide, documents à demander" },
             { href: "/tarifs", label: "Tarifs & prix", sub: "Fourchettes de prix par prestation" },
             { href: "/zone-intervention", label: "Zones d'intervention", sub: "Montpellier, Hérault, Gard, Occitanie" },
             { href: "/blog/demoussage-toiture-automne-bon-moment", label: "Pourquoi démousser en automne", sub: "À lire sur le blog : le bon moment pour agir" },

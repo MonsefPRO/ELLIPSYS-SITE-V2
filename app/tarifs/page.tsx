@@ -218,6 +218,15 @@ export default function TarifsPage() {
               </div>
             </div>
           </div>
+
+          <p className="max-w-4xl mx-auto mt-6 text-sm text-slate-600 text-center leading-relaxed">
+            Pour situer un devis, consultez les prix constatés sur le marché :{" "}
+            <Link href="/prix-demoussage-toiture-drone" className="text-brand-orange-600 hover:text-brand-orange-700 font-bold underline underline-offset-4">démoussage de toiture par drone</Link>
+            {" "}et{" "}
+            <Link href="/nettoyage-facade-drone" className="text-brand-orange-600 hover:text-brand-orange-700 font-bold underline underline-offset-4">nettoyage de façade par drone</Link>
+            . Le cadre légal est détaillé sur la page{" "}
+            <Link href="/reglementation-demoussage-drone" className="text-brand-orange-600 hover:text-brand-orange-700 font-bold underline underline-offset-4">réglementation du démoussage par drone</Link>.
+          </p>
         </div>
       </section>
 
