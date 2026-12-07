@@ -1503,7 +1503,7 @@ export const blogPosts: BlogPost[] = [
 <p>Notre méthode supprime ce risque : nous appliquons le traitement <strong>par drone, depuis le sol</strong>.</p>
 <ul>
   <li><strong>Aucun poids sur la toiture</strong> : pas de tuile fragilisée, pas de casse.</li>
-  <li><strong>Traitement Certibiocide homologué</strong> appliqué uniformément sur toute la surface, y compris les zones difficiles d'accès.</li>
+  <li><strong>Produit biocide autorisé</strong>, appliqué par des applicateurs certifiés Certibiocide, uniformément sur toute la surface, y compris les zones difficiles d'accès.</li>
   <li><strong>Sans échafaudage</strong> : intervention rapide, sans emprise au sol, sans immobiliser votre habitation.</li>
   <li><strong>Compatible</strong> tuile canal, tuile mécanique, ardoise, et bâti ancien, y compris en zone ABF (Architectes des Bâtiments de France).</li>
 </ul>
@@ -1537,9 +1537,9 @@ export const blogPosts: BlogPost[] = [
     readTime: "5 min",
     badge: "bg-slate-100 text-slate-700",
     title: "Démoussage de toiture : pourquoi le karcher haute pression est une erreur coûteuse",
-    excerpt: "Le nettoyage haute pression fragilise les tuiles et annule les garanties fabricant. Découvrez pourquoi nos traitements certibiocides sans pression sont la seule méthode professionnelle validée par les assureurs.",
+    excerpt: "Le nettoyage haute pression fragilise les tuiles et annule les garanties fabricant. Découvrez pourquoi nous appliquons, sans pression, un produit biocide autorisé, par des applicateurs certifiés Certibiocide.",
     metaTitle: "Démoussage Toiture : Pourquoi le Karcher est une Erreur",
-    metaDescription: "La haute pression abîme les tuiles et peut annuler les garanties. La méthode Certibiocide sans pression, pour un démoussage professionnel et durable.",
+    metaDescription: "La haute pression abîme les tuiles et peut annuler les garanties. Un biocide autorisé, appliqué sans pression : la méthode professionnelle et durable.",
     content: `
 <h2>Le réflexe Karcher : une idée reçue qui coûte cher</h2>
 <p>Chaque année, des milliers de propriétaires font appel à des prestataires pour nettoyer leur toiture à l'eau sous pression. C'est visible, c'est spectaculaire, et ça paraît efficace. Sauf que cette méthode est, dans la grande majorité des cas, une <strong>erreur technique grave</strong>, et les conséquences peuvent se chiffrer en milliers d'euros.</p>
@@ -1559,11 +1559,11 @@ export const blogPosts: BlogPost[] = [
 <p>La plupart des fabricants de tuiles (Terreal, Monier, Imerys...) précisent explicitement dans leurs conditions de garantie que tout nettoyage à haute pression <strong>annule la garantie produit</strong>. Certains assureurs habitation refusent également de prendre en charge les infiltrations survenant après un nettoyage haute pression, le considérant comme une intervention mal réalisée.</p>
 <p>Autrement dit : vous payez une prestation qui dégrade votre bien, annule vos garanties et peut vous laisser seul face aux réparations.</p>
 
-<h2>La méthode professionnelle : le traitement certibiocide</h2>
+<h2>La méthode professionnelle : un biocide autorisé, sans pression</h2>
 <p>Chez Ellipsys, nous n'utilisons jamais la haute pression pour le démoussage. Notre protocole est le suivant :</p>
 
-<h3>1. Application d'un produit biocide homologué Certibiocide</h3>
-<p>Le produit est appliqué directement sur l'ensemble de la surface à traiter. Il agit en profondeur pour éliminer les mousses, lichens, algues et champignons à la racine, sans aucune pression mécanique sur les tuiles. Les produits que nous utilisons sont homologués Certibiocide et conformes à la réglementation biocide européenne (BPR n°528/2012).</p>
+<h3>1. Application d'un produit biocide autorisé, par des applicateurs certifiés Certibiocide</h3>
+<p>Le produit est appliqué directement sur l'ensemble de la surface à traiter. Il agit en profondeur pour éliminer les mousses, lichens, algues et champignons à la racine, sans aucune pression mécanique sur les tuiles. Les produits que nous utilisons sont des biocides autorisés au titre de la réglementation européenne (règlement (UE) n° 528/2012), appliqués conformément à leur étiquette par des applicateurs certifiés Certibiocide.</p>
 
 <h3>2. Temps de pose et action naturelle</h3>
 <p>Après l'application, le produit agit pendant plusieurs semaines. Les organismes végétaux meurent progressivement et se détachent naturellement sous l'effet des pluies, sans endommager la tuile.</p>
@@ -1599,7 +1599,7 @@ export const blogPosts: BlogPost[] = [
 <h2>Notre conseil avant de prendre une décision</h2>
 <p>Si un prestataire vous propose un nettoyage haute pression "100 % efficace", demandez-lui systématiquement :</p>
 <ol>
-  <li>Quels produits utilisez-vous ? Sont-ils homologués biocides ?</li>
+  <li>Quels produits utilisez-vous ? Sont-ils autorisés comme biocides, et vos applicateurs sont-ils certifiés Certibiocide ?</li>
   <li>Quelle pression maximale en bar ?</li>
   <li>Que se passe-t-il si une tuile se casse lors de l'intervention ?</li>
 </ol>
@@ -1882,7 +1882,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min",
     badge: "bg-red-50 text-red-600",
     title: "Frelon asiatique : comment neutraliser un nid en grande hauteur sans aucun risque ?",
-    excerpt: "Le frelon asiatique (Vespa velutina) est une espèce invasive classée dangereuse. Nos drones Certibiocide permettent d'intervenir sur des nids en toiture ou sous corniche sans aucune mise en danger.",
+    excerpt: "Le frelon asiatique (Vespa velutina) est une espèce invasive classée dangereuse. Nos drones, pilotés par des opérateurs certifiés Certibiocide, permettent d'intervenir sur des nids en toiture ou sous corniche sans aucune mise en danger.",
     metaTitle: "Destruction Nid Frelon Asiatique par Drone : Sans Risque",
     metaDescription: "Nid de frelons asiatiques en hauteur ? Le drone le neutralise sous corniche, en toiture ou dans un arbre, sans danger. Occitanie et PACA.",
     content: `
@@ -1910,8 +1910,8 @@ export const blogPosts: BlogPost[] = [
 <h3>1. Distance de sécurité garantie</h3>
 <p>Le drone opère à une distance suffisante du nid (généralement 1 à 3 mètres selon la configuration) pour éviter tout déclenchement défensif massif de la colonie. L'opérateur, lui, est à distance sécurisée au sol, généralement à plus de 30 mètres.</p>
 
-<h3>2. Produit insecticide homologué Certibiocide</h3>
-<p>Nous utilisons exclusivement des insecticides à action rapide homologués pour la destruction des hyménoptères sociaux, conformes à la réglementation biocide européenne. L'application est précise et ciblée, sans dispersion dans l'environnement.</p>
+<h3>2. Produit insecticide autorisé, appliqué par un opérateur certifié Certibiocide</h3>
+<p>Nous utilisons exclusivement des insecticides à action rapide autorisés pour la destruction des hyménoptères sociaux, conformes à la réglementation biocide européenne. L'application est précise et ciblée, sans dispersion dans l'environnement.</p>
 
 <h3>3. Intervention nocturne ou crépusculaire</h3>
 <p>Pour maximiser l'efficacité, nous recommandons et réalisons l'intervention à la tombée de la nuit ou en début de nuit, lorsque la totalité des individus de la colonie est présente dans le nid et que l'activité défensive est réduite.</p>
@@ -1943,10 +1943,11 @@ export const blogPosts: BlogPost[] = [
     image: "/images/3s.png",
     category: "Réglementation DGAC",
     date: "18 Mars 2026",
+    updated: "7 Décembre 2026",
     readTime: "8 min",
     badge: "bg-orange-50 text-orange-600",
     title: "Scénarios STS-01 et STS-02 : tout comprendre sur la réglementation européenne des drones",
-    excerpt: "Depuis janvier 2024, les vols de drones en zone peuplée sont soumis aux scénarios européens STS. Nous détaillons les obligations déclaratives, les zones d'exclusion et comment Ellipsys gère l'intégralité de ces démarches.",
+    excerpt: "Depuis le 1er janvier 2026, les scénarios nationaux S-1 à S-3 ont pris fin : les vols professionnels en zone peuplée relèvent des scénarios européens STS. Nous détaillons les obligations déclaratives, les zones d'exclusion et comment Ellipsys gère l'intégralité de ces démarches.",
     metaTitle: "Drone STS-01 et STS-02 : la réglementation 2026",
     metaDescription: "STS-01, STS-02 : conditions de vol, déclaration, zone de sécurité, formation du télépilote. Ce que les scénarios européens imposent en France en 2026.",
     content: `
@@ -1958,6 +1959,10 @@ export const blogPosts: BlogPost[] = [
   <li><strong>Catégorie Spécifique</strong> : vols à risque modéré, nécessitant une autorisation ou une déclaration, c'est dans cette catégorie que s'inscrit la quasi-totalité des opérations professionnelles d'Ellipsys</li>
   <li><strong>Catégorie Certifiée</strong> : vols à risque élevé (transport de personnes, charges dangereuses), sous régime de certification complète</li>
 </ul>
+
+<h2>Fin des scénarios nationaux S-1 à S-3 au 1er janvier 2026</h2>
+<p>Jusqu'au 31 décembre 2025, la France permettait encore de voler selon des scénarios nationaux, notamment S-1, S-2 et S-3. Ils ont pris fin le <strong>1er janvier 2026</strong>. Depuis cette date, un vol professionnel en catégorie spécifique se fait sous un scénario standard européen (STS-01 ou STS-02), avec un drone de la classe correspondante (C5 ou C6), ou avec une autorisation délivrée par la DGAC. Un drone sans marquage de classe C5 ou C6 ne peut pas voler en scénario standard.</p>
+<p>Concrètement, pour un donneur d'ordre : un opérateur qui se réfère encore à un scénario S-1, S-2 ou S-3 n'est plus à jour.</p>
 
 <h2>Les scénarios STS : qu'est-ce que c'est ?</h2>
 <p>Au sein de la Catégorie Spécifique, l'EASA a défini des <strong>scénarios standard européens</strong> (STS, Standard Scenarios) qui permettent à un opérateur qualifié de voler sans demander une autorisation spécifique à chaque vol, à condition de respecter un ensemble de conditions prédéfinies.</p>
@@ -2004,6 +2009,8 @@ export const blogPosts: BlogPost[] = [
 <h2>Questions fréquentes</h2>
 <h3>Quelle différence entre STS-01 et STS-02 ?</h3>
 <p>Le STS-01 couvre les vols à vue, jusqu'à 120 m de hauteur, au-dessus d'une zone au sol contrôlée, y compris en milieu peuplé, avec un drone de classe C5. Le STS-02 couvre les vols hors vue, avec observateurs, au-dessus d'une zone contrôlée en milieu peu peuplé, avec un drone de classe C6.</p>
+<h3>Les scénarios S-1, S-2 et S-3 sont-ils encore valables ?</h3>
+<p>Non. Les scénarios nationaux ont pris fin le 1er janvier 2026. Les vols concernés relèvent désormais des scénarios européens STS-01 et STS-02, ou d'une autorisation de la DGAC.</p>
 <h3>Faut-il une autorisation pour chaque vol ?</h3>
 <p>Non. Pour un scénario standard, l'exploitant dépose une déclaration auprès de la DGAC, sur la plateforme AlphaTango, au lieu de demander une autorisation à chaque vol. Chaque vol doit en revanche être préparé : restrictions aériennes, périmètre au sol, météo.</p>
 <h3>Peut-on faire voler un drone près d'un aéroport ?</h3>
@@ -2013,6 +2020,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Conclusion</h2>
 <p>La réglementation drone est complexe mais n'est pas un obstacle : c'est un cadre qui garantit la sécurité des personnes et la légitimité des opérations. Ellipsys maîtrise ce cadre depuis sa création et gère toute la partie administrative pour que vous puissiez vous concentrer sur l'essentiel : le résultat de l'intervention.</p>
+<p>Pour le cas particulier du traitement de toiture, voir aussi notre page sur la <a href="/reglementation-demoussage-drone">réglementation du démoussage par drone</a> (vol, produit biocide, Certibiocide, documents à demander).</p>
 <p>Vous avez un projet ? Contactez-nous pour une étude de faisabilité, nous vous confirmons sous 24h si votre site est opérable et sous quelles conditions.</p>
     `,
   },
