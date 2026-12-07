@@ -6,7 +6,7 @@ import LandingPage from "@/components/LandingPage";
  * Sert aussi en référencement naturel après la campagne (contenu local réel).
  */
 export const metadata: Metadata = {
-  title: "Démoussage et nettoyage de toiture à Montpellier",
+  title: "Démoussage de toiture par drone à Montpellier",
   description:
     "Démoussage de toiture à Montpellier par drone : personne ne marche sur vos tuiles canal, aucun risque de chute. Hydrofuge en option. Devis sous 24 h.",
   alternates: { canonical: "https://ellipsys-solutions.com/demoussage-toiture-montpellier" },
@@ -45,7 +45,7 @@ export default function Page() {
         {
           titre: "Jamais de haute pression sur la tuile canal",
           texte:
-            "Le karcher arrache la couche superficielle des tuiles, ouvre leur porosité et accélère le réencrassement, tout en annulant certaines garanties fabricant. Nous travaillons à pression contrôlée avec un traitement Certibiocide homologué.",
+            "Le karcher arrache la couche superficielle des tuiles, ouvre leur porosité et accélère le réencrassement, tout en annulant certaines garanties fabricant. Nous travaillons à pression contrôlée, avec un produit biocide autorisé appliqué par des applicateurs certifiés Certibiocide.",
         },
         {
           titre: "Hydrofuge en option, pour espacer les entretiens",
@@ -120,6 +120,9 @@ export default function Page() {
         { href: "/inspection-toiture-drone-montpellier", label: "Inspection de toiture par drone à Montpellier" },
         { href: "/demoussage-toiture-nimes", label: "Démoussage de toiture à Nîmes" },
         { href: "/demoussage-toiture-beziers", label: "Démoussage de toiture à Béziers" },
+        { href: "/demoussage-toiture-perpignan", label: "Démoussage de toiture à Perpignan" },
+        { href: "/demoussage-toiture-toulouse", label: "Démoussage de toiture à Toulouse" },
+        { href: "/demoussage-toiture-marseille", label: "Démoussage de toiture à Marseille" },
       ]}
     />
   );
