@@ -18,7 +18,8 @@ function parseFrDate(str: string): Date {
   if (m && MOIS[m[2]] !== undefined) {
     return new Date(Number(m[3]), MOIS[m[2]], Number(m[1]));
   }
-  return new Date();
+  // Texte illisible : date fixe, pour ne pas changer le lastmod à chaque build.
+  return new Date(DATE_PAR_DEFAUT);
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -27,13 +28,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // ── Pages principales ──
   const pages: { path: string; priority: number; changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"] }[] = [
     { path: "", priority: 1.0, changeFrequency: "weekly" },
-    { path: "/devis", priority: 0.95, changeFrequency: "monthly" },
-    { path: "/tarifs", priority: 0.95, changeFrequency: "monthly" },
-    { path: "/nettoyage-panneaux-photovoltaiques", priority: 0.95, changeFrequency: "weekly" },
-    { path: "/nettoyage-ombrieres-photovoltaiques", priority: 0.95, changeFrequency: "monthly" },
-    { path: "/nettoyage-centrale-solaire", priority: 0.95, changeFrequency: "monthly" },
-    { path: "/nettoyage-centrale-photovoltaique-occitanie", priority: 0.95, changeFrequency: "monthly" },
-    { path: "/nettoyage-centrale-photovoltaique-paca", priority: 0.95, changeFrequency: "monthly" },
+    { path: "/devis", priority: 0.5, changeFrequency: "monthly" },
+    { path: "/tarifs", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/nettoyage-panneaux-photovoltaiques", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/nettoyage-ombrieres-photovoltaiques", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/nettoyage-centrale-solaire", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/nettoyage-centrale-photovoltaique-occitanie", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/nettoyage-centrale-photovoltaique-paca", priority: 0.9, changeFrequency: "monthly" },
     { path: "/nettoyage-robotise-centrale-photovoltaique", priority: 0.9, changeFrequency: "monthly" },
     { path: "/contrat-nettoyage-centrale-photovoltaique", priority: 0.9, changeFrequency: "monthly" },
     { path: "/nettoyage-centrale-agrivoltaique", priority: 0.9, changeFrequency: "monthly" },
@@ -41,88 +42,88 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/nettoyage-panneaux-solaires-toiture-industrielle", priority: 0.9, changeFrequency: "monthly" },
     { path: "/nettoyage-bardage-industriel", priority: 0.9, changeFrequency: "monthly" },
     { path: "/nettoyage-panneaux-solaires-hangar-agricole", priority: 0.9, changeFrequency: "monthly" },
-    { path: "/nettoyage-toiture-agricole", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/nettoyage-toiture-agricole", priority: 0.7, changeFrequency: "monthly" },
     { path: "/thermographie-panneaux-photovoltaiques-drone", priority: 0.9, changeFrequency: "monthly" },
 
     // Prestations
-    { path: "/prestations", priority: 0.9, changeFrequency: "monthly" },
-    { path: "/prestations/nettoyage-solaire", priority: 0.95, changeFrequency: "monthly" },
-    { path: "/prestations/traitement-toiture", priority: 0.95, changeFrequency: "monthly" },
-    { path: "/prestations/nettoyage-facade", priority: 0.95, changeFrequency: "monthly" },
-    { path: "/prestations/thermographie", priority: 0.9, changeFrequency: "monthly" },
-    { path: "/prestations/nuisibles", priority: 0.9, changeFrequency: "monthly" },
-    { path: "/prestations/prises-de-vues", priority: 0.85, changeFrequency: "monthly" },
-    { path: "/prestations/patrimoine", priority: 0.85, changeFrequency: "monthly" },
+    { path: "/prestations", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/prestations/nettoyage-solaire", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/prestations/traitement-toiture", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/prestations/nettoyage-facade", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/prestations/thermographie", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/prestations/nuisibles", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/prestations/prises-de-vues", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/prestations/patrimoine", priority: 0.7, changeFrequency: "monthly" },
 
     // Entreprise
-    { path: "/expertise", priority: 0.9, changeFrequency: "monthly" },
-    { path: "/realisations", priority: 0.9, changeFrequency: "monthly" },
-    { path: "/a-propos", priority: 0.7, changeFrequency: "monthly" },
-    { path: "/methode", priority: 0.7, changeFrequency: "monthly" },
-    { path: "/valeurs", priority: 0.6, changeFrequency: "monthly" },
-    { path: "/partenaires", priority: 0.6, changeFrequency: "monthly" },
-    { path: "/politique-confidentialite", priority: 0.3, changeFrequency: "yearly" },
-    { path: "/mentions-legales", priority: 0.3, changeFrequency: "yearly" },
+    { path: "/expertise", priority: 0.5, changeFrequency: "monthly" },
+    { path: "/realisations", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/a-propos", priority: 0.5, changeFrequency: "monthly" },
+    { path: "/methode", priority: 0.5, changeFrequency: "monthly" },
+    { path: "/valeurs", priority: 0.5, changeFrequency: "monthly" },
+    { path: "/partenaires", priority: 0.5, changeFrequency: "monthly" },
+    { path: "/politique-confidentialite", priority: 0.2, changeFrequency: "yearly" },
+    { path: "/mentions-legales", priority: 0.2, changeFrequency: "yearly" },
 
     // Landing pages transactionnelles locales (aussi utilisées en Google Ads).
     // Contenu local + FAQ propres : elles servent en SEO même hors campagne.
     { path: "/demoussage-toiture-montpellier", priority: 0.9, changeFrequency: "monthly" },
-    { path: "/hydrofuge-toiture-montpellier", priority: 0.9, changeFrequency: "monthly" },
-    { path: "/demoussage-toiture-nimes", priority: 0.85, changeFrequency: "monthly" },
-    { path: "/demoussage-toiture-beziers", priority: 0.85, changeFrequency: "monthly" },
-    { path: "/nettoyage-facade-vitree-drone", priority: 0.85, changeFrequency: "monthly" },
-    { path: "/inspection-toiture-drone-montpellier", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/hydrofuge-toiture-montpellier", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/demoussage-toiture-nimes", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/demoussage-toiture-beziers", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/nettoyage-facade-vitree-drone", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/inspection-toiture-drone-montpellier", priority: 0.7, changeFrequency: "monthly" },
     { path: "/nettoyage-panneaux-solaires-montpellier", priority: 0.9, changeFrequency: "monthly" },
     { path: "/nettoyage-facade-montpellier", priority: 0.9, changeFrequency: "monthly" },
 
     // Secteurs
-    { path: "/domaines", priority: 0.85, changeFrequency: "monthly" },
-    { path: "/secteurs/energie-solaire", priority: 0.85, changeFrequency: "monthly" },
-    { path: "/secteurs/industrie-logistique", priority: 0.85, changeFrequency: "monthly" },
-    { path: "/secteurs/immobilier-syndics", priority: 0.85, changeFrequency: "monthly" },
-    { path: "/secteurs/monuments-historiques", priority: 0.8, changeFrequency: "monthly" },
-    { path: "/secteurs/haute-exigence", priority: 0.8, changeFrequency: "monthly" },
-    { path: "/secteurs/maritime-plaisance", priority: 0.8, changeFrequency: "monthly" },
-    { path: "/secteurs/collectivites", priority: 0.8, changeFrequency: "monthly" },
-    { path: "/secteurs/particuliers", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/domaines", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/secteurs/energie-solaire", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/secteurs/industrie-logistique", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/secteurs/immobilier-syndics", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/secteurs/monuments-historiques", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/secteurs/haute-exigence", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/secteurs/maritime-plaisance", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/secteurs/collectivites", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/secteurs/particuliers", priority: 0.7, changeFrequency: "monthly" },
 
     // SEO local
-    { path: "/zone-intervention", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/zone-intervention", priority: 0.7, changeFrequency: "monthly" },
     // Villes à contenu local enrichi (climat, bâti, communes, FAQ propres)
-    { path: "/intervention/montpellier", priority: 0.9, changeFrequency: "monthly" },
-    { path: "/intervention/nimes", priority: 0.85, changeFrequency: "monthly" },
-    { path: "/intervention/beziers", priority: 0.85, changeFrequency: "monthly" },
-    { path: "/intervention/sete", priority: 0.85, changeFrequency: "monthly" },
-    { path: "/intervention/perpignan", priority: 0.85, changeFrequency: "monthly" },
-    { path: "/intervention/narbonne", priority: 0.85, changeFrequency: "monthly" },
-    { path: "/intervention/ales", priority: 0.85, changeFrequency: "monthly" },
-    { path: "/intervention/toulouse", priority: 0.8, changeFrequency: "monthly" },
-    { path: "/intervention/marseille", priority: 0.8, changeFrequency: "monthly" },
-    { path: "/intervention/avignon", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/intervention/montpellier", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/intervention/nimes", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/intervention/beziers", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/intervention/sete", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/intervention/perpignan", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/intervention/narbonne", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/intervention/ales", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/intervention/toulouse", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/intervention/marseille", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/intervention/avignon", priority: 0.7, changeFrequency: "monthly" },
     // Villes hors zone Occitanie : conservées mais non prioritaires, elles
     // captaient des impressions parisiennes sans jamais convertir.
     // Lyon retiré : page orpheline hors zone, servie mais plus soumise.
-    { path: "/intervention/paris", priority: 0.5, changeFrequency: "yearly" },
+    { path: "/intervention/paris", priority: 0.3, changeFrequency: "yearly" },
 
     // Blog (index)
-    { path: "/blog", priority: 0.8, changeFrequency: "weekly" },
+    { path: "/blog", priority: 0.7, changeFrequency: "weekly" },
   ];
 
   // Photos réelles de chantier associées aux pages : déclarées dans le sitemap
   // pour être découvertes par Google Images (seconde porte d'entrée vers le site).
   const IMAGES: Record<string, string[]> = {
-    "": ["/images/accueil.png"],
-    "/realisations": ["/images/centrale-solaire-miremont.webp", "/images/avant-apres-fossat.jpg", "/images/avant-apres-montchanin.jpg", "/images/SCUTUMFACADE.png", "/images/demoussage-toiture-eimargues.jpg"],
-    "/nettoyage-centrale-solaire": ["/images/avant-apres-fossat.jpg", "/images/robot-franchissement.jpg"],
-    "/nettoyage-centrale-photovoltaique-occitanie": ["/images/avant-apres-fossat.jpg", "/images/robot-centrale-sol.jpg"],
-    "/nettoyage-centrale-photovoltaique-paca": ["/images/robot-vue-aerienne.jpg"],
-    "/nettoyage-robotise-centrale-photovoltaique": ["/images/robot-produit.jpg", "/images/robot-franchissement.jpg"],
-    "/contrat-nettoyage-centrale-photovoltaique": ["/images/avant-apres-montchanin.jpg", "/images/robot-vue-aerienne.jpg"],
+    "": ["/images/accueil.webp"],
+    "/realisations": ["/images/centrale-solaire-miremont.webp", "/images/avant-apres-fossat.webp", "/images/avant-apres-montchanin.webp", "/images/SCUTUMFACADE.webp", "/images/demoussage-toiture-eimargues.webp"],
+    "/nettoyage-centrale-solaire": ["/images/avant-apres-fossat.webp", "/images/robot-franchissement.jpg"],
+    "/nettoyage-centrale-photovoltaique-occitanie": ["/images/avant-apres-fossat.webp", "/images/robot-centrale-sol.webp"],
+    "/nettoyage-centrale-photovoltaique-paca": ["/images/robot-vue-aerienne.webp"],
+    "/nettoyage-robotise-centrale-photovoltaique": ["/images/robot-produit.webp", "/images/robot-franchissement.jpg"],
+    "/contrat-nettoyage-centrale-photovoltaique": ["/images/avant-apres-montchanin.webp", "/images/robot-vue-aerienne.webp"],
     "/nettoyage-ombrieres-photovoltaiques": ["/images/robot-intervention-structure.jpg"],
-    "/nettoyage-bardage-industriel": ["/images/Bardage-facades.png", "/images/nettoyage-vitrages-scutum-montpellier.png"],
-    "/nettoyage-facade-vitree-drone": ["/images/SCUTUMFACADE.png"],
-    "/demoussage-toiture-montpellier": ["/images/demoussage-toiture-eimargues.jpg"],
-    "/demoussage-toiture-nimes": ["/images/demoussage-toiture-eimargues.jpg"],
+    "/nettoyage-bardage-industriel": ["/images/Bardage-facades.webp", "/images/nettoyage-vitrages-scutum-montpellier.webp"],
+    "/nettoyage-facade-vitree-drone": ["/images/SCUTUMFACADE.webp"],
+    "/demoussage-toiture-montpellier": ["/images/demoussage-toiture-eimargues.webp"],
+    "/demoussage-toiture-nimes": ["/images/demoussage-toiture-eimargues.webp"],
   };
   const imagesOf = (path: string) =>
     IMAGES[path]?.map((src) => `${BASE}${encodeURI(src)}`);
@@ -146,7 +147,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // la date de modification à aujourd'hui pour ne jamais envoyer un lastmod futur.
     lastModified: new Date(Math.min(parseFrDate(post.updated ?? post.date).getTime(), now.getTime())),
     changeFrequency: "monthly",
-    priority: 0.75,
+    priority: 0.7,
     images: [`${BASE}${encodeURI(post.image)}`],
   }));
 
