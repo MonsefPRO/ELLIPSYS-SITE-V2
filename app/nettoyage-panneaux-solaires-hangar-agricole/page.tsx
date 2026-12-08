@@ -9,11 +9,12 @@ import LandingPage from "@/components/LandingPage";
  */
 const URL = "https://ellipsys-solutions.com/nettoyage-panneaux-solaires-hangar-agricole";
 const TITRE = "Nettoyage de panneaux solaires sur hangar agricole";
+const TITRE_SEO = "Nettoyage panneaux solaires de hangar agricole";
 const DESCRIPTION =
   "Panneaux solaires sur hangar ou bâtiment agricole : nettoyage par robot et drone, sans monter sur la couverture, eau filtrée et sans détergent. Devis 24 h.";
 
 export const metadata: Metadata = {
-  title: TITRE,
+  title: TITRE_SEO,
   description: DESCRIPTION,
   alternates: { canonical: URL },
   openGraph: {

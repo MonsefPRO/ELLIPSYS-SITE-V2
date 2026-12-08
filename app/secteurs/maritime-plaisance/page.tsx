@@ -7,7 +7,7 @@ import { getLang } from "@/lib/getLang";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://ellipsys-solutions.com/secteurs/maritime-plaisance" },
-  title: "Dessalage d'infrastructures maritimes et portuaires",
+  title: "Dessalage maritime et portuaire par drone",
   description: "Protocole de dessalage par drone pour infrastructures navales et portuaires. Évacuation des chlorures, protection contre la corrosion marine.",
 };
 

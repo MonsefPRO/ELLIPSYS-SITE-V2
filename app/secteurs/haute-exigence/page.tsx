@@ -7,7 +7,7 @@ import { getLang } from "@/lib/getLang";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://ellipsys-solutions.com/secteurs/haute-exigence" },
-  title: "Nettoyage haute exigence : pharma, agro, aéronautique",
+  title: "Nettoyage haute exigence : pharma, agro, aéro",
   description: "Propreté extérieure conforme à la norme NF EN 1672-2. Nettoyage par drone pour l'industrie pharmaceutique, agroalimentaire et aéronautique.",
 };
 

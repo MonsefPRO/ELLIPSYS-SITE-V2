@@ -5,7 +5,7 @@ import { getLang } from "@/lib/getLang";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://ellipsys-solutions.com/expertise" },
-  title: "Flotte et expertise : nettoyage et inspection par drone",
+  title: "Expertise et flotte : nettoyage par drone",
   description: "Notre flotte de drones et de robots, et nos habilitations (DGAC, EASA, Certibiocide) pour nettoyer et inspecter vos bâtiments sans échafaudage.",
 };
 

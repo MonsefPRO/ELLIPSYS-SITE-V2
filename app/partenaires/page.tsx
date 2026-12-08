@@ -5,7 +5,7 @@ import { getLang } from "@/lib/getLang";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://ellipsys-solutions.com/partenaires" },
-  title: "Partenariats, prescripteurs & apporteurs d'affaires",
+  title: "Partenariats et apporteurs d'affaires",
   description: "Entreprises de propreté, agents immobiliers, apporteurs d'affaires : unissons nos forces. Découvrez nos offres de partenariat et rejoignez le réseau Ellipsys.",
 };
 

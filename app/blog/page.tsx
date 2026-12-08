@@ -1,12 +1,39 @@
 import type { Metadata } from "next";
-import { BlogTabs } from "@/components/BlogTabs";
+import { BlogTabs, type BlogCard } from "@/components/BlogTabs";
+import { blogPosts } from "@/lib/blogPosts";
 import { getLang } from "@/lib/getLang";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://ellipsys-solutions.com/blog" },
-  title: "Blog drone et maintenance : conseils et réglementation",
+  title: "Blog drone et maintenance : conseils pratiques",
   description: "Articles experts : nettoyage par drone, entretien des panneaux solaires, thermographie, réglementation DGAC/EASA et destruction de nids de frelons.",
 };
+
+const MOIS: Record<string, number> = {
+  janvier: 0, février: 1, fevrier: 1, mars: 2, avril: 3, mai: 4, juin: 5,
+  juillet: 6, août: 7, aout: 7, septembre: 8, octobre: 9, novembre: 10, décembre: 11, decembre: 11,
+};
+
+function dateFr(str: string): number {
+  const m = str.trim().toLowerCase().match(/(d{1,2})s+([a-zéû]+)s+(d{4})/);
+  return m && MOIS[m[2]] !== undefined ? new Date(Number(m[3]), MOIS[m[2]], Number(m[1])).getTime() : 0;
+}
+
+// Tous les articles de lib/blogPosts.ts, du plus récent au plus ancien : un nouvel
+// article apparaît sur /blog sans retoucher la liste à la main.
+const articles: BlogCard[] = blogPosts
+  .map((post, i) => ({ post, i }))
+  .sort((a, b) => dateFr(b.post.date) - dateFr(a.post.date) || a.i - b.i)
+  .map(({ post }) => ({
+    image: post.image,
+    category: post.category,
+    date: post.date,
+    readTime: post.readTime,
+    title: post.title,
+    excerpt: post.excerpt,
+    href: `/blog/${post.slug}`,
+    badge: post.badge,
+  }));
 
 export default async function BlogPage() {
   const lang = await getLang();
@@ -42,7 +69,7 @@ export default async function BlogPage() {
       {/* CONTENU AVEC ONGLETS */}
       <section className="py-16">
         <div className="container mx-auto px-4 max-w-7xl">
-          <BlogTabs />
+          <BlogTabs articles={articles} />
         </div>
       </section>
 

@@ -18,6 +18,143 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "nettoyage-panneaux-solaires-robot-france-methode-cadence-eau-prix",
+    related: [
+      "centrale-solaire-au-sol-nettoyage-robot-methode-prestataire",
+      "nettoyer-panneaux-solaires-karcher-eau-osmosee-methode",
+      "nettoyage-ombrieres-parking-entreprise-collectivite-contraintes",
+    ],
+    image: "/images/robot-intervention-structure.jpg",
+    category: "Énergie Solaire",
+    date: "8 Décembre 2026",
+    readTime: "9 min",
+    badge: "bg-amber-50 text-amber-600",
+    title: "Nettoyage de panneaux solaires par robot en France : méthode, cadences, eau et facteurs de prix",
+    excerpt: "Le guide chiffré du nettoyage de panneaux photovoltaïques par robot : cadence nominale et réelle, eau osmosée par m², pente maximale, sécurité, comparatif robot, perche, nacelle et drone, et ce qui fait varier le prix. Chaque chiffre est sourcé.",
+    metaTitle: "Nettoyage panneaux solaires par robot en France",
+    metaDescription: "Robot de nettoyage photovoltaïque : 900 à 1 100 m²/h annoncés, 0,5 à 0,75 L d'eau osmosée par m², pente 25° max. Comparatif, sécurité, prix.",
+    content: `
+<p><strong>Un robot de nettoyage photovoltaïque roule sur les rangées de modules avec une brosse rotative souple, alimentée en eau peu minéralisée, sans détergent ni haute pression. En France, il sert aux centrales au sol, aux toitures industrielles et agricoles de pente modérée et aux ombrières. Les fiches techniques annoncent environ 900 à 1 100 m² par heure ; la cadence réelle dépend du site.</strong> Ce guide rassemble les chiffres utiles et leurs sources.</p>
+
+<h2>Les chiffres clés</h2>
+<ul>
+  <li><strong>Cadence nominale</strong> : environ 900 à 1 100 m² par heure selon les fiches des fabricants. Un document de la fédération des Cuma du Tarn (FD Cuma 81, juillet 2026) annonce 15 m² par minute, soit 900 m² par heure.</li>
+  <li><strong>Cadence réelle en toiture</strong> : de l'ordre de 300 à 500 m² par heure, une fois comptés la montée du matériel, les changements de pan et les obstacles.</li>
+  <li><strong>Cadence en centrale au sol</strong> : nettement plus élevée qu'en toiture, car les rangées sont longues et continues.</li>
+  <li><strong>Eau</strong> : 0,5 à 0,75 litre d'eau osmosée ou déminéralisée par m². Le document FD Cuma 81 indique 0,75 L/m².</li>
+  <li><strong>Pente</strong> : environ 25° au maximum pour un robot non assisté. C'est la limite indiquée par le même document.</li>
+  <li><strong>Sécurité</strong> : personne ne marche sur les modules.</li>
+</ul>
+
+<h2>Qu'est-ce qu'un robot de nettoyage de panneaux solaires ?</h2>
+<p>C'est une machine posée sur les modules, qui avance le long d'une rangée en brossant le verre. L'eau entraîne les dépôts décollés par la brosse. Le programme photovoltaïque de l'Agence internationale de l'énergie (AIE PVPS, Task 13) distingue quatre familles de méthodes de nettoyage : les outils manuels, les dispositifs montés sur véhicule, les robots portables déplacés de rangée en rangée, et les robots fixes installés à demeure sur une rangée.</p>
+<p>En prestation, en France, on utilise surtout le robot portable : un pilote le pose en bout de rangée, le guide, puis le déplace sur la rangée suivante. Le robot fixe se rencontre plutôt sur les grands sites très exposés, nettoyés à haute fréquence.</p>
+
+<h2>Sur quelles installations l'utiliser ?</h2>
+<ul>
+  <li><strong>Centrales au sol</strong> : c'est son terrain principal. Les rangées sont longues, le robot y atteint ses meilleures cadences.</li>
+  <li><strong>Toitures industrielles et logistiques</strong> : grandes surfaces de modules, souvent peu inclinées, où il évite de faire marcher quelqu'un sur le champ de panneaux.</li>
+  <li><strong>Hangars agricoles</strong> : les plaques de couverture sont souvent fragiles. Personne ne doit monter dessus.</li>
+  <li><strong>Ombrières de parking</strong> : le robot travaille par zones, sans fermer tout le parking.</li>
+  <li><strong>Serres et centrales agrivoltaïques</strong> : l'eau seule, sans produit, retombe sans risque sur les cultures et les animaux.</li>
+</ul>
+<p>Ses limites : une pente supérieure à 25° environ, des rangées discontinues, des modules isolés ou une toiture où il est impossible de monter le matériel. On passe alors au drone, à la perche ou à la nacelle.</p>
+
+<h2>Quelle cadence attendre ?</h2>
+<p>Il faut distinguer la cadence nominale, celle de la fiche technique, et la cadence réelle d'un chantier. La première mesure le brossage en continu sur une rangée dégagée. La seconde intègre tout le reste :</p>
+<ul>
+  <li>la <strong>mise en place</strong> : levage du robot sur la toiture, raccordement à l'eau ;</li>
+  <li>les <strong>changements de rangée ou de pan</strong>, d'autant plus fréquents que les rangées sont courtes ;</li>
+  <li>les <strong>obstacles</strong> : lanterneaux, acrotères, sorties de toiture, tables discontinues ;</li>
+  <li>le <strong>niveau d'encrassement</strong> : une boue de sable saharien séchée demande plus de passages qu'une poussière légère ;</li>
+  <li>la <strong>météo</strong> : vent fort, pluie, forte chaleur. On nettoie de préférence des panneaux froids.</li>
+</ul>
+<p>D'où l'écart entre 900 à 1 100 m² par heure annoncés et 300 à 500 m² par heure réellement tenus en toiture. Pour 10 000 m², cela représente environ 9 à 11 heures de brossage théorique, et 20 à 33 heures de travail effectif en toiture. En centrale au sol, la cadence réelle se rapproche davantage de la valeur nominale.</p>
+<p>Notre robot traite jusqu'à 1 200 m² par heure. En octobre 2026, à Miremont (Haute-Garonne), nous avons nettoyé une centrale au sol de 60 000 m² avec deux pilotes.</p>
+
+<h2>Combien d'eau faut-il ?</h2>
+<p>On compte 0,5 à 0,75 litre par m², soit 500 à 750 litres pour 1 000 m² et 5 000 à 7 500 litres pour 10 000 m². Le document FD Cuma 81 retient 0,75 L/m² et prévoit une cuve de 1 000 litres quand le site n'a pas de point d'eau.</p>
+<p>L'eau est osmosée ou déminéralisée. Une eau calcaire laisse des traces blanches en séchant, qui retiennent ensuite la poussière. Aucun détergent : mal rincé, il laisse un film qui accroche les salissures. L'AIE PVPS rappelle aussi de vérifier dans la notice du module la pression maximale admise, sous peine de perdre la garantie.</p>
+<p>La question pratique est l'approvisionnement : point d'eau sur site, borne à proximité ou citerne. Elle se règle avant le chantier.</p>
+
+<h2>Robot, perche, nacelle ou drone : le comparatif</h2>
+<div style="overflow-x:auto"><table>
+  <thead>
+    <tr><th>Méthode</th><th>Principe</th><th>Cadence indicative</th><th>Adaptée à</th><th>Limites</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Robot</td><td>Roule sur les modules, brosse rotative souple et eau osmosée</td><td>900 à 1 100 m²/h annoncés ; 300 à 500 m²/h réels en toiture ; davantage au sol</td><td>Centrales au sol, grandes toitures jusqu'à 25° environ, ombrières, hangars</td><td>Pente, rangées discontinues, levage sur la toiture, point d'eau</td></tr>
+    <tr><td>Perche</td><td>Brosse à eau sur perche télescopique, depuis le sol ou un point sécurisé</td><td>De l'ordre de 80 à 120 m²/h par opérateur</td><td>Petites surfaces, reprises localisées, tables isolées</td><td>Fatigue, portée limitée, régularité du résultat sur de grandes surfaces</td></tr>
+    <tr><td>Nacelle</td><td>Opérateur en nacelle avec brosse ou perche</td><td>Dépend surtout des déplacements de la nacelle</td><td>Ombrières, auvents, panneaux en hauteur accessibles depuis le sol</td><td>Emprise au sol, sol porteur, zone fermée sous la nacelle, location</td></tr>
+    <tr><td>Drone</td><td>Drone alimenté en eau, sans contact avec les modules</td><td>Très variable selon le site</td><td>Toitures hautes, fortes pentes, zones inaccessibles au robot</td><td>Vent, cadre réglementaire des vols (scénarios STS), dépôts très adhérents</td></tr>
+  </tbody>
+</table></div>
+<p>Sur un même site, les méthodes se combinent souvent : le robot sur les grands pans, le drone sur les parties trop pentues ou inaccessibles.</p>
+
+<h2>Sécurité : ne jamais marcher sur les modules</h2>
+<ul>
+  <li><strong>Les modules</strong> : le poids d'une personne peut fissurer des cellules, sans trace visible à l'œil nu. Les notices des fabricants interdisent de marcher dessus.</li>
+  <li><strong>L'électricité</strong> : le BARPI, bureau du ministère de la Transition écologique chargé de l'analyse des accidents, rappelle dans un Flash ARIA de septembre 2025 que des panneaux mis hors tension continuent de produire tant qu'ils sont éclairés. On ne touche ni câble, ni connecteur, ni module endommagé.</li>
+  <li><strong>La chute</strong> : en toiture, c'est le risque principal. Le robot réduit le temps passé en hauteur, sans dispenser des protections collectives. Nous détaillons ces règles dans notre article sur <a href="/blog/nettoyage-en-hauteur-drone">le nettoyage en hauteur</a>.</li>
+  <li><strong>Le plan de prévention</strong> : toute intervention d'une entreprise extérieure sur un site donne lieu à une inspection commune et à un plan de prévention (code du travail, articles R.4512-2 à R.4512-7).</li>
+</ul>
+
+<h2>Ce qui fait le prix d'un nettoyage par robot</h2>
+<p>Le prix dépend de plusieurs facteurs :</p>
+<ul>
+  <li>la <strong>surface</strong> : les coûts fixes de déplacement et d'installation se répartissent sur plus de m² ;</li>
+  <li>l'<strong>accès</strong> : levage en toiture, hauteur, chemin praticable jusqu'aux rangées ;</li>
+  <li>la <strong>pente</strong> et la <strong>configuration</strong> des rangées ;</li>
+  <li>le <strong>niveau d'encrassement</strong>, qui fixe le nombre de passages ;</li>
+  <li>l'<strong>eau</strong> : disponible sur site ou à acheminer ;</li>
+  <li>la <strong>distance</strong>, et la possibilité de regrouper plusieurs sites dans une même tournée ;</li>
+  <li>les <strong>contraintes d'exploitation</strong> : horaires, plan de prévention, coordination avec la maintenance ;</li>
+  <li>le <strong>compte rendu</strong> attendu : photos avant/après, anomalies relevées.</li>
+</ul>
+<p>Quelques repères publics de marché, qui ne sont pas nos tarifs. La FD Cuma 81 affiche pour ses adhérents 0,72 € par m², plus 100 € de mise en place par chantier (juillet 2026). Selectra situe le nettoyage professionnel d'une installation résidentielle autour de 8 à 12 € par m². En Belgique, le comparateur Bobex donne 2 à 4 € par m². L'écart tient surtout à la surface traitée et au type de prestataire. Pour un site professionnel, seul un devis sur la surface, l'accès et l'encrassement réels donne un prix fiable.</p>
+
+<h2>À quelle fréquence nettoyer ?</h2>
+<p>Il n'existe pas de fréquence universelle. L'AIE PVPS estime que l'encrassement a coûté au moins 3 à 4 % de la production photovoltaïque mondiale en 2018 (rapport T13-21:2022) et recommande de comparer le coût d'un nettoyage à la valeur de l'énergie perdue. Photovoltaique.info, le centre de ressources animé par l'association HESPUL, conseille d'observer l'encrassement pendant les deux premières années avant de fixer une périodicité. En pratique, on compare la production d'une période à l'autre, à ensoleillement comparable, et on programme le passage avant la saison de forte production.</p>
+
+<h2>Nos chantiers de référence</h2>
+<p>Nous nettoyons toutes nos centrales solaires au robot. Nos quatre centrales au sol documentées totalisent 143 000 m² :</p>
+<div style="overflow-x:auto"><table>
+  <thead>
+    <tr><th>Centrale</th><th>Surface</th><th>Date</th><th>Organisation</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Miremont (31)</td><td>60 000 m²</td><td>Octobre 2026</td><td>Robot, deux pilotes</td></tr>
+    <tr><td>Lapeyrouse-Fossat (31)</td><td>30 000 m²</td><td>Septembre 2026</td><td>Robot, deux pilotes</td></tr>
+    <tr><td>Vitry (71)</td><td>31 000 m²</td><td></td><td>Repérage par drone puis robot</td></tr>
+    <tr><td>Montchanin (71)</td><td>22 000 m²</td><td></td><td>Robot, sans détergent</td></tr>
+    <tr><td><strong>Total</strong></td><td><strong>143 000 m²</strong></td><td></td><td></td></tr>
+  </tbody>
+</table></div>
+<p>Photos et détails sur notre page <a href="/realisations">réalisations</a>. Pour les centrales au sol, voir aussi notre guide <a href="/blog/centrale-solaire-au-sol-nettoyage-robot-methode-prestataire">méthode, préparation du site et choix du prestataire</a>.</p>
+
+<h2>Questions fréquentes</h2>
+<h3>Combien de m² un robot nettoie-t-il par heure ?</h3>
+<p>Les fiches techniques annoncent environ 900 à 1 100 m² par heure. En toiture, la cadence réelle tombe à 300 à 500 m² par heure à cause du levage, des changements de pan et des obstacles. En centrale au sol, elle est nettement plus élevée. Notre robot traite jusqu'à 1 200 m² par heure.</p>
+<h3>Quelle quantité d'eau faut-il pour nettoyer des panneaux solaires par robot ?</h3>
+<p>0,5 à 0,75 litre d'eau osmosée ou déminéralisée par m², soit 5 000 à 7 500 litres pour 10 000 m². Sans détergent.</p>
+<h3>Jusqu'à quelle pente un robot peut-il travailler ?</h3>
+<p>Environ 25° pour un robot non assisté. Au-delà, on passe au drone, à la perche ou à la nacelle.</p>
+<h3>Peut-on marcher sur des panneaux solaires pour les nettoyer ?</h3>
+<p>Non. Le poids d'une personne peut fissurer des cellules sans trace visible, et les fabricants l'interdisent. Le robot et le drone évitent toute présence humaine sur les modules.</p>
+<h3>Robot ou drone : lequel choisir ?</h3>
+<p>Le robot pour les grandes surfaces continues jusqu'à 25° environ : centrales au sol, toitures industrielles, ombrières. Le drone pour les toitures hautes, les fortes pentes et les zones où le robot ne peut pas être posé. Les deux se combinent souvent sur un même site.</p>
+<h3>Combien coûte un nettoyage de panneaux solaires par robot ?</h3>
+<p>Le prix dépend de la surface, de l'accès, de la pente, de l'encrassement, de l'eau disponible et de la distance. À titre de repère public, la FD Cuma 81 affiche 0,72 € par m² plus 100 € de mise en place pour ses adhérents. Ce n'est pas notre tarif : nous établissons un devis sous 24 h.</p>
+<h3>Qui nettoie les panneaux solaires par robot en France ?</h3>
+<p>Des prestataires spécialisés, des sociétés de maintenance photovoltaïque et, en milieu agricole, certaines Cuma. Ellipsys Solutions, basée à Montpellier, nettoie toutes ses centrales au robot et intervient partout en France sur projet, avec 143 000 m² de centrales au sol documentés.</p>
+
+<h2>Notre approche</h2>
+<p>Basés à Montpellier, nous nettoyons les panneaux solaires des professionnels par robot et par drone, à l'eau filtrée, sans détergent ni haute pression, et sans arrêt de production : centrales au sol, toitures industrielles et agricoles, ombrières, serres et centrales agrivoltaïques. Chaque chantier est préparé par un repérage, réalisé par nos pilotes certifiés DGAC. Découvrez notre offre de <a href="/prestations/nettoyage-solaire">nettoyage de panneaux solaires</a>.</p>
+<p><strong>Un site à nettoyer ? <a href="/devis">Demandez un devis</a>, établi sous 24 h selon la surface, l'accès et l'encrassement.</strong></p>
+<p><em>Sources : FD Cuma 81, document de présentation du service de nettoyage de panneaux photovoltaïques par robot (juillet 2026) ; AIE PVPS Task 13, rapport T13-21:2022 « Soiling Losses: Impact on the Performance of Photovoltaic Power Plants » (janvier 2023) ; BARPI, ministère de la Transition écologique, Flash ARIA « Photovoltaïque en toiture des installations industrielles et agricoles » (septembre 2025) ; code du travail, articles R.4512-2 à R.4512-7 ; photovoltaique.info (HESPUL), opérations de maintenance préventive ; Selectra, nettoyage de panneaux solaires ; Bobex, coût d'entretien des panneaux solaires (Belgique, 2026) ; fiches techniques de fabricants de robots de nettoyage.</em></p>
+`,
+  },
+  {
     slug: "centrale-solaire-au-sol-nettoyage-robot-methode-prestataire",
     related: [
       "nettoyage-centrale-solaire-saone-et-loire",
@@ -37,7 +174,7 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Le nettoyage robotisé d'une centrale solaire au sol consiste à faire rouler un robot sur les tables de modules : une brosse rotative souple, alimentée en eau filtrée et sans détergent, retire poussière, pollen et fientes pendant que la centrale continue de produire. Il convient aux grandes surfaces et aux sites où un tracteur ne passe pas entre les rangées.</strong> Voici comment se déroule une intervention, comment préparer le site et comment choisir un prestataire, avec nos chantiers comme exemples.</p>
 
 <h2>Pourquoi nettoyer une centrale au sol</h2>
-<p>Parce que l'encrassement fait perdre de la production, de façon inégale d'un site à l'autre et d'une zone à l'autre d'une même centrale. Le programme photovoltaïque de l'Agence internationale de l'énergie (AIE PVPS, Task 13) estime qu'en 2018 l'encrassement a coûté 3 à 5 % de la production photovoltaïque annuelle mondiale, soit de l'ordre de 3 à 5 milliards d'euros (rapport T13-21:2022, mis en ligne en janvier 2023). Il souligne aussi que l'encrassement est très hétérogène, à l'échelle du module comme de la centrale.</p>
+<p>Parce que l'encrassement fait perdre de la production, de façon inégale d'un site à l'autre et d'une zone à l'autre d'une même centrale. Le programme photovoltaïque de l'Agence internationale de l'énergie (AIE PVPS, Task 13) estime qu'en 2018 l'encrassement a coûté au moins 3 à 4 % de la production photovoltaïque annuelle mondiale, soit de l'ordre de 3 à 5 milliards d'euros (rapport T13-21:2022, mis en ligne en janvier 2023). Il souligne aussi que l'encrassement est très hétérogène, à l'échelle du module comme de la centrale.</p>
 <p>La pluie ne suffit pas toujours : elle rince la poussière sèche, mais laisse les fientes, les pollens collants et la boue formée après un épisode de sable saharien, comme nous l'expliquons dans notre article sur <a href="/blog/sable-saharien-panneaux-solaires-rendement">le sable saharien et les panneaux solaires</a>.</p>
 
 <h2>Comment fonctionne un nettoyage par robot</h2>
@@ -228,7 +365,7 @@ export const blogPosts: BlogPost[] = [
 <p>Dans tous les cas, on ne marche pas sur les modules, et l'on n'utilise pas de haute pression de près, dont les fabricants fixent la pression maximale, comme nous l'expliquons dans notre guide <a href="/blog/nettoyer-panneaux-solaires-karcher-eau-osmosee-methode">Kärcher, eau osmosée, savon</a>.</p>
 
 <h2>À quelle fréquence nettoyer des ombrières de parking ?</h2>
-<p>Photovoltaique.info conseille d'observer le niveau de salissure pendant les deux premières années avant de fixer une périodicité. Le plus fiable est de comparer la production d'une période à l'autre, à ensoleillement comparable, et de programmer le passage avant la saison de forte production. Les parkings proches d'un axe routier chargé, du littoral ou d'arbres très pollinisants demandent souvent un passage de plus. Le programme photovoltaïque de l'Agence internationale de l'énergie (AIE PVPS) estime qu'en 2018 l'encrassement a coûté 3 à 5 % de la production photovoltaïque annuelle mondiale.</p>
+<p>Photovoltaique.info conseille d'observer le niveau de salissure pendant les deux premières années avant de fixer une périodicité. Le plus fiable est de comparer la production d'une période à l'autre, à ensoleillement comparable, et de programmer le passage avant la saison de forte production. Les parkings proches d'un axe routier chargé, du littoral ou d'arbres très pollinisants demandent souvent un passage de plus. Le programme photovoltaïque de l'Agence internationale de l'énergie (AIE PVPS) estime qu'en 2018 l'encrassement a coûté au moins 3 à 4 % de la production photovoltaïque annuelle mondiale.</p>
 
 <h2>Obligation de solarisation des parkings : le rappel</h2>
 <p>L'article 40 de la loi APER du 10 mars 2023, modifié par l'article 8 de la loi n° 2025-1129 du 26 novembre 2025 (version en vigueur depuis le 28 novembre 2025), impose aux parcs de stationnement extérieurs de plus de 1 500 m² d'être ombragés sur la moitié de leur surface, dont au moins 17,5 % par des ombrières produisant de l'énergie renouvelable, le reste pouvant être végétalisé.</p>
@@ -474,7 +611,7 @@ export const blogPosts: BlogPost[] = [
     badge: "bg-blue-50 text-blue-600",
     title: "Thermographie par drone : pourquoi l'hiver est la bonne saison",
     excerpt: "Une caméra thermique ne révèle une déperdition que s'il fait nettement plus chaud dedans que dehors. C'est pourquoi la thermographie des toitures et des façades se programme pendant la saison de chauffe. Conditions de mesure, cas particulier des panneaux solaires et intérêt pratique avant des travaux.",
-    metaTitle: "Thermographie par drone : pourquoi la faire en hiver",
+    metaTitle: "Thermographie par drone : pourquoi en hiver",
     metaDescription: "Toitures, façades, ponts thermiques : pourquoi la thermographie de bâtiment se programme en hiver. Conditions de mesure et cas des panneaux solaires.",
     content: `
 <p><strong>La thermographie d'un bâtiment se programme pendant la saison de chauffe, en général de novembre à mars : les déperditions, les ponts thermiques et les zones humides ne ressortent sur l'image que s'il fait nettement plus chaud à l'intérieur qu'à l'extérieur. Les panneaux photovoltaïques obéissent à une autre règle : leur inspection demande un fort ensoleillement, que de belles journées d'hiver offrent souvent sur l'arc méditerranéen.</strong> Voici pourquoi.</p>
@@ -554,7 +691,7 @@ export const blogPosts: BlogPost[] = [
     badge: "bg-amber-50 text-amber-600",
     title: "Nettoyer des panneaux solaires : Kärcher, eau osmosée, savon… ce qui marche et ce qui abîme",
     excerpt: "Haute pression, eau du robinet, liquide vaisselle, brosse de voiture : les réflexes les plus courants sont souvent ceux qui abîment les panneaux ou laissent des traces. Ce qui fonctionne vraiment, à quel moment nettoyer, les règles de sécurité, et quand faire appel à un professionnel.",
-    metaTitle: "Nettoyer ses panneaux solaires : Kärcher, eau, méthode",
+    metaTitle: "Nettoyer ses panneaux solaires : Kärcher, eau",
     metaDescription: "Peut-on nettoyer des panneaux solaires au Kärcher ? Eau osmosée, savon, brosse, bon moment, sécurité : ce qui marche, ce qui abîme, quand appeler un pro.",
     content: `
 <p><strong>Des panneaux solaires se nettoient à l'eau douce ou déminéralisée, avec une brosse souple, à basse pression et panneaux froids. Le nettoyeur haute pression utilisé de près, les détergents et les brosses dures sont à éviter : ils peuvent abîmer les joints et le traitement du verre, et compromettre la garantie du fabricant.</strong> Voici le détail, méthode par méthode, puis les cas où il vaut mieux confier le travail à un professionnel.</p>
@@ -638,7 +775,7 @@ export const blogPosts: BlogPost[] = [
     badge: "bg-amber-50 text-amber-600",
     title: "Agrivoltaïsme ovin, bovin, vigne, serres : comment entretenir les panneaux selon la production",
     excerpt: "Moutons sous les panneaux, bovins, vignes sous persiennes, maraîchage, serres photovoltaïques : chaque production agricole encrasse les modules à sa façon et impose ses propres périodes d'intervention. Le point, production par production, pour nettoyer sans gêner l'exploitation.",
-    metaTitle: "Agrivoltaïsme ovin, bovin, vigne : entretien des panneaux",
+    metaTitle: "Agrivoltaïsme ovin, bovin, vigne : entretien",
     metaDescription: "Agrivoltaïsme ovin, bovin, vigne, maraîchage, serres : comment chaque production encrasse les panneaux et quand les nettoyer sans gêner l'exploitation.",
     content: `
 <p><strong>En agrivoltaïsme, il n'y a pas une façon d'entretenir les panneaux, mais autant que de productions agricoles.</strong> Un parc ovin, une vigne sous persiennes et une serre photovoltaïque ne s'encrassent pas de la même manière et n'acceptent pas une intervention aux mêmes périodes. Deux règles restent communes : rien ne doit retomber sur les cultures ni sur les animaux, et le calendrier se décide avec l'agriculteur. Pour la définition légale et les règles du décret de 2024, voir notre <a href="/blog/agrivoltaisme-definition-loi-aper-entretien">guide de l'agrivoltaïsme</a>.</p>
@@ -866,7 +1003,7 @@ export const blogPosts: BlogPost[] = [
     badge: "bg-amber-50 text-amber-600",
     title: "Ombrières photovoltaïques sur parking : ce qu'impose la loi APER, les reports possibles et l'entretien",
     excerpt: "Parkings de plus de 1 500 m², part d'ombrières ramenée à 17,5 % par la loi du 26 novembre 2025, reports possibles jusqu'en 2028 et 2030, aux conditions fixées par le décret du 7 septembre 2026 : le point sur l'obligation, puis sur l'entretien, qui fait la rentabilité d'une ombrière une fois posée.",
-    metaTitle: "Ombrières de parking : obligation loi APER 2026-2030",
+    metaTitle: "Ombrières de parking : obligation loi APER",
     metaDescription: "Ombrières photovoltaïques sur parking : parkings concernés, 17,5 % d'ombrières, échéances 2026 et 2028, reports 2028 et 2030, entretien.",
     content: `
 <p><strong>Depuis la loi APER du 10 mars 2023, les parkings extérieurs de plus de 1 500 m² doivent être ombragés sur au moins la moitié de leur surface, dont une partie par des ombrières photovoltaïques.</strong> Le cadre a été assoupli depuis : la loi du 26 novembre 2025 a réduit la part d'ombrières exigée et ouvert des reports d'échéance, dont le décret du 7 septembre 2026 fixe les conditions. Voici ce qui s'applique aujourd'hui, puis ce qui détermine le rendement réel d'une ombrière une fois installée.</p>
@@ -951,7 +1088,7 @@ export const blogPosts: BlogPost[] = [
     badge: "bg-emerald-50 text-emerald-600",
     title: "Nettoyage en hauteur par drone : plus rapide et plus sûr qu'un échafaudage ou une nacelle",
     excerpt: "Toitures, façades, vitrages, bardages, panneaux solaires : nettoyer en hauteur expose au premier risque mortel du BTP, la chute. Le drone supprime le problème à la source : personne ne monte. Ce que dit le Code du travail, où se gagne vraiment le temps, et les limites à connaître.",
-    metaTitle: "Nettoyage en hauteur par drone : plus sûr, plus rapide",
+    metaTitle: "Nettoyage en hauteur par drone : plus sûr",
     metaDescription: "Toitures, façades, vitrages, panneaux solaires : pourquoi le drone évite nacelle, échafaudage et cordes, ce que dit le Code du travail et ses limites.",
     content: `
 <h2>Le vrai risque du nettoyage en hauteur : la chute</h2>
@@ -1044,7 +1181,7 @@ export const blogPosts: BlogPost[] = [
     badge: "bg-amber-50 text-amber-600",
     title: "Le MWh solaire à 61 € : ce que la baisse des appels d'offres change pour un exploitant",
     excerpt: "Le dernier appel d'offres pour les centrales au sol fixe un prix moyen de 61,33 €/MWh, contre 79,48 € à la période précédente. Quand le MWh rapporte moins, chaque MWh perdu à cause de l'encrassement pèse plus lourd.",
-    metaTitle: "MWh solaire à 61 € : ce qui change pour un exploitant",
+    metaTitle: "MWh solaire à 61 € : l'impact pour l'exploitant",
     metaDescription: "Appel d'offres PPE2 : le prix moyen du PV au sol tombe à 61,33 €/MWh (−23 %). Pourquoi chaque MWh perdu à l'encrassement coûte désormais plus cher.",
     content: `
 <h2>Un prix moyen en baisse de 23 % en une seule session</h2>
@@ -1174,7 +1311,7 @@ export const blogPosts: BlogPost[] = [
     badge: "bg-amber-50 text-amber-600",
     title: "Prix négatifs : ce qui change pour votre centrale au 1er décembre",
     excerpt: "La France a connu 407 heures de prix négatifs au premier semestre 2026, soit près de 10 % du temps. Un arrêté de juillet abaisse le seuil d'arrêt obligatoire à 5 MWc en décembre, puis à 1 MWc en mars 2027. Voici ce que cela change concrètement pour un exploitant photovoltaïque.",
-    metaTitle: "Prix négatifs : nouveau seuil d'arrêt centrales PV",
+    metaTitle: "Prix négatifs : seuil d'arrêt des centrales PV",
     metaDescription: "407 h de prix négatifs au S1 2026. Le seuil d'arrêt passe à 5 MWc au 1er décembre, puis 1 MWc en mars 2027 : ce que cela change pour votre centrale.",
     content: `
 <h2>407 heures de prix négatifs en six mois</h2>
@@ -1322,7 +1459,7 @@ export const blogPosts: BlogPost[] = [
     badge: "bg-blue-50 text-blue-600",
     title: "Usines et entrepôts : nettoyez bardage et panneaux solaires en une seule intervention",
     excerpt: "La plupart des sites industriels cumulent deux problèmes traités séparément : un bardage qui s'encrasse et des panneaux solaires en toiture qui perdent du rendement. Les traiter en une seule intervention par drone et robot, c'est un déplacement, un prestataire, et une facture optimisée. Voici pourquoi c'est la bonne approche.",
-    metaTitle: "Usine : bardage et panneaux solaires en une intervention",
+    metaTitle: "Bardage et panneaux solaires d'usine en 1 passage",
     metaDescription: "Usines et entrepôts : nettoyez bardage et panneaux solaires en toiture en une seule intervention par drone et robot, sans arrêt de production. Devis B2B.",
     content: `
 <h2>Un site industriel, deux problèmes que l'on traite d'habitude séparément</h2>
@@ -1423,7 +1560,7 @@ export const blogPosts: BlogPost[] = [
     badge: "bg-red-50 text-red-600",
     title: "Nid de frelons asiatiques en hauteur : pourquoi septembre est le mois le plus dangereux",
     excerpt: "En septembre et octobre, les nids de frelons asiatiques atteignent leur taille maximale et la colonie devient bien plus agressive. C'est aussi le moment où il faut agir, mais surtout pas seul. Comment un drone permet de détruire un nid en grande hauteur sans aucun risque.",
-    metaTitle: "Nids de frelons asiatiques : pourquoi agir en septembre",
+    metaTitle: "Frelons asiatiques : pourquoi agir en septembre",
     metaDescription: "En septembre et octobre, les nids de frelons asiatiques atteignent leur taille maximale. Pourquoi agir vite, et comment un drone détruit un nid en hauteur.",
     content: `
 <h2>Septembre : le mois où le danger est à son maximum</h2>
@@ -1538,7 +1675,7 @@ export const blogPosts: BlogPost[] = [
     badge: "bg-slate-100 text-slate-700",
     title: "Démoussage de toiture : pourquoi le karcher haute pression est une erreur coûteuse",
     excerpt: "Le nettoyage haute pression fragilise les tuiles et annule les garanties fabricant. Découvrez pourquoi nous appliquons, sans pression, un produit biocide autorisé, par des applicateurs certifiés Certibiocide.",
-    metaTitle: "Démoussage Toiture : Pourquoi le Karcher est une Erreur",
+    metaTitle: "Démoussage toiture : pourquoi éviter le Karcher",
     metaDescription: "La haute pression abîme les tuiles et peut annuler les garanties. Un biocide autorisé, appliqué sans pression : la méthode professionnelle et durable.",
     content: `
 <h2>Le réflexe Karcher : une idée reçue qui coûte cher</h2>
@@ -1615,7 +1752,7 @@ export const blogPosts: BlogPost[] = [
     badge: "bg-amber-50 text-amber-600",
     title: "Pluies de sable saharien : quel impact réel sur le rendement de vos panneaux solaires ?",
     excerpt: "Les épisodes de sable saharien peuvent réduire la production d'un parc photovoltaïque de 8 à 15%. Nous analysons les données et expliquons comment un nettoyage professionnel adapté restaure le rendement nominal.",
-    metaTitle: "Sable saharien : quel impact sur vos panneaux solaires ?",
+    metaTitle: "Sable saharien et panneaux solaires : l'impact",
     metaDescription: "Le sable du Sahara réduit le rendement des panneaux solaires de 8 à 15 %. Comment un nettoyage professionnel par drone restaure votre production.",
     content: `
 <h2>Un phénomène météo aux conséquences économiques réelles</h2>
@@ -1794,7 +1931,7 @@ export const blogPosts: BlogPost[] = [
     badge: "bg-blue-50 text-blue-600",
     title: "Décret Tertiaire : comment la thermographie drone vous aide à atteindre vos objectifs de -40%",
     excerpt: "Le Décret Tertiaire impose une réduction de 40% de la consommation énergétique des bâtiments de plus de 1000m² d'ici 2030. La thermographie par drone est l'outil de diagnostic le plus rapide et le plus précis.",
-    metaTitle: "Thermographie drone et Décret Tertiaire : le guide 2026",
+    metaTitle: "Thermographie drone et Décret tertiaire 2026",
     metaDescription: "Le Décret Tertiaire impose -40 % de consommation d'ici 2030. La thermographie par drone détecte les déperditions thermiques en quelques heures.",
     content: `
 <h2>Le Décret Tertiaire : une obligation légale aux conséquences financières concrètes</h2>
@@ -1873,7 +2010,7 @@ export const blogPosts: BlogPost[] = [
     badge: "bg-red-50 text-red-600",
     title: "Frelon asiatique : comment neutraliser un nid en grande hauteur sans aucun risque ?",
     excerpt: "Le frelon asiatique (Vespa velutina) est une espèce invasive classée dangereuse. Nos drones, pilotés par des opérateurs certifiés Certibiocide, permettent d'intervenir sur des nids en toiture ou sous corniche sans aucune mise en danger.",
-    metaTitle: "Destruction Nid Frelon Asiatique par Drone : Sans Risque",
+    metaTitle: "Nid de frelon asiatique en hauteur : le drone",
     metaDescription: "Nid de frelons asiatiques en hauteur ? Le drone le neutralise sous corniche, en toiture ou dans un arbre, sans danger. Occitanie et PACA.",
     content: `
 <h2>Le frelon asiatique : une espèce dangereuse et invasive</h2>

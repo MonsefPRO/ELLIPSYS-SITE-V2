@@ -5,7 +5,7 @@ import { getLang } from "@/lib/getLang";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://ellipsys-solutions.com/zone-intervention" },
-  title: "Zone d'intervention : nettoyage par drone en France",
+  title: "Zone d'intervention : nettoyage par drone",
   description: "Nos équipes couvrent toute la France, avec une priorité sur l'Occitanie et l'arc méditerranéen. Mêmes standards de qualité partout. Devis gratuit sous 24 h.",
 };
 

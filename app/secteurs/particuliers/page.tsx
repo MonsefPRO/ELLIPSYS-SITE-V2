@@ -6,7 +6,7 @@ import { getLang } from "@/lib/getLang";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://ellipsys-solutions.com/secteurs/particuliers" },
-  title: "Nettoyage par drone pour particuliers, Montpellier",
+  title: "Nettoyage par drone à Montpellier : particuliers",
   description: "Démoussage de toiture, nettoyage de façade et de panneaux solaires, nids de frelons : pour les particuliers de l'Hérault et du Gard. Devis clair, rapport photo.",
 };
 

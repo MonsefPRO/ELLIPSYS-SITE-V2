@@ -35,7 +35,7 @@ export default async function MonumentsPage() {
     },
     {
       icon: ShieldCheck, color: "text-emerald-600", bg: "bg-emerald-50",
-      title: isEn ? "ABF-approved products" : "Produits homologués ABF",
+      title: isEn ? "Products compatible with ABF requirements" : "Produits compatibles avec les exigences ABF",
       desc: isEn ? "Neutral fungicidal agents compatible with heritage conservation prescriptions. All our products are selected for their compatibility with ABF requirements." : "Agents fongicides neutres compatibles avec les prescriptions patrimoniales. Tous nos produits sont sélectionnés pour leur compatibilité avec les exigences ABF.",
     },
     {
@@ -56,7 +56,7 @@ export default async function MonumentsPage() {
       desc: isEn ? "Listed or registered Historic Monument buildings require a radically different approach. Our drones and very low-pressure spray methods allow cleaning of ashlar, traditional renders, slate or lauze roofing without any aggressive mechanical contact." : "Les édifices classés ou inscrits au titre des Monuments Historiques exigent une approche radicalement différente. Nos drones et méthodes de pulvérisation à très basse pression permettent de nettoyer pierre de taille, enduits traditionnels, toitures en ardoise ou lauze sans aucun contact mécanique agressif.",
     },
     {
-      title: isEn ? "ABF-approved products, guaranteed compliance" : "Produits homologués ABF, conformité garantie",
+      title: isEn ? "Products chosen for their compatibility with ABF requirements" : "Produits choisis pour leur compatibilité avec les exigences ABF",
       desc: isEn ? "Neutral fungicidal agents compatible with heritage conservation prescriptions. All our products are selected for their compatibility with the requirements of the Architects of Buildings of France, guaranteeing the legality and reversibility of each intervention." : "Agents fongicides neutres compatibles avec les prescriptions patrimoniales. Tous nos produits sont sélectionnés pour leur compatibilité avec les exigences des Architectes des Bâtiments de France, garantissant la légalité et la réversibilité de chaque intervention.",
     },
     {

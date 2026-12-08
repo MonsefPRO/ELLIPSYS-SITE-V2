@@ -11,7 +11,7 @@ import { getLang } from "@/lib/getLang";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://ellipsys-solutions.com/secteurs/industrie-logistique" },
-  title: "Nettoyage Drone pour Industrie, Logistique & Datacenters",
+  title: "Nettoyage par drone : industrie et logistique",
   description: "Entretien extérieur sans interruption de production (Uptime). Nettoyage de bardages et optimisation PUE pour Datacenters (Free Cooling).",
 };
 

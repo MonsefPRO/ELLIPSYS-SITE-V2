@@ -9,7 +9,7 @@ import LandingPage from "@/components/LandingPage";
  */
 const URL = "https://ellipsys-solutions.com/nettoyage-serres-photovoltaiques";
 const TITRE = "Nettoyage de serres photovoltaïques";
-const TITRE_SEO = "Nettoyage de serres photovoltaïques par drone et robot";
+const TITRE_SEO = "Nettoyage de serres photovoltaïques sans produit";
 const DESCRIPTION =
   "Nettoyage des panneaux de serres photovoltaïques par drone et robot : personne ne marche sur la couverture, aucun produit au-dessus des cultures. Devis 24 h.";
 

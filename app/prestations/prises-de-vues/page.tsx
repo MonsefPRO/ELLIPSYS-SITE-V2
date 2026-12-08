@@ -6,7 +6,7 @@ import AccordionSection from "@/components/AccordionSection";
 import { getLang } from "@/lib/getLang";
 
 export const metadata: Metadata = {
-  title: "Captation audiovisuelle et imagerie aérienne par drone",
+  title: "Prises de vues aériennes par drone",
   description: "Visuels cinématographiques 4K par drone pour l'immobilier de prestige, les domaines viticoles et l'événementiel. Prises de vues DJI Air 3S.",
   alternates: {
     canonical: "https://ellipsys-solutions.com/prestations/prises-de-vues",

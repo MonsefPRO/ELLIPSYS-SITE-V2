@@ -7,7 +7,7 @@ import { getLang } from "@/lib/getLang";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://ellipsys-solutions.com/domaines" },
-  title: "Expertises sectorielles : industrie, solaire, habitat",
+  title: "Expertises : industrie, solaire, habitat",
   description: "Des protocoles d'intervention sur mesure. Découvrez nos solutions pour l'industrie, les syndics, les monuments historiques et l'énergie solaire.",
 };
 

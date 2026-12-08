@@ -6,7 +6,7 @@ import { ArrowRight, TrendingDown, Zap, Shield, Award, ChevronRight, Phone } fro
 import AccordionSection from "@/components/AccordionSection";
 
 export const metadata: Metadata = {
-  title: "Nettoyage photovoltaïque par drone : +30% de production",
+  title: "Nettoyage photovoltaïque : +30% de production",
   description: "Nettoyage de centrales photovoltaïques par drone et robot pour exploitants, asset managers et industriels. Sans détergent. Audit de soiling gratuit.",
   keywords: [
     "nettoyage centrale photovoltaïque",

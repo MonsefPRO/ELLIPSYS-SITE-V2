@@ -7,7 +7,7 @@ import { getLang } from "@/lib/getLang";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://ellipsys-solutions.com/secteurs/energie-solaire" },
-  title: "Maintenance de parcs solaires : nettoyage robot et drone",
+  title: "Maintenance de parcs solaires : robot et drone",
   description: "Robot + drone pour la maintenance de parcs photovoltaïques : jusqu'à 1 200 m²/h (≈ 2 MWc/jour), pentes de 25°, sans détergent. Gain de rendement mesurable.",
 };
 

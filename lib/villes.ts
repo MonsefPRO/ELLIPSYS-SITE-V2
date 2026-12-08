@@ -312,6 +312,7 @@ export const VILLES: Record<string, VilleData> = {
       "Perpignan cumule deux caractéristiques qui en font un terrain particulier : le département des Pyrénées-Orientales est l'un des plus ensoleillés de France, et l'un des plus ventés. Cet ensoleillement a fait du Roussillon un territoire à très forte densité photovoltaïque, des toitures résidentielles aux grandes centrales au sol du secteur de Rivesaltes et des Corbières.",
       "La tramontane, elle, est un facteur d'encrassement largement sous-estimé. Elle souffle fort et souvent, et transporte en permanence des particules fines : poussières de garrigue, sables, résidus agricoles. Sur un panneau photovoltaïque, cela signifie un réencrassement rapide entre deux pluies, et dans un département où les précipitations sont rares, la pluie ne joue pratiquement pas son rôle de nettoyage naturel. C'est le contexte où l'écart de rendement entre un parc entretenu et un parc laissé en l'état est le plus élevé.",
       "Sur les panneaux solaires du Roussillon, trois sources d'encrassement se cumulent. La tramontane d'abord, qui charge les modules en poussières de la plaine, des vignes et des vergers. Les épisodes de sable saharien ensuite, plusieurs fois par an : leur argile forme avec une pluie faible une pellicule adhérente que l'averse suivante ne rince pas. L'environnement agricole enfin, avec les serres photovoltaïques et les hangars équipés de la plaine maraîchère et arboricole, exposés aux poussières de travail du sol, aux pollens et aux fientes. Nous nettoyons ces installations par robot ou par drone, à l'eau filtrée et sans détergent, sans que personne ne marche sur la couverture, une précaution indispensable sur une serre ou sur un hangar aux plaques fragiles.",
+      "Pour les professionnels du 66, le nettoyage de panneaux solaires porte sur trois familles d'installations. Les centrales au sol, que nous nettoyons toutes au robot. Les serres et hangars photovoltaïques de la plaine du Roussillon. Les projets agrivoltaïques enfin, au-dessus de vignes, de vergers ou de prairies, où aucun produit ne doit retomber sur les cultures ni sur les animaux. Sur la bande littorale, de Canet-en-Roussillon à Argelès-sur-Mer, s'ajoute le sel marin porté par les vents de mer : un dépôt fin qui retient l'humidité et la poussière, et qu'une eau peu minéralisée retire sans laisser de traces. Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; dans les Pyrénées-Orientales, nous intervenons sur projet, avec la même méthode et les mêmes pilotes.",
     ],
     facteurs: [
       {
@@ -326,10 +327,15 @@ export const VILLES: Record<string, VilleData> = {
         titre: "Chaleur estivale extrême",
         texte: "Les fortes chaleurs cuisent littéralement les salissures sur le verre des panneaux et sur les enduits de façade. Un dépôt laissé une saison entière adhère beaucoup plus fortement qu'un dépôt récent.",
       },
+      {
+        titre: "Sel marin sur le littoral",
+        texte: "De Canet-en-Roussillon à Argelès-sur-Mer, les vents de mer déposent un voile salin sur les modules. Il retient l'humidité et la poussière, et forme avec le sable un film que la pluie rare ne rince pas. Un rinçage à l'eau peu minéralisée le retire sans laisser de traces.",
+      },
     ],
     typologies: [
       "Centrales photovoltaïques au sol du secteur de Rivesaltes",
       "Serres et hangars agricoles photovoltaïques de la plaine du Roussillon",
+      "Installations agrivoltaïques au-dessus de vignes, de vergers ou de prairies",
       "Toitures en tuile catalane",
       "Mas catalans et bâti rural du Roussillon",
       "Façades enduites du centre historique",
@@ -347,6 +353,10 @@ export const VILLES: Record<string, VilleData> = {
     ],
     faq: [
       {
+        q: "Qui nettoie les centrales solaires et les panneaux des professionnels à Perpignan ?",
+        r: "Ellipsys Solutions, basée à Montpellier, intervient dans les Pyrénées-Orientales sous 72 h : centrales au sol, serres et hangars photovoltaïques, installations agrivoltaïques, toitures d'entreprises. Toutes les centrales sont nettoyées au robot, les toitures et les serres par robot ou par drone, à l'eau filtrée et sans détergent. Nos chantiers documentés, 143 000 m² de centrales au sol, sont présentés sur notre page réalisations.",
+      },
+      {
         q: "Le nettoyage d'une centrale photovoltaïque est-il rentable dans le 66 ?",
         r: "C'est précisément le département où il l'est le plus, pour une raison simple : le déficit de pluie. Ailleurs, une partie du dépôt part naturellement. Ici, non, il s'accumule. L'écart de production entre un parc entretenu et un parc négligé y est donc plus élevé que la moyenne nationale. Nous quantifions ce gain avant intervention plutôt que d'annoncer un pourcentage générique.",
       },
@@ -357,6 +367,14 @@ export const VILLES: Record<string, VilleData> = {
       {
         q: "Intervenez-vous sur les grandes centrales au sol ?",
         r: "Oui. C'est le domaine du robot plutôt que du drone : jusqu'à 1 200 m² par heure, brosse de 1,20 m, franchissement de pentes jusqu'à 25°. Sur une centrale de plusieurs hectares, nous établissons un planning par tables et un rapport de production avant / après.",
+      },
+      {
+        q: "Le sel marin pose-t-il problème aux panneaux solaires en bord de mer ?",
+        r: "Il encrasse plus vite. Le voile salin déposé par les vents de mer retient l'humidité et la poussière, et forme un film que la pluie, rare dans le 66, ne rince pas. Nous le retirons à l'eau peu minéralisée, avec une brosse souple, sans détergent ni haute pression. Si nous relevons des traces de corrosion sur un cadre ou un connecteur, nous les signalons à l'exploitant sans y toucher.",
+      },
+      {
+        q: "Comment nettoyer une installation agrivoltaïque dans les Pyrénées-Orientales ?",
+        r: "Sans aucun produit chimique, puisque l'eau retombe sur les vignes, les vergers ou les prairies. Nous travaillons à l'eau filtrée, par robot ou par drone selon la hauteur et la structure, et nous calons le passage avec l'exploitant : hors traitements, hors vendanges ou récoltes, troupeau déplacé si besoin.",
       },
       {
         q: "Comment nettoyer des panneaux solaires à Perpignan après un épisode de sable saharien ?",
@@ -385,6 +403,7 @@ export const VILLES: Record<string, VilleData> = {
       "Toulouse impose une contrainte matériau que l'on ne rencontre nulle part ailleurs en Occitanie : la brique foraine. Cette brique de terre cuite plate, qui donne à la ville sa couleur, est extrêmement poreuse. Un nettoyage haute pression la décape en surface, ouvre ses pores et garantit un réencrassement plus rapide qu'avant l'intervention, c'est l'erreur la plus fréquente et la plus coûteuse sur le bâti toulousain.",
       "Le climat toulousain, plus humide et moins venté que celui du littoral méditerranéen, aggrave le problème. L'humidité entretenue par la Garonne et les précipitations plus régulières favorisent nettement les développements de mousses et d'algues, en particulier sur les toitures en tuile canal des versants nord et sur les soubassements de façade. Sur le plan professionnel, le bassin toulousain concentre par ailleurs un tissu aéronautique et logistique dense, Blagnac, Colomiers, Labège, dont les bardages et toitures de très grande surface relèvent typiquement de notre méthode.",
       "En Haute-Garonne, nous avons nettoyé au robot deux centrales photovoltaïques au sol : Lapeyrouse-Fossat (30 000 m², septembre 2026) et Miremont (60 000 m², octobre 2026), avec deux pilotes sur site, une brosse rotative souple et de l'eau filtrée, sans détergent.",
+      "Pour les professionnels, le nettoyage de panneaux solaires autour de Toulouse concerne trois types d'installations. Les centrales au sol d'abord, que nous nettoyons toutes au robot, comme à Lapeyrouse-Fossat et à Miremont. Les toitures agricoles et industrielles ensuite : hangars du Lauragais et du nord toulousain, entrepôts et bâtiments d'activité de la périphérie. Personne ne marche sur les modules : le robot travaille sur le champ de panneaux jusqu'à 25° de pente, le drone prend le relais au-delà. Les ombrières de parking enfin, nettoyées par zones sans fermer le parking. Partout, l'eau est filtrée, sans détergent ni haute pression, et l'installation continue de produire pendant l'intervention.",
     ],
     facteurs: [
       {
@@ -399,6 +418,10 @@ export const VILLES: Record<string, VilleData> = {
         titre: "Pollens et pollution urbaine",
         texte: "Les alignements de platanes et le trafic du périphérique produisent un dépôt organique et particulaire qui s'incruste dans la porosité de la brique et des enduits.",
       },
+      {
+        titre: "Vent d'autan et poussières agricoles",
+        texte: "Le vent d'autan, sec et souvent fort, souffle du sud-est sur le Lauragais et l'agglomération. Il dépose sur les panneaux solaires les poussières des terres cultivées, surtout après les moissons et les travaux du sol. Sur les hangars et les centrales, ce film s'ajoute aux pollens et aux fientes.",
+      },
     ],
     typologies: [
       "Façades en brique foraine du centre-ville",
@@ -408,6 +431,9 @@ export const VILLES: Record<string, VilleData> = {
       "Parcs d'activité et bureaux de Labège et Basso Cambo",
       "Résidences et copropriétés de Rangueil et des Minimes",
       "Centrales photovoltaïques au sol du sud toulousain",
+      "Hangars agricoles photovoltaïques du Lauragais et du nord toulousain",
+      "Toitures photovoltaïques d'entrepôts et de bâtiments logistiques",
+      "Ombrières photovoltaïques de parkings d'entreprises",
     ],
     quartiers: [
       "Capitole", "Saint-Cyprien", "Les Minimes", "Rangueil", "Purpan",
@@ -420,16 +446,28 @@ export const VILLES: Record<string, VilleData> = {
     ],
     faq: [
       {
+        q: "Qui nettoie les panneaux solaires des professionnels à Toulouse ?",
+        r: "Ellipsys Solutions, basée à Montpellier, nettoie les panneaux solaires des professionnels en Haute-Garonne : centrales au sol, toitures agricoles et industrielles, ombrières de parking. Toutes les centrales sont nettoyées au robot, les toitures par robot ou par drone, à l'eau filtrée et sans détergent. Nos références dans le département : Lapeyrouse-Fossat (30 000 m², septembre 2026) et Miremont (60 000 m², octobre 2026).",
+      },
+      {
+        q: "Nettoyez-vous des centrales solaires autour de Toulouse ?",
+        r: "Oui. En Haute-Garonne, nous avons nettoyé la centrale au sol de Lapeyrouse-Fossat (30 000 m², septembre 2026) puis celle de Miremont (60 000 m², octobre 2026), à chaque fois avec deux pilotes et notre robot à brosses souples, sans détergent. Les photos de ces chantiers sont sur notre page réalisations.",
+      },
+      {
+        q: "Comment nettoyez-vous les panneaux d'un hangar agricole ou d'un entrepôt en Haute-Garonne ?",
+        r: "Sans que personne ne marche sur les modules ni sur la couverture. Le robot travaille directement sur le champ de panneaux jusqu'à 25° de pente ; au-delà, ou sur les pans difficiles d'accès, nous passons par drone. L'eau est filtrée, sans détergent ni haute pression. Sur une exploitation, nous calons le passage après les moissons et hors des périodes de traitement.",
+      },
+      {
+        q: "Nettoyez-vous les ombrières photovoltaïques de parking autour de Toulouse ?",
+        r: "Oui. Nous travaillons par zones successives : seule la zone en cours est neutralisée et le reste du parking reste ouvert. Les fientes, les particules de freinage et les résidus d'échappement forment un dépôt gras que la pluie ne retire pas ; une brosse souple et de l'eau filtrée le retirent sans abîmer le verre.",
+      },
+      {
         q: "Peut-on nettoyer une façade en brique foraine sans la dégrader ?",
         r: "Oui, mais uniquement à basse pression. La brique foraine est poreuse : un karcher retire la croûte de surface, met à nu une matière plus absorbante et provoque un réencrassement accéléré. Nous travaillons à l'eau filtrée basse pression, sans abrasion mécanique du support.",
       },
       {
         q: "Intervenez-vous sur les sites industriels de Blagnac et Colomiers ?",
         r: "Oui. Bardages de grande hauteur, toitures d'entrepôts, verrières, groupes froids en toiture : ce sont des surfaces où l'échafaudage et la nacelle imposent un arrêt d'exploitation. Notre méthode s'exécute sans emprise au sol et sans interruption d'activité, avec un plan de prévention en amont.",
-      },
-      {
-        q: "Nettoyez-vous des centrales solaires autour de Toulouse ?",
-        r: "Oui. En Haute-Garonne, nous avons nettoyé la centrale au sol de Lapeyrouse-Fossat (30 000 m², septembre 2026) puis celle de Miremont (60 000 m², octobre 2026), à chaque fois avec deux pilotes et notre robot à brosses souples, sans détergent. Les photos de ces chantiers sont sur notre page réalisations.",
       },
       {
         q: "Toulouse est à quelle distance de vos équipes ?",

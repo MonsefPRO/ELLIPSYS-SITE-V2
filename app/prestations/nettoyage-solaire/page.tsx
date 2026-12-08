@@ -7,7 +7,7 @@ import { getLang } from "@/lib/getLang";
 import { LiensUtiles } from "@/components/LiensUtiles";
 
 export const metadata: Metadata = {
-  title: "Nettoyage parc solaire et panneaux : robot et drone",
+  title: "Nettoyage de panneaux solaires : robot et drone",
   description: "Nettoyage de parcs solaires, centrales au sol, ombrières de parking et centrales agrivoltaïques par robot et drone. Jusqu'à +30 % de rendement. Devis 24 h.",
   alternates: {
     canonical: "https://ellipsys-solutions.com/prestations/nettoyage-solaire",

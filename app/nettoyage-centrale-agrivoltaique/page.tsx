@@ -9,7 +9,7 @@ import LandingPage from "@/components/LandingPage";
  */
 const URL = "https://ellipsys-solutions.com/nettoyage-centrale-agrivoltaique";
 const TITRE = "Nettoyage de centrale agrivoltaïque";
-const TITRE_SEO = "Agrivoltaïsme : nettoyage des panneaux agrivoltaïques";
+const TITRE_SEO = "Agrivoltaïsme : nettoyage des panneaux";
 const DESCRIPTION =
   "Nettoyage de panneaux en agrivoltaïsme : sans produit chimique au-dessus des cultures et des animaux, planifié avec l'exploitation agricole. Devis 24 h.";
 

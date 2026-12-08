@@ -6,7 +6,7 @@ import LandingPage from "@/components/LandingPage";
  * Cible particuliers + copropriétés (cycle de décision plus long).
  */
 export const metadata: Metadata = {
-  title: "Nettoyage de façade à Montpellier, sans échafaudage",
+  title: "Nettoyage de façade Montpellier sans échafaudage",
   description:
     "Nettoyage de façade par drone à Montpellier et en Occitanie : enduit, pierre, crépi, bardage. Sans nacelle ni échafaudage, sans fermer la rue. Devis 24 h.",
   alternates: { canonical: "https://ellipsys-solutions.com/nettoyage-facade-montpellier" },

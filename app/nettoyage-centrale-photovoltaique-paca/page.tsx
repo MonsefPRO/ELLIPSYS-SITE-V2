@@ -50,6 +50,11 @@ export default function Page() {
       }}
       benefices={[
         {
+          titre: "Bouches-du-Rhône et Var : chaque secteur s'encrasse à sa façon",
+          texte:
+            "Autour de Marseille, Aix-en-Provence, Arles et Istres, le mistral charge les modules en poussières sèches de la plaine de la Crau et des zones d'activité, et la Camargue ajoute le sel. Dans le Var, de Toulon à Fréjus, les embruns et le sable saharien dominent. Centrales au sol, toitures d'entrepôts ou de hangars, ombrières de parking : nous nettoyons toutes les centrales au robot, les toitures par robot ou par drone, à l'eau filtrée sans détergent.",
+        },
+        {
           titre: "Le mistral et le sable, deux sources d'encrassement",
           texte:
             "Le mistral transporte en permanence des poussières sèches, et les épisodes de sable saharien recouvrent les modules plusieurs fois par an. Les étés secs privent en plus les panneaux du rinçage naturel de la pluie.",
@@ -108,6 +113,19 @@ export default function Page() {
           r: "Oui : Bouches-du-Rhône, Vaucluse, Var, Alpes-de-Haute-Provence, Hautes-Alpes et Alpes-Maritimes. Basés à Montpellier, nous rejoignons le Vaucluse et les Bouches-du-Rhône en une à deux heures de route, et nous organisons des tournées pour les sites plus éloignés.",
         },
         {
+          q: "Nettoyez-vous les panneaux solaires dans les Bouches-du-Rhône, à Marseille, Aix, Arles ou Istres ?",
+          r: "Oui. Nous intervenons sur les centrales au sol, les toitures photovoltaïques d'entrepôts et de bâtiments d'activité, et les ombrières de parking du département. Toutes les centrales sont nettoyées au robot, à l'eau filtrée, sans détergent ni haute pression, pendant que l'installation continue de produire. Le mistral et le sable saharien imposent souvent un passage avant le printemps.",
+        },
+        {
+          q: "Intervenez-vous dans le Var, à Toulon et à Fréjus ?",
+          r: "Oui, sur projet planifié, en regroupant les sites d'une même zone pour limiter le coût de déplacement depuis Montpellier. Sur le littoral varois, le sel des embruns forme avec la poussière et le sable un film que la pluie rince mal ; une eau peu minéralisée et une brosse souple le retirent sans laisser de traces.",
+        },
+        {
+          q: "Comment nettoyez-vous les ombrières et les toitures photovoltaïques en Provence ?",
+          r: "Sans que personne ne marche sur les modules. Sur une toiture, le robot travaille jusqu'à 25° de pente et le drone prend le relais au-delà. Sur une ombrière, nous avançons par zones : seule la zone en cours est neutralisée, le reste du parking reste ouvert. Dans les deux cas, eau filtrée, sans détergent ni haute pression.",
+        },
+
+        {
           q: "Faut-il arrêter la centrale pendant le nettoyage ?",
           r: "Non. Le robot travaille rangée par rangée et seul le périmètre de sécurité immédiat est neutralisé. Le reste de la centrale continue d'injecter pendant toute l'intervention.",
         },
@@ -138,6 +156,7 @@ export default function Page() {
         { href: "/nettoyage-centrale-solaire", label: "Nettoyage de centrale solaire" },
         { href: "/nettoyage-centrale-photovoltaique-occitanie", label: "Centrales en Occitanie" },
         { href: "/nettoyage-robotise-centrale-photovoltaique", label: "Nettoyage robotisé de centrale" },
+        { href: "/intervention/marseille", label: "Intervention à Marseille" },
       ]}
     />
   );

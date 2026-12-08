@@ -7,7 +7,7 @@ import { getLang } from "@/lib/getLang";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://ellipsys-solutions.com/secteurs/immobilier-syndics" },
-  title: "Nettoyage Drone pour Immobilier & Syndics de Copropriété",
+  title: "Nettoyage par drone pour syndics de copropriété",
   description: "Accompagnement des gestionnaires immobiliers. Rapports techniques avec photos pour AG, devis détaillés, interventions sans nacelle.",
 };
 
