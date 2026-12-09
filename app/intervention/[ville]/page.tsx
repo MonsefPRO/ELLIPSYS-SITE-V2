@@ -49,16 +49,21 @@ const DEFAULT_IMAGE = "/images/Toiture.webp";
 
 // Maillage entre pages ville : uniquement des villes enrichies (indexables).
 const VILLES_VOISINES: Record<string, string[]> = {
-  "montpellier": ["sete", "nimes", "beziers", "ales"],
+  "montpellier": ["sete", "nimes", "beziers", "agde", "ales"],
   "nimes": ["avignon", "ales", "montpellier", "marseille"],
-  "beziers": ["narbonne", "sete", "montpellier", "perpignan"],
-  "sete": ["montpellier", "beziers", "nimes", "narbonne"],
-  "perpignan": ["narbonne", "beziers", "toulouse", "montpellier"],
-  "toulouse": ["narbonne", "perpignan", "beziers", "montpellier"],
-  "marseille": ["avignon", "nimes", "montpellier"],
-  "avignon": ["nimes", "marseille", "ales", "montpellier"],
-  "narbonne": ["beziers", "perpignan", "toulouse", "sete"],
+  "beziers": ["narbonne", "agde", "sete", "montpellier", "carcassonne"],
+  "sete": ["montpellier", "agde", "beziers", "nimes"],
+  "perpignan": ["narbonne", "carcassonne", "beziers", "toulouse"],
+  "toulouse": ["carcassonne", "narbonne", "perpignan", "montpellier"],
+  "marseille": ["aix-en-provence", "toulon", "avignon", "nimes"],
+  "avignon": ["nimes", "aix-en-provence", "marseille", "ales"],
+  "narbonne": ["beziers", "carcassonne", "perpignan", "agde"],
   "ales": ["nimes", "montpellier", "avignon"],
+  "aix-en-provence": ["marseille", "toulon", "avignon", "nimes"],
+  "toulon": ["marseille", "aix-en-provence", "nice", "avignon"],
+  "nice": ["toulon", "aix-en-provence", "marseille"],
+  "carcassonne": ["narbonne", "toulouse", "perpignan", "beziers"],
+  "agde": ["beziers", "sete", "montpellier", "narbonne"],
 };
 const VOISINES_DEFAUT = ["montpellier", "nimes", "marseille", "toulouse"];
 

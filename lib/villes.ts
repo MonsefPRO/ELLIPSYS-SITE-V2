@@ -749,6 +749,380 @@ export const VILLES: Record<string, VilleData> = {
       },
     ],
   },
+
+  // ────────────────────────────────────────────────────────────────────────
+  "aix-en-provence": {
+    slug: "aix-en-provence",
+    nom: "Aix-en-Provence",
+    departement: "Bouches-du-Rhône",
+    codeDept: "13",
+    region: "Provence-Alpes-Côte d'Azur",
+    delai: "Sous 5 jours ouvrés",
+    accroche: "Mistral, pierre de Bibémus et pôle d'activités des Milles : panneaux solaires, toitures et façades nettoyés par robot et drone.",
+    titreSeo: "Nettoyage panneaux solaires à Aix-en-Provence",
+    descriptionSeo:
+      "Aix-en-Provence (13) : nettoyage de panneaux solaires au robot, démoussage de toiture et façades en pierre par drone, sans échafaudage. Devis sous 24 h.",
+    intro: [
+      "Aix-en-Provence n'a ni le sel de Marseille ni le port de Fos, mais elle a ses propres contraintes. Le centre ancien, couvert par un plan de sauvegarde et de mise en valeur, est bâti en grande partie en molasse : la pierre de Bibémus, d'un ocre naturel, orne de nombreux hôtels particuliers des XVIIe et XVIIIe siècles, et la pierre de Rognes, jaune doré, lui a succédé. Ce sont des calcaires tendres, faciles à tailler, et tout aussi faciles à abîmer : un jet haute pression creuse la surface et la rend plus absorbante qu'avant.",
+      "Loin de la mer, le climat aixois est plus contrasté que sur le littoral : plus chaud l'été, plus frais l'hiver, avec un mistral qui balaie le bassin. Ce vent sec dépose sur les toitures et les panneaux solaires les poussières des terres agricoles et des chantiers, et les épisodes de sable saharien s'y ajoutent plusieurs fois par an. Au printemps, les cyprès et les platanes, du cours Mirabeau aux haies des campagnes, couvrent les surfaces d'un voile de pollen.",
+      "Pour les professionnels, le nettoyage de panneaux solaires autour d'Aix porte sur trois familles d'installations. Les centrales au sol du Pays d'Aix, comme celles de Mallemort, sur une ancienne friche industrielle, ou de La Fare-les-Oliviers, que nous nettoyons toutes au robot, sans arrêt de production. Les toitures photovoltaïques des entrepôts et des bâtiments d'activité, nombreuses sur le pôle d'activités d'Aix-en-Provence, l'une des plus grandes zones économiques du département, et autour de Rousset et de Gardanne. Les ombrières de parking enfin, nettoyées par zones sans fermer le parking. Le robot travaille sur le champ de panneaux jusqu'à 25° de pente, le drone prend le relais au-delà ; l'eau est filtrée, sans détergent ni haute pression.",
+      "Côté toitures et façades, nous démoussons par drone les tuiles canal des bastides et des lotissements du Pays d'Aix, sans que personne ne marche sur la couverture, et nous nettoyons à basse pression les façades enduites et les bardages des bâtiments tertiaires. Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; à Aix-en-Provence, nous intervenons sur projet, avec la même méthode et les mêmes pilotes.",
+    ],
+    facteurs: [
+      {
+        titre: "Mistral et poussières de l'intérieur des terres",
+        texte: "Loin du littoral, le mistral ne porte pas de sel mais des poussières sèches : terres agricoles de la vallée de l'Arc et de la Durance, carrières, chantiers. Elles se déposent en film régulier sur les modules et sur les rives basses des toitures, là où la pluie s'écoule mal.",
+      },
+      {
+        titre: "Molasse tendre du centre ancien",
+        texte: "La pierre de Bibémus et la pierre de Rognes sont des calcaires tendres. Un nettoyage abrasif ou à haute pression emporte la couche de surface et accélère le réencrassement. Elles se nettoient à basse pression, après un essai sur une zone témoin.",
+      },
+      {
+        titre: "Pollens de cyprès et de platane",
+        texte: "Le Pays d'Aix est planté de haies de cyprès et d'alignements de platanes. Leurs pollens, au début du printemps, forment avec la poussière un dépôt collant sur les panneaux solaires et les verrières, que les rares pluies de saison ne retirent pas.",
+      },
+      {
+        titre: "Écarts de température marqués",
+        texte: "Étés très chauds et nuits d'hiver froides : les dépôts cuisent sur le verre en été, et les pans de toiture au nord gardent l'humidité en hiver, ce qui favorise mousses et lichens sur les tuiles canal.",
+      },
+    ],
+    typologies: [
+      "Hôtels particuliers en pierre de Bibémus et de Rognes du centre ancien",
+      "Bastides et mas du Pays d'Aix en tuile canal",
+      "Lotissements et villas de Puyricard, Luynes et Les Milles",
+      "Entrepôts et bâtiments d'activité du pôle d'activités d'Aix-en-Provence",
+      "Toitures photovoltaïques de bâtiments industriels autour de Rousset et Gardanne",
+      "Centrales photovoltaïques au sol du Pays d'Aix",
+      "Ombrières photovoltaïques de parkings tertiaires et commerciaux",
+    ],
+    quartiers: ["Centre ancien", "Quartier Mazarin", "Jas de Bouffan", "Encagnane", "Pont de l'Arc", "Les Milles", "Luynes", "Puyricard"],
+    communes: ["Le Tholonet", "Meyreuil", "Gardanne", "Bouc-Bel-Air", "Cabriès", "Venelles", "Éguilles", "Saint-Cannat", "Lambesc", "Rousset", "Trets", "Fuveau", "Pertuis", "La Fare-les-Oliviers"],
+    faq: [
+      {
+        q: "Qui nettoie les panneaux solaires des professionnels à Aix-en-Provence ?",
+        r: "Ellipsys Solutions, basée au 159 rue de Thor à Montpellier, intervient dans le Pays d'Aix sur les centrales au sol, les toitures d'entrepôts et de bâtiments d'activité et les ombrières de parking. Toutes les centrales sont nettoyées au robot, les toitures par robot ou par drone, à l'eau filtrée et sans détergent. Nos chantiers documentés, en Haute-Garonne et en Saône-et-Loire, sont présentés sur notre page réalisations ; dans les Bouches-du-Rhône, nous intervenons sur projet.",
+      },
+      {
+        q: "Nettoyez-vous les centrales photovoltaïques au sol dans les Bouches-du-Rhône ?",
+        r: "Oui, toujours au robot : brosse rotative souple, eau filtrée, sans détergent ni haute pression, pendant que la centrale continue de produire. Un repérage par drone précède l'intervention. Plusieurs sites du département peuvent être regroupés dans une même tournée, ce qui réduit le coût par site. Le tarif dépend de la surface et de l'accès : il est établi sur devis.",
+      },
+      {
+        q: "Peut-on démousser une toiture par drone à Aix-en-Provence ?",
+        r: "Oui. Le drone pulvérise un produit biocide autorisé, appliqué par des applicateurs certifiés Certibiocide, à pression contrôlée et sans que personne ne monte sur les tuiles canal. Le vol est préparé selon le scénario STS-01 et déclaré à la DGAC. La meilleure période est la fin de l'été ou l'automne, par temps sec et sans mistral.",
+      },
+      {
+        q: "Comment nettoyer une façade en pierre de Bibémus ou de Rognes ?",
+        r: "À basse pression, sans abrasion, après un essai sur une zone témoin. Ces molasses sont tendres : un nettoyage agressif emporte la surface et la rend plus absorbante. Dans le secteur sauvegardé, un nettoyage d'entretien qui ne change pas l'aspect de la façade se distingue d'un ravalement, qui relève d'une autorisation : nous qualifions votre cas avant le devis.",
+      },
+      {
+        q: "Le mistral empêche-t-il d'intervenir à Aix ?",
+        r: "Il impose de choisir les jours, pas de renoncer. Les vols de drone sont positionnés sur les fenêtres de vent favorables. Sur une centrale au sol ou une grande toiture plane, le robot n'est pas sensible au vent.",
+      },
+      {
+        q: "Quel délai pour une intervention à Aix-en-Provence ?",
+        r: "Aix est à environ 1 h 45 de route de Montpellier. Nous y intervenons sur projet planifié, avec une mobilisation de l'ordre de 5 jours ouvrés et un devis gratuit sous 24 h. Pour les démarches drone en zone peuplée, comptez un délai supplémentaire.",
+      },
+    ],
+  },
+
+  // ────────────────────────────────────────────────────────────────────────
+  toulon: {
+    slug: "toulon",
+    nom: "Toulon",
+    departement: "Var",
+    codeDept: "83",
+    region: "Provence-Alpes-Côte d'Azur",
+    delai: "Sous 5 jours ouvrés",
+    accroche: "Mistral sur la rade, embruns et parcs solaires du Var : centrales au robot, toitures et façades par drone, sans échafaudage.",
+    titreSeo: "Nettoyage panneaux solaires et façade à Toulon",
+    descriptionSeo:
+      "Toulon (83) : nettoyage de centrales solaires au robot, de toitures et façades par drone, embruns et mistral pris en compte, sans échafaudage. Devis 24 h.",
+    intro: [
+      "Toulon cumule deux expositions que peu de villes réunissent : le mistral, qui s'engouffre dans la rade avec des rafales fortes et fréquentes, et la mer, qui borde la ville sur toute sa longueur. Le mistral remet en suspension les poussières de l'arrière-pays et porte les embruns loin dans les quartiers ; sur un panneau solaire comme sur une façade, cela donne un film de sel et de particules fines qui retient l'humidité et que la pluie, rare l'été, ne rince pas.",
+      "Le bâti toulonnais est contrasté. La vieille ville et la haute ville du XIXe siècle alignent des immeubles enduits et des façades en pierre dans des rues étroites, souvent en pente au pied du Faron, où un échafaudage suppose une autorisation de voirie et plusieurs semaines d'emprise. Le Mourillon, Cap Brun et les collines du littoral concentrent des villas en tuile canal exposées au sel. Le long de l'A57 et autour de La Garde, de La Valette-du-Var et de La Seyne, les zones d'activité ajoutent les toitures et les bardages de grande surface, typiquement adaptés au robot et au drone.",
+      "Le Var est, après les Bouches-du-Rhône, le département d'Occitanie et de PACA qui compte le plus de puissance photovoltaïque en grandes unités : au 31 août 2026, le registre national y recense 74 installations d'au moins 1 MW, pour 431,8 MW. Ce sont souvent des centrales au sol en zone de garrigue et de forêt, comme celles de Mazaugues ou du Val, où les pins couvrent les modules de pollen jaune au printemps et où le débroussaillement encadre l'accès au site. Nous les nettoyons toutes au robot, à l'eau filtrée, sans détergent ni haute pression, pendant que la centrale produit.",
+      "Pour les toitures d'entreprises, les hangars et les ombrières de parking, personne ne marche sur les modules : le robot travaille jusqu'à 25° de pente, le drone prend le relais au-delà. Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; dans le Var, nous intervenons sur projet, avec la même méthode et les mêmes pilotes.",
+    ],
+    facteurs: [
+      {
+        titre: "Mistral dans la rade",
+        texte: "Le mistral souffle fort et souvent sur Toulon. Il dépose un mélange de poussières et de sel sur les surfaces exposées au nord-ouest, et sollicite les fixations des panneaux et des tuiles. Les vols de drone sont calés sur les fenêtres de vent favorables.",
+      },
+      {
+        titre: "Embruns et corrosion",
+        texte: "Du port au Mourillon et à La Seyne, l'air salin laisse un voile blanchâtre sur les enduits et un film sur les modules. Nous le retirons à l'eau peu minéralisée, et nous signalons à l'exploitant les traces de corrosion sur les cadres ou les fixations sans y toucher.",
+      },
+      {
+        titre: "Pollen de pin et garrigue",
+        texte: "Les forêts de pins de l'arrière-pays varois couvrent au printemps toutes les surfaces d'une fine couche jaune. Sur les centrales au sol en zone boisée, ce dépôt s'ajoute aux poussières de garrigue soulevées par le vent.",
+      },
+      {
+        titre: "Sable saharien",
+        texte: "Plusieurs épisodes par an déposent une argile fine qui forme avec une pluie faible une pellicule adhérente. Mieux vaut vérifier la production avant de nettoyer, plutôt que de nettoyer par principe après chaque épisode.",
+      },
+    ],
+    typologies: [
+      "Immeubles enduits de la vieille ville et de la haute ville",
+      "Villas en tuile canal du Mourillon, de Cap Brun et des collines",
+      "Résidences et copropriétés du littoral exposées aux embruns",
+      "Entrepôts et bâtiments d'activité de La Garde, La Valette-du-Var et La Seyne",
+      "Centrales photovoltaïques au sol du Var, en zone de garrigue et de forêt",
+      "Toitures photovoltaïques de hangars et de bâtiments agricoles du Var intérieur",
+      "Ombrières photovoltaïques de parkings commerciaux",
+    ],
+    quartiers: ["Haute ville", "Basse ville", "Le Mourillon", "Cap Brun", "Saint-Jean-du-Var", "Pont-du-Las", "La Serinette", "Les Routes"],
+    communes: ["La Seyne-sur-Mer", "La Garde", "La Valette-du-Var", "Le Pradet", "Six-Fours-les-Plages", "Sanary-sur-Mer", "Ollioules", "Hyères", "La Crau", "Le Revest-les-Eaux", "Solliès-Pont", "Carqueiranne", "Bandol", "Saint-Mandrier-sur-Mer"],
+    faq: [
+      {
+        q: "Qui nettoie les panneaux solaires des professionnels à Toulon ?",
+        r: "Ellipsys Solutions, basée au 159 rue de Thor à Montpellier, intervient dans le Var sur les centrales au sol, les toitures d'entrepôts et de hangars et les ombrières de parking. Toutes les centrales sont nettoyées au robot, les toitures par robot ou par drone, à l'eau filtrée et sans détergent. Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; dans le Var, nous intervenons sur projet.",
+      },
+      {
+        q: "Comment nettoyez-vous une centrale photovoltaïque au sol dans le Var ?",
+        r: "Au robot, avec une brosse rotative souple et de l'eau filtrée, sans détergent ni haute pression, pendant que la centrale continue de produire. Un repérage par drone précède l'intervention. En zone de garrigue, nous calons le passage avec l'exploitant en tenant compte du débroussaillement et des périodes à risque d'incendie. Le prix dépend de la surface et de l'accès : il est établi sur devis.",
+      },
+      {
+        q: "Le sel de la rade abîme-t-il les panneaux solaires ?",
+        r: "Il les encrasse plus vite : le voile salin retient l'humidité et la poussière, et forme un film que la pluie ne rince pas l'été. Nous le retirons à l'eau peu minéralisée et à la brosse souple. Si nous relevons des traces de corrosion sur un cadre ou un connecteur, nous les signalons à l'exploitant sans y toucher.",
+      },
+      {
+        q: "Peut-on démousser une toiture par drone à Toulon ?",
+        r: "Oui. Le drone pulvérise un produit biocide autorisé, appliqué par des applicateurs certifiés Certibiocide, à pression contrôlée, sans que personne ne marche sur les tuiles. Les vols en zone peuplée relèvent du scénario STS-01, déclaré à la DGAC, et les abords du port et des emprises militaires font l'objet de restrictions que nous vérifions avant chaque intervention.",
+      },
+      {
+        q: "Nettoyez-vous les façades de la haute ville sans échafaudage ?",
+        r: "Oui. Le drone décolle d'un point réduit et traite la façade sur toute sa hauteur, sans emprise sur la voirie. Pierre et enduits anciens sont nettoyés à basse pression, après un essai sur une zone témoin.",
+      },
+      {
+        q: "Quel délai pour une intervention à Toulon ?",
+        r: "Toulon est à environ 2 h 30 de route de Montpellier. Nous y intervenons sur projet planifié, avec une mobilisation de l'ordre de 5 jours ouvrés, et nous regroupons les sites varois dans une même tournée. Le devis est gratuit, établi sous 24 h.",
+      },
+    ],
+  },
+
+  // ────────────────────────────────────────────────────────────────────────
+  nice: {
+    slug: "nice",
+    nom: "Nice",
+    departement: "Alpes-Maritimes",
+    codeDept: "06",
+    region: "Provence-Alpes-Côte d'Azur",
+    delai: "Sous 10 jours ouvrés",
+    accroche: "Embruns, sable saharien et façades enduites à la chaux : toitures, façades et panneaux solaires nettoyés par drone et robot.",
+    titreSeo: "Nettoyage panneaux solaires et façade à Nice",
+    descriptionSeo:
+      "Nice (06) : façades enduites et toitures nettoyées par drone, panneaux solaires et ombrières par robot, sans échafaudage ni haute pression. Devis 24 h.",
+    intro: [
+      "Nice ne ressemble à aucune autre ville de notre zone. Le relief tombe directement dans la mer : collines de Cimiez, du mont Boron et de Saint-Pancrace, ruelles du Vieux-Nice, immeubles serrés le long de la Promenade. Les façades y sont pour la plupart enduites, à la chaux teintée aux ocres dans le centre ancien, en ciments colorés sur les immeubles Art déco, et la Ville encadre leur restauration par un guide du ravalement. Une eau sous haute pression décape ces enduits et fait virer leurs teintes : ils se nettoient à basse pression, avec un essai préalable.",
+      "Le climat niçois est plus doux et moins venté que celui de Toulon ou de Marseille, mais il encrasse autrement. Les embruns de la baie des Anges déposent un voile salin sur les façades et les toitures du front de mer. Les épisodes de sable saharien, fréquents sur la Côte d'Azur, laissent une argile orangée qui colle au verre. Les pluies sont rares l'été et violentes à l'automne : entre deux, rien ne rince les surfaces, puis l'humidité relance mousses et algues sur les pans de toiture au nord et les murs à l'ombre.",
+      "Les Alpes-Maritimes comptent peu de grandes installations photovoltaïques : au 31 août 2026, le registre national n'y recense que 13 installations d'au moins 1 MW, pour 90,6 MW. Le photovoltaïque des professionnels se trouve surtout sur les toitures d'entrepôts et de bâtiments d'activité de la plaine du Var et de Carros, sur les ombrières de parking et sur les bâtiments tertiaires jusqu'à Sophia Antipolis. Nous nettoyons ces installations par robot jusqu'à 25° de pente et par drone au-delà, à l'eau filtrée, sans détergent ni haute pression ; les centrales au sol, elles, sont toutes nettoyées au robot.",
+      "Nice est à plus de trois heures de route de notre base de Montpellier : nous y intervenons sur projet planifié, en regroupant les chantiers de la Côte d'Azur. Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; dans les Alpes-Maritimes, nous intervenons sur projet, avec la même méthode et les mêmes pilotes.",
+    ],
+    facteurs: [
+      {
+        titre: "Embruns de la baie des Anges",
+        texte: "Sur le front de mer et les premières collines, le sel se dépose en voile sur les enduits, les menuiseries et les modules. Il retient l'humidité et fixe la poussière. Un rinçage à l'eau peu minéralisée le retire sans laisser de traces.",
+      },
+      {
+        titre: "Sable saharien",
+        texte: "La Côte d'Azur reçoit régulièrement des poussières du Sahara. Avec une pluie faible, elles forment une pellicule d'argile adhérente sur les panneaux solaires et les façades claires, que l'averse suivante ne retire pas.",
+      },
+      {
+        titre: "Enduits à la chaux et ciments colorés",
+        texte: "Les façades du Vieux-Nice, teintées aux ocres, et les ciments colorés des immeubles Art déco sont sensibles à l'abrasion. Un nettoyage trop fort efface la teinte et la texture : il faut une basse pression et un essai sur une zone témoin.",
+      },
+      {
+        titre: "Pluies d'automne après l'été sec",
+        texte: "Les épisodes méditerranéens d'automne succèdent à des mois sans pluie. L'humidité soudaine relance mousses, lichens et algues sur les pans de toiture au nord et sur les murs des rues étroites, qui sèchent mal.",
+      },
+    ],
+    typologies: [
+      "Immeubles enduits à la chaux et teintés aux ocres du Vieux-Nice",
+      "Immeubles Belle Époque et Art déco de Cimiez et du centre",
+      "Villas et résidences en tuile canal des collines",
+      "Résidences du front de mer exposées aux embruns",
+      "Entrepôts et bâtiments d'activité de la plaine du Var et de Carros",
+      "Bâtiments tertiaires de l'Arénas et de Sophia Antipolis",
+      "Ombrières photovoltaïques de parkings commerciaux et de covoiturage",
+    ],
+    quartiers: ["Vieux-Nice", "Port", "Cimiez", "Libération", "Mont Boron", "Saint-Roch", "Arénas", "Saint-Isidore"],
+    communes: ["Saint-Laurent-du-Var", "Cagnes-sur-Mer", "Villefranche-sur-Mer", "Saint-Jean-Cap-Ferrat", "Beaulieu-sur-Mer", "La Trinité", "Saint-André-de-la-Roche", "Carros", "La Gaude", "Saint-Jeannet", "Vence", "Antibes", "Valbonne"],
+    faq: [
+      {
+        q: "Qui nettoie les panneaux solaires des professionnels à Nice ?",
+        r: "Ellipsys Solutions, basée au 159 rue de Thor à Montpellier, intervient dans les Alpes-Maritimes sur projet planifié : toitures d'entrepôts et de bâtiments d'activité, ombrières de parking, bâtiments tertiaires, et centrales au sol, toujours nettoyées au robot. Les toitures sont traitées par robot ou par drone, à l'eau filtrée et sans détergent. Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire.",
+      },
+      {
+        q: "Peut-on faire voler un drone près de l'aéroport Nice-Côte d'Azur ?",
+        r: "Les abords d'un aéroport sont soumis à des restrictions de hauteur, voire à une interdiction de vol sans autorisation. Une partie de la plaine du Var et du littoral est concernée. Nous vérifions la zone sur la carte officielle des restrictions avant chaque devis, et nous demandons les autorisations nécessaires ; ces démarches font partie de la prestation et allongent le délai.",
+      },
+      {
+        q: "Peut-on démousser une toiture par drone à Nice ?",
+        r: "Oui. Le drone pulvérise un produit biocide autorisé, appliqué par des applicateurs certifiés Certibiocide, à pression contrôlée et sans que personne ne monte sur la couverture. Le vol en zone peuplée relève du scénario STS-01, déclaré à la DGAC. Nous intervenons par temps sec et calme, de préférence entre la fin de l'été et l'automne.",
+      },
+      {
+        q: "Comment nettoyer une façade enduite du Vieux-Nice sans l'abîmer ?",
+        r: "À basse pression, sans abrasion, après un essai sur une zone témoin. Un enduit à la chaux teinté aux ocres perd sa couleur sous un jet trop fort. Un nettoyage d'entretien se distingue d'un ravalement, qui suit les règles de la Ville et peut demander une autorisation : nous qualifions votre cas avant le devis.",
+      },
+      {
+        q: "Faut-il nettoyer ses panneaux solaires après un épisode de sable saharien ?",
+        r: "Pas systématiquement. Nous comparons d'abord la production réelle à la production attendue. Si le dépôt pèse sur le rendement, nous le retirons à l'eau filtrée, avec une brosse rotative souple, sans détergent ni haute pression, ce qui ne raye pas le verre.",
+      },
+      {
+        q: "Quel délai pour une intervention à Nice ?",
+        r: "Nice est à plus de trois heures de route de Montpellier. Nous y intervenons sur projet planifié, avec une mobilisation de l'ordre de 10 jours ouvrés, et davantage si une autorisation de vol est nécessaire près de l'aéroport. Le devis est gratuit, établi sous 24 h.",
+      },
+    ],
+  },
+
+  // ────────────────────────────────────────────────────────────────────────
+  carcassonne: {
+    slug: "carcassonne",
+    nom: "Carcassonne",
+    departement: "Aude",
+    codeDept: "11",
+    region: "Occitanie",
+    delai: "Sous 72 h",
+    accroche: "Cers, humidité de l'ouest audois et parcs solaires de l'Aude : centrales au robot, toitures démoussées par drone, sans échafaudage.",
+    titreSeo: "Nettoyage panneaux solaires à Carcassonne",
+    descriptionSeo:
+      "Carcassonne (11) : nettoyage de centrales et de panneaux solaires au robot, démoussage de toiture et façades par drone, sans échafaudage. Devis 24 h.",
+    intro: [
+      "Carcassonne se trouve sur le couloir par lequel l'air atlantique rejoint la Méditerranée, entre la Montagne Noire et les Pyrénées. C'est ce qui lui donne son climat de transition : plus de jours de pluie et plus d'humidité qu'à Narbonne ou à Béziers, avec un vent d'ouest, le cers, canalisé et fréquent, et un vent marin humide venu de l'est. Pour les bâtiments, la conséquence est nette : les mousses et les lichens s'installent sur les toitures plus vite que sur le littoral, alors que le vent continue d'apporter la poussière des vignes et des terres cultivées.",
+      "Le bâti carcassonnais mêle deux villes. La Cité, ensemble fortifié inscrit au patrimoine mondial de l'UNESCO, et la bastide Saint-Louis, en contrebas, aux façades enduites et en pierre et aux toitures en tuile canal. Autour, les faubourgs et les villages du Cabardès, du Minervois et de la Malepère comptent des maisons vigneronnes, des caves coopératives et des hangars agricoles aux couvertures souvent fragiles, sur lesquelles personne ne doit marcher.",
+      "L'Aude est l'un des départements les plus équipés en grandes installations photovoltaïques : au 31 août 2026, le registre national y recense 91 installations d'au moins 1 MW, pour 406,4 MW. Beaucoup occupent des terrains délaissés, comme le parc de Montredon-des-Corbières, inauguré en juin 2026 sur une ancienne casse automobile, et plusieurs projets sont à l'étude autour de Carcassonne, à Maquens ou sur l'ancien bassin minier de Salsigne. Nous nettoyons toutes ces centrales au robot, à l'eau filtrée, sans détergent ni haute pression, pendant qu'elles produisent.",
+      "Sur les toitures d'entreprises, les hangars agricoles et les ombrières des zones d'activité de Pont-Rouge, de La Bouriette ou de Salvaza, le robot travaille jusqu'à 25° de pente et le drone prend le relais au-delà. Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; dans l'Aude, nous intervenons sur projet, avec la même méthode et les mêmes pilotes.",
+    ],
+    facteurs: [
+      {
+        titre: "Cers canalisé par le seuil de Naurouze",
+        texte: "Le cers, nom local de la tramontane quand elle souffle d'ouest, s'engouffre entre la Montagne Noire et les Pyrénées. Il maintient en suspension la poussière des vignes et des labours, qui se dépose sur les modules entre deux pluies.",
+      },
+      {
+        titre: "Humidité de l'ouest audois",
+        texte: "Plus ouvert aux influences océaniques que le littoral, le Carcassonnais connaît davantage de jours de pluie et de brouillards d'hiver. Mousses, lichens et algues colonisent vite les tuiles canal des pans au nord et les murs à l'ombre.",
+      },
+      {
+        titre: "Poussières viticoles et agricoles",
+        texte: "Cabardès, Minervois, Malepère : les travaux de la vigne et des grandes cultures produisent une poussière fine qui se fixe sur les toitures photovoltaïques des caves et des hangars, surtout en fin d'été.",
+      },
+      {
+        titre: "Écarts thermiques",
+        texte: "Gelées d'hiver et fortes chaleurs d'été font travailler les tuiles et les enduits. Une tuile déjà fragilisée ne supporte ni le pas d'un intervenant ni un jet haute pression.",
+      },
+    ],
+    typologies: [
+      "Bâti de la bastide Saint-Louis, enduits et pierre",
+      "Abords de la Cité et faubourgs anciens",
+      "Maisons vigneronnes et caves coopératives du Cabardès et du Minervois",
+      "Hangars agricoles photovoltaïques de l'Aude",
+      "Centrales photovoltaïques au sol de l'Aude",
+      "Entrepôts et bâtiments d'activité de Pont-Rouge, La Bouriette et Salvaza",
+      "Villas et lotissements en tuile canal de la périphérie",
+    ],
+    quartiers: ["Bastide Saint-Louis", "La Cité", "La Trivalle", "Grazailles", "Le Viguier", "Saint-Jacques", "Ozanam", "Pont-Rouge"],
+    communes: ["Trèbes", "Berriac", "Pennautier", "Pezens", "Villemoustaussou", "Villedubert", "Palaja", "Cazilhac", "Couffoulens", "Lavalette", "Conques-sur-Orbiel", "Villalier", "Montréal", "Salsigne"],
+    faq: [
+      {
+        q: "Qui nettoie les panneaux solaires des professionnels à Carcassonne ?",
+        r: "Ellipsys Solutions, basée au 159 rue de Thor à Montpellier, intervient dans l'Aude sous 72 h : centrales au sol, hangars agricoles et caves équipés en photovoltaïque, toitures d'entrepôts, ombrières de parking. Toutes les centrales sont nettoyées au robot, les toitures par robot ou par drone, à l'eau filtrée et sans détergent. Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; dans l'Aude, nous intervenons sur projet.",
+      },
+      {
+        q: "Nettoyez-vous les centrales photovoltaïques au sol dans l'Aude ?",
+        r: "Oui, toujours au robot : brosse rotative souple, eau filtrée, sans détergent ni haute pression, sans arrêt de production. Un repérage par drone précède l'intervention, et plusieurs centrales audoises peuvent être regroupées dans une même tournée. Le tarif dépend de la surface et de l'accès : il est établi sur devis.",
+      },
+      {
+        q: "Peut-on démousser une toiture par drone à Carcassonne ?",
+        r: "Oui, et c'est particulièrement utile ici, où l'humidité de l'ouest audois favorise les mousses. Le drone pulvérise un produit biocide autorisé, appliqué par des applicateurs certifiés Certibiocide, à pression contrôlée, sans que personne ne marche sur les tuiles. Le vol en zone peuplée relève du scénario STS-01, déclaré à la DGAC. Nous intervenons par temps sec et sans cers marqué.",
+      },
+      {
+        q: "Intervenez-vous près de la Cité ?",
+        r: "Le nettoyage d'entretien d'une façade ou le démoussage d'une toiture aux abords d'un monument protégé reste possible, mais un traitement qui change l'aspect du bâtiment relève de l'avis de l'Architecte des Bâtiments de France. Les restrictions de vol propres au site sont vérifiées avant chaque devis.",
+      },
+      {
+        q: "Nettoyez-vous les panneaux des hangars et des caves viticoles ?",
+        r: "Oui. Sur un hangar comme sur une cave, personne ne monte sur la couverture : le robot travaille sur les modules jusqu'à 25° de pente, le drone au-delà. L'eau est filtrée, sans produit chimique. Nous calons le passage hors vendanges et hors traitements de la vigne.",
+      },
+      {
+        q: "Quel délai pour une intervention à Carcassonne ?",
+        r: "Carcassonne est à environ 1 h 40 de route de Montpellier par l'A61. Nous mobilisons une équipe sous 72 h en règle générale, avec un devis gratuit établi sous 24 h.",
+      },
+    ],
+  },
+
+  // ────────────────────────────────────────────────────────────────────────
+  agde: {
+    slug: "agde",
+    nom: "Agde",
+    departement: "Hérault",
+    codeDept: "34",
+    region: "Occitanie",
+    delai: "Sous 48 h",
+    accroche: "Basalte, embruns et résidences du Cap d'Agde : toitures, façades et panneaux solaires nettoyés par drone et robot, hors saison.",
+    titreSeo: "Nettoyage panneaux solaires et toiture à Agde",
+    descriptionSeo:
+      "Agde (34) : démoussage de toiture et façades par drone, panneaux solaires au robot, du centre en basalte aux résidences du Cap d'Agde. Équipe sous 48 h.",
+    intro: [
+      "Agde est la seule ville de notre zone bâtie en pierre volcanique. Le basalte noir du mont Saint-Loup, un ancien volcan aujourd'hui éteint, a servi à construire la cathédrale Saint-Étienne, édifice fortifié du XIIe siècle, et une grande partie du centre ancien, d'où le surnom de « perle noire de la Méditerranée ». Ce basalte est une pierre dense, mais ses joints et les enduits qui l'accompagnent retiennent l'humidité et se colonisent de mousses et de lichens, que la couleur sombre de la pierre rend peu visibles jusqu'à ce qu'ils soient bien installés.",
+      "À quelques kilomètres, le Cap d'Agde raconte une autre histoire : une station créée par la Mission Racine, dessinée par l'architecte Jean Le Couteur à partir de 1963 et construite à partir de la fin des années 1960 autour du port. Ses résidences, ses toitures en tuile et ses façades enduites aux teintes régionales sont exposées en permanence aux embruns. Beaucoup sont des copropriétés de vacances, fermées une partie de l'année : c'est justement hors saison, quand la station est calme, que nous y intervenons par drone, sans échafaudage ni nacelle dans des rues que les plaisanciers et les vacanciers occupent l'été.",
+      "Le littoral agathois cumule les sources d'encrassement : le sel des vents marins, le sable des plages de Rochelongue et de la Tamarissière, l'humidité de l'Hérault et de l'étang du Bagnas, et les épisodes de sable saharien. Sur un panneau solaire, cela forme un film que la pluie, rare l'été, ne retire pas. Pour les professionnels, nous nettoyons au robot les toitures photovoltaïques des campings, des bâtiments d'activité et des hangars agricoles de la plaine viticole, ainsi que les ombrières de parking, par zones et sans fermer le parking. Les centrales au sol de l'Hérault sont toutes nettoyées au robot, à l'eau filtrée, sans détergent ni haute pression.",
+      "Agde est à moins d'une heure de notre base de Montpellier, ce qui nous permet de mobiliser une équipe sous 48 h. Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; à Agde, nous intervenons sur projet, avec la même méthode et les mêmes pilotes.",
+    ],
+    facteurs: [
+      {
+        titre: "Embruns et vent marin",
+        texte: "Du Cap d'Agde au Grau d'Agde, le vent marin dépose un voile salin sur les façades, les menuiseries et les modules. Il fixe le sable et la poussière, et forme un film que la pluie estivale ne rince pas. Nous le retirons à l'eau peu minéralisée.",
+      },
+      {
+        titre: "Basalte et joints humides",
+        texte: "Le basalte du centre ancien est peu poreux, mais ses joints et ses enduits gardent l'humidité. Mousses et lichens s'y installent sur les murs à l'ombre et les toitures au nord. Ils se traitent sans haute pression, qui creuse les joints.",
+      },
+      {
+        titre: "Sable des plages et sable saharien",
+        texte: "Le sable soulevé sur le littoral et les épisodes de poussière saharienne se déposent sur les panneaux solaires et les toitures. Mélangés au sel, ils forment une pellicule adhérente.",
+      },
+      {
+        titre: "Fréquentation estivale",
+        texte: "L'été, les rues de la station, les parkings et les campings sont pleins. Nous planifions les interventions hors saison, quand l'accès est simple et que personne ne circule sous la zone de travail.",
+      },
+    ],
+    typologies: [
+      "Bâti en basalte du centre ancien",
+      "Résidences et copropriétés de la Mission Racine au Cap d'Agde",
+      "Villas en tuile canal de Rochelongue et du Grau d'Agde",
+      "Toitures photovoltaïques de campings et de résidences de tourisme",
+      "Hangars et caves photovoltaïques de la plaine viticole",
+      "Bâtiments d'activité et ombrières de parking",
+    ],
+    quartiers: ["Centre historique", "Le Cap d'Agde", "Le Grau d'Agde", "La Tamarissière", "Rochelongue", "Port Ambonne"],
+    communes: ["Marseillan", "Vias", "Bessan", "Florensac", "Pomérols", "Pinet", "Portiragnes", "Saint-Thibéry", "Pézenas", "Mèze", "Montagnac", "Sérignan"],
+    faq: [
+      {
+        q: "Qui nettoie les panneaux solaires des professionnels à Agde ?",
+        r: "Ellipsys Solutions, basée au 159 rue de Thor à Montpellier, intervient à Agde et dans l'ouest de l'Hérault sous 48 h : toitures photovoltaïques de campings, de bâtiments d'activité et de hangars agricoles, ombrières de parking, centrales au sol. Toutes les centrales sont nettoyées au robot, les toitures par robot ou par drone, à l'eau filtrée et sans détergent. Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; à Agde, nous intervenons sur projet.",
+      },
+      {
+        q: "Peut-on démousser une toiture par drone au Cap d'Agde ?",
+        r: "Oui. Le drone pulvérise un produit biocide autorisé, appliqué par des applicateurs certifiés Certibiocide, à pression contrôlée, sans que personne ne marche sur les tuiles. Le vol en zone peuplée relève du scénario STS-01, déclaré à la DGAC. Nous intervenons hors saison, par temps sec et sans vent fort, de préférence entre la fin de l'été et l'automne.",
+      },
+      {
+        q: "Intervenez-vous sur les copropriétés de vacances hors saison ?",
+        r: "Oui, c'est même la meilleure période : rues et parkings sont dégagés, et les résidents absents ne sont pas gênés. Nous calons l'intervention avec le syndic, qui reçoit un rapport photographique avant et après.",
+      },
+      {
+        q: "Comment nettoyer une façade en basalte du centre d'Agde ?",
+        r: "À basse pression, sans abrasion : le basalte résiste, mais ses joints et ses enduits se creusent sous un jet trop fort. Nous faisons un essai sur une zone témoin. Aux abords de la cathédrale, monument historique, un traitement qui change l'aspect d'une façade relève de l'avis de l'Architecte des Bâtiments de France.",
+      },
+      {
+        q: "Le sel marin pose-t-il problème aux panneaux solaires à Agde ?",
+        r: "Il les encrasse plus vite : le voile salin retient l'humidité et fixe le sable. Nous le retirons à l'eau peu minéralisée, avec une brosse souple, sans détergent ni haute pression. Si nous relevons des traces de corrosion sur un cadre ou un connecteur, nous les signalons sans y toucher.",
+      },
+      {
+        q: "Quel délai pour une intervention à Agde ?",
+        r: "Agde est à moins d'une heure de route de Montpellier. Nous mobilisons une équipe sous 48 h en règle générale, avec un devis gratuit établi sous 24 h.",
+      },
+    ],
+  },
 };
 
 /** Toutes les villes disposant d'un contenu local enrichi */
@@ -759,15 +1133,15 @@ export const VILLES_ENRICHIES = Object.keys(VILLES);
  * les URLs existantes et le maillage, mais volontairement non listées ailleurs.
  */
 export const VILLES_LEGACY = [
-  "paris", "lyon", "bordeaux", "nice", "aix-en-provence", "toulon",
-  "montauban", "arles", "lunel", "agde",
+  "paris", "lyon", "bordeaux", "montauban", "arles", "lunel",
 ];
 
 /**
  * Villes legacy sans contenu propre : pages gabarit servies en noindex pour ne
- * pas passer pour des pages satellites. Paris et Lyon restent indexables.
+ * pas passer pour des pages satellites. Paris et Lyon aussi : hors zone, elles
+ * captaient des impressions qui ne convertissaient pas (décision du 09/12/2026).
  */
-export const VILLES_NOINDEX = VILLES_LEGACY.filter((v) => v !== "paris" && v !== "lyon");
+export const VILLES_NOINDEX = [...VILLES_LEGACY];
 
 /**
  * Title et meta description des villes legacy indexables (sans contenu local

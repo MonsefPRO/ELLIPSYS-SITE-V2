@@ -173,6 +173,11 @@ export default async function ZoneInterventionPage() {
               { slug: "toulouse",    nom: "Toulouse",    dept: "Haute-Garonne (31)" },
               { slug: "avignon",     nom: "Avignon",     dept: "Vaucluse (84)" },
               { slug: "marseille",   nom: "Marseille",   dept: "Bouches-du-Rhône (13)" },
+              { slug: "aix-en-provence", nom: "Aix-en-Provence", dept: "Bouches-du-Rhône (13)" },
+              { slug: "toulon", nom: "Toulon", dept: "Var (83)" },
+              { slug: "nice", nom: "Nice", dept: "Alpes-Maritimes (06)" },
+              { slug: "carcassonne", nom: "Carcassonne", dept: "Aude (11)" },
+              { slug: "agde", nom: "Agde", dept: "Hérault (34)" },
             ].map((v) => (
               <Link
                 key={v.slug}

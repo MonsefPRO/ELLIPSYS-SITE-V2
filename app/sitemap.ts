@@ -107,10 +107,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/intervention/toulouse", priority: 0.7, changeFrequency: "monthly" },
     { path: "/intervention/marseille", priority: 0.7, changeFrequency: "monthly" },
     { path: "/intervention/avignon", priority: 0.7, changeFrequency: "monthly" },
-    // Villes hors zone Occitanie : conservées mais non prioritaires, elles
-    // captaient des impressions parisiennes sans jamais convertir.
-    // Lyon retiré : page orpheline hors zone, servie mais plus soumise.
-    { path: "/intervention/paris", priority: 0.3, changeFrequency: "yearly" },
+    { path: "/intervention/aix-en-provence", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/intervention/toulon", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/intervention/nice", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/intervention/carcassonne", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/intervention/agde", priority: 0.7, changeFrequency: "monthly" },
+    // Paris et Lyon : hors zone, en noindex et hors sitemap.
 
     // Blog (index)
     { path: "/blog", priority: 0.7, changeFrequency: "weekly" },
