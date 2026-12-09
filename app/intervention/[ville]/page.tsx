@@ -157,7 +157,7 @@ export default async function VillePage({ params }: Props) {
 
       {/* HERO */}
       <section className="relative bg-[#0e2f52] text-white py-20 lg:py-28 text-center px-4 overflow-hidden">
-        <Image src={cityImage} alt={`Vue de ${villeName}`} fill priority sizes="100vw" className="object-cover" />
+        <Image src={cityImage} alt="" fill priority sizes="100vw" className="object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />
         <div className="relative z-10 max-w-4xl mx-auto">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-orange-500/20 text-brand-orange-400 font-bold text-sm mb-6">
