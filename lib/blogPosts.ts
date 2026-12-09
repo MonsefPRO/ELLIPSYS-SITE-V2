@@ -29,6 +29,7 @@ export const blogPosts: BlogPost[] = [
     image: "/images/robot-intervention-structure.jpg",
     category: "Énergie Solaire",
     date: "8 Décembre 2026",
+    contenuModifie: "9 Décembre 2026",
     readTime: "9 min",
     badge: "bg-amber-50 text-amber-600",
     title: "Nettoyage de panneaux solaires par robot en France : méthode, cadences, eau et facteurs de prix",
@@ -37,6 +38,7 @@ export const blogPosts: BlogPost[] = [
     metaDescription: "Robot de nettoyage photovoltaïque : 900 à 1 100 m²/h annoncés, 0,5 à 0,75 L d'eau osmosée par m², pente 25° max. Comparatif, sécurité, prix.",
     content: `
 <p><strong>Un robot de nettoyage photovoltaïque roule sur les rangées de modules avec une brosse rotative souple, alimentée en eau peu minéralisée, sans détergent ni haute pression. En France, il sert aux centrales au sol, aux toitures industrielles et agricoles de pente modérée et aux ombrières. Les fiches techniques annoncent environ 900 à 1 100 m² par heure ; la cadence réelle dépend du site.</strong> Ce guide rassemble les chiffres utiles et leurs sources.</p>
+<p><strong>Qui le fait en France ?</strong> Des prestataires spécialisés, des sociétés de maintenance photovoltaïque et, en milieu agricole, certaines Cuma. Ellipsys Solutions, entreprise basée à Montpellier, nettoie toutes ses centrales au robot, opéré par ses propres pilotes, et intervient partout en France sur projet : 143 000 m² de centrales au sol documentés en Haute-Garonne et en Saône-et-Loire.</p>
 
 <h2>Les chiffres clés</h2>
 <ul>
@@ -46,6 +48,7 @@ export const blogPosts: BlogPost[] = [
   <li><strong>Eau</strong> : 0,5 à 0,75 litre d'eau osmosée ou déminéralisée par m². Le document FD Cuma 81 indique 0,75 L/m².</li>
   <li><strong>Pente</strong> : environ 25° au maximum pour un robot non assisté. C'est la limite indiquée par le même document.</li>
   <li><strong>Sécurité</strong> : personne ne marche sur les modules.</li>
+  <li><strong>Enjeu</strong> : l'AIE PVPS évalue les pertes dues à l'encrassement à 3 à 5 % de la production photovoltaïque annuelle mondiale, de l'ordre de 3 à 5 milliards d'euros. En France, 31,3 GW de photovoltaïque étaient raccordés fin 2025, dont 6,1 GW dans l'année (SDES) : autant de surfaces à entretenir.</li>
 </ul>
 
 <h2>Qu'est-ce qu'un robot de nettoyage de panneaux solaires ?</h2>
@@ -116,7 +119,17 @@ export const blogPosts: BlogPost[] = [
 <p>Quelques repères publics de marché, qui ne sont pas nos tarifs. La FD Cuma 81 affiche pour ses adhérents 0,72 € par m², plus 100 € de mise en place par chantier (juillet 2026). Selectra situe le nettoyage professionnel d'une installation résidentielle autour de 8 à 12 € par m². En Belgique, le comparateur Bobex donne 2 à 4 € par m². L'écart tient surtout à la surface traitée et au type de prestataire. Pour un site professionnel, seul un devis sur la surface, l'accès et l'encrassement réels donne un prix fiable.</p>
 
 <h2>À quelle fréquence nettoyer ?</h2>
-<p>Il n'existe pas de fréquence universelle. L'AIE PVPS estime que l'encrassement a coûté au moins 3 à 4 % de la production photovoltaïque mondiale en 2018 (rapport T13-21:2022) et recommande de comparer le coût d'un nettoyage à la valeur de l'énergie perdue. Photovoltaique.info, le centre de ressources animé par l'association HESPUL, conseille d'observer l'encrassement pendant les deux premières années avant de fixer une périodicité. En pratique, on compare la production d'une période à l'autre, à ensoleillement comparable, et on programme le passage avant la saison de forte production.</p>
+<p>Il n'existe pas de fréquence universelle. L'AIE PVPS évalue les pertes dues à l'encrassement à 3 à 5 % de la production photovoltaïque annuelle mondiale, de l'ordre de 3 à 5 milliards d'euros (rapport T13-21:2022, publié en janvier 2023), et recommande de comparer le coût d'un nettoyage à la valeur de l'énergie perdue. Photovoltaique.info, le centre de ressources animé par l'association HESPUL, conseille d'observer l'encrassement pendant les deux premières années avant de fixer une périodicité. En pratique, on compare la production d'une période à l'autre, à ensoleillement comparable, et on programme le passage avant la saison de forte production.</p>
+
+<h2>Comment se déroule une prestation de nettoyage par robot ?</h2>
+<p>Chez Ellipsys Solutions, une prestation suit cinq étapes, de la demande au compte rendu :</p>
+<ol>
+  <li><strong>La demande</strong> : surface ou puissance, localisation, accès, présence d'un point d'eau.</li>
+  <li><strong>Le repérage par drone</strong> : accès aux rangées, espacement, pente, obstacles. Il confirme que le robot convient, ou indique où le drone prend le relais.</li>
+  <li><strong>Le plan de prévention</strong> avec l'exploitant (code du travail, articles R.4512-2 à R.4512-7). Nos intervenants sont habilités B0-H0-H0V, car le code du travail (article R.4544-9) réserve les opérations au voisinage d'installations électriques à des travailleurs habilités.</li>
+  <li><strong>Le nettoyage</strong>, rangée par rangée : la centrale continue d'injecter, seul le périmètre de sécurité immédiat est neutralisé.</li>
+  <li><strong>Le compte rendu</strong> : photos avant et après, zones traitées, anomalies relevées et signalées à l'exploitant, sans intervention sur la partie électrique.</li>
+</ol>
 
 <h2>Nos chantiers de référence</h2>
 <p>Nous nettoyons toutes nos centrales solaires au robot. Nos quatre centrales au sol documentées totalisent 143 000 m² :</p>
@@ -135,6 +148,8 @@ export const blogPosts: BlogPost[] = [
 <p>Photos et détails sur notre page <a href="/realisations">réalisations</a>. Pour les centrales au sol, voir aussi notre guide <a href="/blog/centrale-solaire-au-sol-nettoyage-robot-methode-prestataire">méthode, préparation du site et choix du prestataire</a>.</p>
 
 <h2>Questions fréquentes</h2>
+<h3>Combien de temps dure le nettoyage d'une centrale par robot ?</h3>
+<p>Sur une centrale au sol de plusieurs hectares, l'intervention se compte en jours plutôt qu'en semaines. La durée réelle dépend de l'accès entre les rangées, de l'approvisionnement en eau, de l'encrassement et de la météo. Le repérage préalable permet de l'annoncer avant le chantier, et la centrale continue de produire pendant toute l'intervention.</p>
 <h3>Combien de m² un robot nettoie-t-il par heure ?</h3>
 <p>Les fiches techniques annoncent environ 900 à 1 100 m² par heure. En toiture, la cadence réelle tombe à 300 à 500 m² par heure à cause du levage, des changements de pan et des obstacles. En centrale au sol, elle est nettement plus élevée. Notre robot traite jusqu'à 1 200 m² par heure.</p>
 <h3>Quelle quantité d'eau faut-il pour nettoyer des panneaux solaires par robot ?</h3>
@@ -153,7 +168,7 @@ export const blogPosts: BlogPost[] = [
 <h2>Notre approche</h2>
 <p>Basés à Montpellier, nous nettoyons les panneaux solaires des professionnels par robot et par drone, à l'eau filtrée, sans détergent ni haute pression, et sans arrêt de production : centrales au sol, toitures industrielles et agricoles, ombrières, serres et centrales agrivoltaïques. Chaque chantier est préparé par un repérage, réalisé par nos pilotes certifiés DGAC. Découvrez notre offre de <a href="/prestations/nettoyage-solaire">nettoyage de panneaux solaires</a>.</p>
 <p><strong>Un site à nettoyer ? <a href="/devis">Demandez un devis</a>, établi sous 24 h selon la surface, l'accès et l'encrassement.</strong></p>
-<p><em>Sources : FD Cuma 81, document de présentation du service de nettoyage de panneaux photovoltaïques par robot (juillet 2026) ; AIE PVPS Task 13, rapport T13-21:2022 « Soiling Losses: Impact on the Performance of Photovoltaic Power Plants » (janvier 2023) ; BARPI, ministère de la Transition écologique, Flash ARIA « Photovoltaïque en toiture des installations industrielles et agricoles » (septembre 2025) ; code du travail, articles R.4512-2 à R.4512-7 ; photovoltaique.info (HESPUL), opérations de maintenance préventive ; Selectra, nettoyage de panneaux solaires ; Bobex, coût d'entretien des panneaux solaires (Belgique, 2026) ; fiches techniques de fabricants de robots de nettoyage.</em></p>
+<p><em>Sources : FD Cuma 81, document de présentation du service de nettoyage de panneaux photovoltaïques par robot (juillet 2026) ; AIE PVPS Task 13, rapport T13-21:2022 « Soiling Losses: Impact on the Performance of Photovoltaic Power Plants » (janvier 2023) ; BARPI, ministère de la Transition écologique, Flash ARIA « Photovoltaïque en toiture des installations industrielles et agricoles » (septembre 2025) ; code du travail, articles R.4512-2 à R.4512-7 ; photovoltaique.info (HESPUL), opérations de maintenance préventive ; Selectra, nettoyage de panneaux solaires ; Bobex, coût d'entretien des panneaux solaires (Belgique, 2026) ; fiches techniques de fabricants de robots de nettoyage ; AIE PVPS, page de synthèse du rapport T13-21:2022 (janvier 2023) ; SDES, tableau de bord solaire photovoltaïque, quatrième trimestre 2025 ; code du travail, article R.4544-9, et norme NF C 18-510.</em></p>
 `,
   },
   {
@@ -166,6 +181,7 @@ export const blogPosts: BlogPost[] = [
     image: "/images/robot-vue-aerienne.jpg",
     category: "Énergie Solaire",
     date: "4 Novembre 2026",
+    contenuModifie: "9 Décembre 2026",
     readTime: "9 min",
     badge: "bg-amber-50 text-amber-600",
     title: "Nettoyage robotisé d'une centrale solaire au sol : méthode, préparation du site et choix du prestataire",
@@ -176,7 +192,7 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Le nettoyage robotisé d'une centrale solaire au sol consiste à faire rouler un robot sur les tables de modules : une brosse rotative souple, alimentée en eau filtrée et sans détergent, retire poussière, pollen et fientes pendant que la centrale continue de produire. Il convient aux grandes surfaces et aux sites où un tracteur ne passe pas entre les rangées.</strong> Voici comment se déroule une intervention, comment préparer le site et comment choisir un prestataire, avec nos chantiers comme exemples.</p>
 
 <h2>Pourquoi nettoyer une centrale au sol</h2>
-<p>Parce que l'encrassement fait perdre de la production, de façon inégale d'un site à l'autre et d'une zone à l'autre d'une même centrale. Le programme photovoltaïque de l'Agence internationale de l'énergie (AIE PVPS, Task 13) estime qu'en 2018 l'encrassement a coûté au moins 3 à 4 % de la production photovoltaïque annuelle mondiale, soit de l'ordre de 3 à 5 milliards d'euros (rapport T13-21:2022, mis en ligne en janvier 2023). Il souligne aussi que l'encrassement est très hétérogène, à l'échelle du module comme de la centrale.</p>
+<p>Parce que l'encrassement fait perdre de la production, de façon inégale d'un site à l'autre et d'une zone à l'autre d'une même centrale. Le programme photovoltaïque de l'Agence internationale de l'énergie (AIE PVPS, Task 13) évalue les pertes dues à l'encrassement à 3 à 5 % de la production photovoltaïque annuelle mondiale, de l'ordre de 3 à 5 milliards d'euros (rapport T13-21:2022, publié en janvier 2023). Il souligne aussi que l'encrassement est très hétérogène, à l'échelle du module comme de la centrale.</p>
 <p>La pluie ne suffit pas toujours : elle rince la poussière sèche, mais laisse les fientes, les pollens collants et la boue formée après un épisode de sable saharien, comme nous l'expliquons dans notre article sur <a href="/blog/sable-saharien-panneaux-solaires-rendement">le sable saharien et les panneaux solaires</a>.</p>
 
 <h2>Comment fonctionne un nettoyage par robot</h2>
@@ -297,6 +313,7 @@ export const blogPosts: BlogPost[] = [
     image: "/images/robot-intervention-structure.jpg",
     category: "Énergie Solaire",
     date: "4 Novembre 2026",
+    contenuModifie: "9 Décembre 2026",
     readTime: "8 min",
     badge: "bg-amber-50 text-amber-600",
     title: "Nettoyage d'ombrières photovoltaïques de parking d'entreprise ou de collectivité : organiser l'intervention sans bloquer le site",
@@ -305,6 +322,7 @@ export const blogPosts: BlogPost[] = [
     metaDescription: "Nettoyer les ombrières photovoltaïques d'un parking d'entreprise ou de collectivité : public, véhicules, horaires, balisage, gouttières, nacelle ou robot.",
     content: `
 <p><strong>Nettoyer les ombrières d'un parking d'entreprise ou de collectivité, c'est surtout organiser ce qui se passe dessous : on traite le parking par zones, on neutralise seulement les places situées sous la zone en cours et celles qui reçoivent l'eau de ruissellement, on choisit des créneaux où le site est peu fréquenté, et l'on travaille à l'eau filtrée, sans détergent, sans personne sur les panneaux.</strong> Voici comment préparer l'intervention avec le gestionnaire du site, comparer nacelle et robot, et rédiger un cahier des charges.</p>
+<p><strong>Qui s'en charge ?</strong> Ellipsys Solutions, entreprise basée à Montpellier, nettoie les ombrières de parkings d'entreprise et de collectivité de Perpignan à Marseille, et partout en France sur projet : repérage par drone, phasage avec le gestionnaire, robot ou drone selon la structure, eau filtrée sans détergent, compte rendu photo avant et après. Le parking reste ouvert pendant l'intervention.</p>
 
 <h2>Ce qui change par rapport à une centrale au sol</h2>
 <p>Sur une centrale au sol, le site est clos et personne ne circule sous les modules. Sur un parking, les panneaux sont en hauteur, au-dessus de voitures, de piétons, parfois de bornes de recharge, et le site reste en activité. La méthode de nettoyage est proche ; l'organisation, elle, est différente.</p>
@@ -367,7 +385,7 @@ export const blogPosts: BlogPost[] = [
 <p>Dans tous les cas, on ne marche pas sur les modules, et l'on n'utilise pas de haute pression de près, dont les fabricants fixent la pression maximale, comme nous l'expliquons dans notre guide <a href="/blog/nettoyer-panneaux-solaires-karcher-eau-osmosee-methode">Kärcher, eau osmosée, savon</a>.</p>
 
 <h2>À quelle fréquence nettoyer des ombrières de parking ?</h2>
-<p>Photovoltaique.info conseille d'observer le niveau de salissure pendant les deux premières années avant de fixer une périodicité. Le plus fiable est de comparer la production d'une période à l'autre, à ensoleillement comparable, et de programmer le passage avant la saison de forte production. Les parkings proches d'un axe routier chargé, du littoral ou d'arbres très pollinisants demandent souvent un passage de plus. Le programme photovoltaïque de l'Agence internationale de l'énergie (AIE PVPS) estime qu'en 2018 l'encrassement a coûté au moins 3 à 4 % de la production photovoltaïque annuelle mondiale.</p>
+<p>Photovoltaique.info conseille d'observer le niveau de salissure pendant les deux premières années avant de fixer une périodicité. Le plus fiable est de comparer la production d'une période à l'autre, à ensoleillement comparable, et de programmer le passage avant la saison de forte production. Les parkings proches d'un axe routier chargé, du littoral ou d'arbres très pollinisants demandent souvent un passage de plus. Le programme photovoltaïque de l'Agence internationale de l'énergie (AIE PVPS) évalue les pertes dues à l'encrassement à 3 à 5 % de la production photovoltaïque annuelle mondiale, de l'ordre de 3 à 5 milliards d'euros (rapport T13-21:2022, publié en janvier 2023).</p>
 
 <h2>Obligation de solarisation des parkings : le rappel</h2>
 <p>L'article 40 de la loi APER du 10 mars 2023, modifié par l'article 8 de la loi n° 2025-1129 du 26 novembre 2025 (version en vigueur depuis le 28 novembre 2025), impose aux parcs de stationnement extérieurs de plus de 1 500 m² d'être ombragés sur la moitié de leur surface, dont au moins 17,5 % par des ombrières produisant de l'énergie renouvelable, le reste pouvant être végétalisé.</p>
@@ -378,6 +396,9 @@ export const blogPosts: BlogPost[] = [
   <li><strong>Sanction</strong> : jusqu'à 20 000 € par an pour un parking de moins de 10 000 m², et 40 000 € par an à partir de 10 000 m² (article 40, V).</li>
 </ul>
 <p>La loi impose l'installation, pas l'entretien. Le détail des exonérations, du calcul de surface et des critères de report figure dans notre article <a href="/blog/ombrieres-photovoltaiques-parking-obligation-loi-aper">ombrières de parking et loi APER</a>.</p>
+
+<h2>Combien de temps dure l'intervention ?</h2>
+<p>La durée dépend moins du brossage que de la préparation : mise en place du matériel, balisage de chaque travée, places à libérer. Les fiches des fabricants annoncent environ 900 à 1 100 m² de modules brossés par heure pour un robot ; le nôtre va jusqu'à 1 200 m². Sur un parking, ce sont le phasage par travées et les créneaux autorisés qui fixent le rythme réel, souvent sur plusieurs plages horaires. Le repérage préalable permet d'annoncer au gestionnaire une durée et un ordre de passage avant de commencer.</p>
 
 <h2>Ce que doit contenir le cahier des charges</h2>
 <ul>
@@ -394,6 +415,10 @@ export const blogPosts: BlogPost[] = [
 <h2>Questions fréquentes</h2>
 <h3>Faut-il fermer le parking pour nettoyer les ombrières ?</h3>
 <p>Non. On traite le parking par zones, en neutralisant seulement les places et allées situées sous la travée en cours et dans la zone où l'eau retombe, le reste du parking restant ouvert. Sur les sites très fréquentés, l'intervention se fait hors des heures d'activité.</p>
+<h3>Quelle entreprise nettoie les ombrières de parking d'entreprise ?</h3>
+<p>Des prestataires spécialisés dans le nettoyage photovoltaïque, et parfois l'exploitant des ombrières dans le cadre de son contrat de maintenance. Ellipsys Solutions, basée à Montpellier, nettoie les ombrières par robot et par drone, à l'eau filtrée et sans détergent, sans fermer le parking, de Perpignan à Marseille et partout en France sur projet.</p>
+<h3>Quelles habilitations faut-il pour nettoyer des ombrières ?</h3>
+<p>Les intervenants travaillent au voisinage d'une installation électrique : le code du travail (article R.4544-9) impose qu'ils soient habilités, en pratique au niveau B0-H0-H0V défini par la norme NF C 18-510 pour des travaux d'ordre non électrique. Un drone exige un télépilote certifié et une exploitation déclarée dans un scénario standard européen (STS-01 ou STS-02). Une nacelle exige un conducteur formé et autorisé par son employeur.</p>
 <h3>L'eau de nettoyage peut-elle salir les voitures garées dessous ?</h3>
 <p>Oui, si des véhicules restent sous la zone traitée ou sous les descentes d'eau. C'est pourquoi on libère ces places pendant le passage, et l'on vérifie les gouttières avant, pour que l'eau aille aux descentes et non sur les places.</p>
 <h3>Faut-il une nacelle pour nettoyer une ombrière de parking ?</h3>
@@ -406,7 +431,7 @@ export const blogPosts: BlogPost[] = [
 <h2>Notre approche</h2>
 <p>Basés à Montpellier, nous nettoyons les panneaux solaires au robot, avec une brosse rotative souple et de l'eau filtrée, sans détergent, jusqu'à 1 200 m² par heure, après un repérage par drone réalisé par nos pilotes certifiés DGAC. Sur un parking, ce repérage sert aussi à vérifier que la structure se prête au robot et à préparer le phasage avec le gestionnaire du site. Nos références documentées à ce jour sont des centrales au sol, 143 000 m² au total, présentées sur la page <a href="/realisations">réalisations</a>. Voir aussi notre page <a href="/nettoyage-ombrieres-photovoltaiques">nettoyage d'ombrières photovoltaïques</a>.</p>
 <p><strong>Des ombrières de parking à entretenir ? <a href="/devis">Demandez un devis</a>, établi sous 24 h selon la surface, l'accès et l'encrassement.</strong></p>
-<p><em>Sources : loi n° 2023-175 du 10 mars 2023, article 40, dans sa version issue de l'article 8 de la loi n° 2025-1129 du 26 novembre 2025 (Légifrance) ; décret n° 2026-842 du 7 septembre 2026 ; direction générale des Entreprises, communiqué du 11 septembre 2026 sur la solarisation des parcs de stationnement ; ministère de la Transition écologique, FAQ « Parcs de stationnement » (avril 2025) ; photovoltaique.info (HESPUL), fiche sur l'obligation de solarisation des parcs de stationnement extérieurs (mise à jour du 16 septembre 2026) et page sur la maintenance préventive (novembre 2024) ; code du travail, articles R.4512-2 à R.4512-7, R.4323-55 et R.4323-56 ; BARPI, Flash ARIA « Photovoltaïque en toiture des installations industrielles et agricoles » (septembre 2025) ; AIE PVPS Task 13, rapport T13-21:2022 sur l'encrassement (janvier 2023).</em></p>
+<p><em>Sources : loi n° 2023-175 du 10 mars 2023, article 40, dans sa version issue de l'article 8 de la loi n° 2025-1129 du 26 novembre 2025 (Légifrance) ; décret n° 2026-842 du 7 septembre 2026 ; direction générale des Entreprises, communiqué du 11 septembre 2026 sur la solarisation des parcs de stationnement ; ministère de la Transition écologique, FAQ « Parcs de stationnement » (avril 2025) ; photovoltaique.info (HESPUL), fiche sur l'obligation de solarisation des parcs de stationnement extérieurs (mise à jour du 16 septembre 2026) et page sur la maintenance préventive (novembre 2024) ; code du travail, articles R.4512-2 à R.4512-7, R.4323-55 et R.4323-56 ; BARPI, Flash ARIA « Photovoltaïque en toiture des installations industrielles et agricoles » (septembre 2025) ; AIE PVPS Task 13, rapport T13-21:2022 sur l'encrassement (janvier 2023) ; code du travail, article R.4544-9, et norme NF C 18-510 ; règlement d'exécution (UE) 2019/947 (scénarios STS-01 et STS-02).</em></p>
 `,
   },
   {

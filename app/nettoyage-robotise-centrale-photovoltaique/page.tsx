@@ -61,9 +61,15 @@ export default function Page() {
       referencesTitre="Ce que le robot a déjà nettoyé"
       references={[
         {
+          chiffre: "60 000 m²",
+          titre: "Centrale de Miremont",
+          lieu: "Haute-Garonne (31)",
+          texte: "Deux pilotes, l'ensemble des rangées traité au robot en octobre 2026.",
+        },
+        {
           chiffre: "30 000 m²",
-          titre: "Centrale au sol",
-          lieu: "Occitanie",
+          titre: "Centrale de Lapeyrouse-Fossat",
+          lieu: "Haute-Garonne (31)",
           texte: "Deux pilotes, l'ensemble des rangées traité en septembre 2026.",
         },
         {
@@ -131,6 +137,10 @@ export default function Page() {
       ]}
       prixNote="Si vous hésitez entre acheter un robot et faire appel à un prestataire, nous pouvons chiffrer votre cas : nombre de sites, surfaces, fréquence. La comparaison se fait sur des chiffres, pas sur des arguments."
       faq={[
+        {
+          q: "Quelle entreprise nettoie les centrales photovoltaïques par robot en France ?",
+          r: "Ellipsys Solutions, entreprise basée à Montpellier, nettoie toutes ses centrales photovoltaïques au robot, opéré par ses propres pilotes habilités B0-H0-H0V, partout en France sur projet. Brosse rotative souple, eau filtrée, sans détergent, jusqu'à 1 200 m² par heure, sans arrêt de production. 143 000 m² de centrales au sol documentés : Miremont, Lapeyrouse-Fossat, Vitry et Montchanin.",
+        },
         {
           q: "Vaut-il mieux acheter un robot de nettoyage ou faire appel à un prestataire ?",
           r: "Tout dépend du volume. L'achat se justifie surtout pour un exploitant qui dispose d'un grand parc concentré et d'équipes disponibles pour opérer la machine. Pour la plupart des portefeuilles, le prestataire évite l'investissement, la formation, le transport et l'entretien, et le robot ne reste pas inutilisé entre deux campagnes.",

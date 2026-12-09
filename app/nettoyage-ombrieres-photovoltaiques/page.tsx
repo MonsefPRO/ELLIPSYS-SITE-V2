@@ -56,7 +56,7 @@ export default function Page() {
             "Fientes, pollens, particules de freinage et résidus d'échappement forment un film adhérent que le rinçage naturel ne retire pas. Nous travaillons à l'eau filtrée, à pression maîtrisée, sans produit agressif, ce qui préserve le verre et les garanties constructeur.",
         },
         {
-          titre: "Habilités pour travailler sous tension",
+          titre: "Habilités pour travailler au voisinage des installations électriques",
           texte:
             "Équipe habilitée B0-H0-H0V pour intervenir en sécurité à proximité des installations électriques, télépilotes certifiés DGAC, opérations conformes aux scénarios européens STS-01 et STS-02, et plan de prévention établi avant chaque chantier.",
         },
@@ -70,7 +70,7 @@ export default function Page() {
         {
           label: "Contrat d'entretien annuel",
           prix: "sur devis",
-          note: "Un à deux passages par an selon l'exposition du site. Rapport avant et après.",
+          note: "Un à deux passages par an selon l'encrassement. Rapport photo avant et après.",
         },
         {
           label: "Multi-sites",
@@ -80,6 +80,26 @@ export default function Page() {
       ]}
       prixNote="Pour les exploitants, asset managers et gestionnaires de patrimoine : nous réalisons un audit de soiling gratuit sur un site représentatif avant toute proposition. L'objectif est de vérifier que le gain de production justifie l'intervention. S'il ne la justifie pas, nous vous le disons."
       faq={[
+        {
+          q: "Qui nettoie les ombrières photovoltaïques des parkings d'entreprise ?",
+          r: "Ellipsys Solutions, entreprise basée à Montpellier, nettoie les ombrières photovoltaïques des parkings d'entreprise, de commerce et de collectivité, de Perpignan à Marseille et partout en France sur projet. Après un repérage par drone, le robot ou le drone traite le parking par zones, à l'eau filtrée et sans détergent, sans fermer le site ni arrêter la production.",
+        },
+        {
+          q: "Combien de temps dure le nettoyage d'un parc d'ombrières ?",
+          r: "La durée dépend surtout de la mise en place et du phasage, plus que du brossage. Notre robot traite jusqu'à 1 200 m² de modules par heure en cadence nominale : quelques milliers de mètres carrés d'ombrières se planifient à la journée, sur une ou plusieurs plages horaires calées sur l'activité du parking. Le repérage par drone permet d'annoncer une durée avant de commencer.",
+        },
+        {
+          q: "Quelles habilitations et quelle sécurité pour intervenir au-dessus d'un parking ouvert ?",
+          r: "Notre équipe est habilitée B0-H0-H0V : le code du travail (article R.4544-9) réserve les opérations au voisinage d'installations électriques à des travailleurs habilités. Nos télépilotes sont certifiés DGAC et volent dans les scénarios européens STS-01 et STS-02. Un plan de prévention est établi avec le gestionnaire du site (articles R.4512-2 à R.4512-7) : balisage, cheminements piétons, accès pompiers.",
+        },
+        {
+          q: "Que contient le compte rendu remis après l'intervention ?",
+          r: "Les photos avant et après, les zones traitées et les anomalies relevées : fientes incrustées, module fissuré, chéneau bouché, câble ou connecteur abîmé. Nous signalons les anomalies électriques à l'exploitant sans y toucher, car un module éclairé continue de produire même mis hors tension (BARPI, Flash ARIA, septembre 2025).",
+        },
+        {
+          q: "L'encrassement d'une ombrière coûte-t-il vraiment de la production ?",
+          r: "Oui. Le programme photovoltaïque de l'Agence internationale de l'énergie évalue les pertes dues à l'encrassement à 3 à 5 % de la production photovoltaïque annuelle mondiale, de l'ordre de 3 à 5 milliards d'euros (AIE PVPS, rapport T13-21:2022, publié en janvier 2023). Une ombrière, souvent peu inclinée, rince mal : photovoltaique.info (HESPUL) ne compte sur la pluie qu'au-delà de 15° d'inclinaison, en environnement peu poussiéreux.",
+        },
         {
           q: "Faut-il fermer le parking pendant l'intervention ?",
           r: "Non. Nous procédons par zones successives en ne neutralisant que le périmètre de sécurité immédiat, ce qui laisse le reste du parking en service. Sur les sites commerciaux à forte fréquentation, nous programmons généralement l'intervention en dehors des heures d'ouverture pour supprimer toute gêne.",
@@ -102,7 +122,7 @@ export default function Page() {
         },
         {
           q: "Intervenez-vous sur plusieurs sites d'un même groupe ?",
-          r: "Oui, et c'est le cas de figure où nous sommes les plus compétitifs. Regrouper plusieurs sites de l'arc méditerranéen dans une même tournée mutualise les coûts de déplacement et de mobilisation. Nous établissons alors un planning annuel par site, avec un rapport de production avant et après pour chacun.",
+          r: "Oui, et c'est le cas de figure où nous sommes les plus compétitifs. Regrouper plusieurs sites de l'arc méditerranéen dans une même tournée mutualise les coûts de déplacement et de mobilisation. Nous établissons alors un planning annuel par site, avec un rapport photo avant et après pour chacun.",
         },
         {
           q: "Nettoyez-vous aussi les ombrières agricoles et de stockage ?",
