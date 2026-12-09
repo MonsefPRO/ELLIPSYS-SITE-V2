@@ -14,6 +14,8 @@ export interface BlogPost {
   related?: string[];
   /** Date de la dernière mise à jour du contenu, même format que date. */
   updated?: string;
+  /** Dernière modification du contenu, utilisée seulement en JSON-LD et dans le sitemap (non affichée). */
+  contenuModifie?: string;
 }
 
 export const blogPosts: BlogPost[] = [
@@ -1076,6 +1078,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "nettoyage-en-hauteur-drone",
+    contenuModifie: "4 Novembre 2026",
     related: [
       "reglementation-drone-sts-01-sts-02",
       "nettoyage-facade-drone-vs-echafaudage",
@@ -1668,6 +1671,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "demoussage-toiture-karcher-erreur",
+    contenuModifie: "7 Décembre 2026",
     image: "/images/drone-toiture-intervention.png",
     category: "Toiture & Traitement",
     date: "14 Avril 2026",
@@ -1740,6 +1744,7 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "sable-saharien-panneaux-solaires-rendement",
+    contenuModifie: "7 Décembre 2026",
     related: [
       "nettoyage-centrale-solaire-saone-et-loire",
       "panneaux-solaires-rendement-perdu-apres-ete",
@@ -1829,6 +1834,7 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "nettoyage-facade-drone-vs-echafaudage",
+    contenuModifie: "7 Décembre 2026",
     related: [
       "reglementation-drone-sts-01-sts-02",
       "thermographie-drone-decret-tertiaire",
@@ -1924,6 +1930,7 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "thermographie-drone-decret-tertiaire",
+    contenuModifie: "7 Décembre 2026",
     image: "/images/thermographie-banner.png",
     category: "Thermographie",
     date: "5 Avril 2026",
@@ -2003,6 +2010,7 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "frelon-asiatique-nid-hauteur-drone",
+    contenuModifie: "7 Décembre 2026",
     image: "/images/bannerfrelons.png",
     category: "Nuisibles & Sécurité",
     date: "1 Avril 2026",

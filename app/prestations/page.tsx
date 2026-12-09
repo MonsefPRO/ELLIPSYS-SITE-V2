@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ChevronRight, Sun, Home, Thermometer, Bug, Camera, Droplets } from "lucide-react";
 import { getLang } from "@/lib/getLang";
+import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
   title: "Prestations par drone : solaire, toiture, façade",
@@ -72,6 +73,7 @@ export default async function PrestationsPage() {
 
   return (
     <main className="flex flex-col min-h-screen pt-24 bg-slate-50">
+      <BreadcrumbJsonLd items={[{ name: "Prestations", path: "/prestations" }]} />
 
       {/* BANNIÈRE */}
       <section className="relative bg-[#0e2f52] text-white py-20 lg:py-32 min-h-[500px] overflow-hidden">

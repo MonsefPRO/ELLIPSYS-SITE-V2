@@ -98,7 +98,7 @@ export default async function BlogPostPage({ params }: Props) {
     .slice(0, 3);
 
   const datePublished = frDateToIso(post.date);
-  const dateModified = post.updated ? frDateToIso(post.updated) : datePublished;
+  const dateModified = frDateToIso(post.contenuModifie ?? post.updated ?? post.date) ?? datePublished;
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
@@ -144,7 +144,7 @@ export default async function BlogPostPage({ params }: Props) {
 
       {/* ── HERO ── */}
       <section className="relative h-72 md:h-96 overflow-hidden">
-        <Image src={post.image} alt="" fill priority sizes="100vw" className="object-cover" />
+        <Image src={post.image} alt={post.title} fill priority sizes="100vw" className="object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
         <div className="absolute inset-0 bg-gradient-to-r from-[#0e2f52]/60 to-transparent" />
         <div className="relative z-10 h-full flex flex-col justify-end container mx-auto px-4 max-w-4xl pb-10">

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight, Calendar, Clock, Instagram, Facebook, Linkedin, Music2, ExternalLink } from "lucide-react";
 
 export type BlogCard = {
@@ -56,9 +57,13 @@ export function BlogTabs({ articles }: { articles: BlogCard[] }) {
               className="bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all group flex flex-col"
             >
               <div className="h-52 relative overflow-hidden">
-                <div
-                  className="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-500"
-                  style={{ backgroundImage: `url('${article.image}')` }}
+                <Image
+                  src={article.image}
+                  alt=""
+                  fill
+                  priority={i < 3}
+                  sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                  className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
                 <div className={`absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-bold ${article.badge}`}>

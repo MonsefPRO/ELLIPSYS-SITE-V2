@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { BlogTabs, type BlogCard } from "@/components/BlogTabs";
 import { blogPosts } from "@/lib/blogPosts";
 import { getLang } from "@/lib/getLang";
+import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://ellipsys-solutions.com/blog" },
@@ -15,7 +16,7 @@ const MOIS: Record<string, number> = {
 };
 
 function dateFr(str: string): number {
-  const m = str.trim().toLowerCase().match(/(d{1,2})s+([a-zéû]+)s+(d{4})/);
+  const m = str.trim().toLowerCase().match(/(\d{1,2})\s+([a-zéû]+)\s+(\d{4})/);
   return m && MOIS[m[2]] !== undefined ? new Date(Number(m[3]), MOIS[m[2]], Number(m[1])).getTime() : 0;
 }
 
@@ -41,6 +42,26 @@ export default async function BlogPage() {
 
   return (
     <main className="flex flex-col min-h-screen pt-24 pb-12 bg-slate-50">
+      <BreadcrumbJsonLd items={[{ name: "Blog", path: "/blog" }]} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Blog",
+            "@id": "https://ellipsys-solutions.com/blog#blog",
+            url: "https://ellipsys-solutions.com/blog",
+            name: "Blog Ellipsys Solutions",
+            publisher: { "@id": "https://ellipsys-solutions.com/#business" },
+            inLanguage: "fr-FR",
+            blogPost: articles.map((a) => ({
+              "@type": "BlogPosting",
+              headline: a.title,
+              url: `https://ellipsys-solutions.com${a.href}`,
+            })),
+          }),
+        }}
+      />
 
       {/* BANNIERE */}
       <section className="relative bg-[#0e2f52] text-white py-20 lg:py-32 overflow-hidden">

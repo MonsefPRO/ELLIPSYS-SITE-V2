@@ -152,7 +152,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${BASE}/blog/${post.slug}`,
     // Les articles peuvent être datés en avance (calendrier éditorial). On plafonne
     // la date de modification à aujourd'hui pour ne jamais envoyer un lastmod futur.
-    lastModified: new Date(Math.min(parseFrDate(post.updated ?? post.date).getTime(), now.getTime())),
+    lastModified: new Date(Math.min(parseFrDate(post.contenuModifie ?? post.updated ?? post.date).getTime(), now.getTime())),
     changeFrequency: "monthly",
     priority: 0.7,
     images: [`${BASE}${encodeURI(post.image)}`],
