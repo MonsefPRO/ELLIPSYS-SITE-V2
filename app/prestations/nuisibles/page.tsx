@@ -7,7 +7,7 @@ import { getLang } from "@/lib/getLang";
 
 export const metadata: Metadata = {
   title: "Destruction de nids de frelons par drone",
-  description: "Destruction de nids de frelons asiatiques en hauteur par drone, à Montpellier et dans l'Hérault. Produit biocide autorisé injecté à distance, retrait du nid inclus.",
+  description: "Destruction de nids de frelons asiatiques en hauteur par drone, à Montpellier et dans l'Hérault. Produit biocide autorisé injecté à distance, nid retiré.",
   alternates: {
     canonical: "https://ellipsys-solutions.com/prestations/nuisibles",
   },
