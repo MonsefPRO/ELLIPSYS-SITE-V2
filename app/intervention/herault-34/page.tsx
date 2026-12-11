@@ -311,7 +311,9 @@ export default function Herault34Page() {
             <Link href="/intervention/montpellier" className={lien}>Montpellier</Link>,{" "}
             <Link href="/intervention/beziers" className={lien}>Béziers</Link>,{" "}
             <Link href="/intervention/sete" className={lien}>Sète</Link>,{" "}
-            <Link href="/intervention/agde" className={lien}>Agde</Link>.
+            <Link href="/intervention/agde" className={lien}>Agde</Link>. À Montpellier :{" "}
+            <Link href="/demoussage-toiture-montpellier" className={lien}>démoussage de toiture</Link> et{" "}
+            <Link href="/nettoyage-panneaux-solaires-montpellier" className={lien}>nettoyage de panneaux solaires</Link>.
           </p>
         </div>
       </section>
