@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 };
 
 const chartBars = [
-  { label: "Encrassement Standard (AIE PVPS)", display: "-7 %", pct: 7, color: "#0e2f52" },
+  { label: "Encrassement moyen (AIE PVPS)", display: "-3 à 5 %", pct: 5, color: "#0e2f52" },
   { label: "Épisode Sable Saharien", display: "-30 %", pct: 30, color: "#f97316" },
   { label: "Occultation Totale (Point Chaud)", display: "-100 %", pct: 100, color: "#dc2626" },
 ];
@@ -109,7 +109,7 @@ export default async function PanneauxPhotovoltaiquesPage() {
   ];
 
   const chartBarLabels = isEn ? [
-    { label: "Standard Soiling (IEA PVPS)", display: "-7 %", pct: 7, color: "#0e2f52" },
+    { label: "Average Soiling (IEA PVPS)", display: "-3 to 5 %", pct: 5, color: "#0e2f52" },
     { label: "Saharan Sand Episode", display: "-30 %", pct: 30, color: "#f97316" },
     { label: "Total Occlusion (Hot Spot)", display: "-100 %", pct: 100, color: "#dc2626" },
   ] : chartBars;

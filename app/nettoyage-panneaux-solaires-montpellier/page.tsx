@@ -73,7 +73,7 @@ export default function Page() {
         {
           label: "Centrale au sol",
           prix: "sur devis",
-          note: "1 à 4 passages par an selon l'exposition. Audit de soiling offert.",
+          note: "Un à deux passages par an selon l'encrassement. Audit de soiling offert.",
         },
       ]}
       prixNote="Pour les exploitants et asset managers : nous réalisons un audit de soiling gratuit sur un site avant toute proposition. L'objectif est de vérifier que le gain de production justifie l'intervention, s'il ne la justifie pas, nous vous le disons."

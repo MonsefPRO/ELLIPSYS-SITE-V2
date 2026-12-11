@@ -22,6 +22,9 @@ Plus de 143 000 m² de centrales photovoltaïques au sol nettoyées, avec photos
 - Lapeyrouse-Fossat (Haute-Garonne, 31), près de Toulouse : centrale photovoltaïque au sol de 30 000 m², nettoyée au robot par deux pilotes en septembre 2026.
 - Vitry (Saône-et-Loire, 71) : centrale photovoltaïque au sol de 31 000 m², repérage drone puis nettoyage robot.
 - Montchanin (Saône-et-Loire, 71) : centrale photovoltaïque au sol de 22 000 m².
+
+Toitures :
+
 - Pullay (Eure, 27), près de Verneuil-sur-Avre : toiture de 240 m² en petites tuiles plates d'une longère normande, démoussée par drone en une journée en décembre 2026, sans monter sur le toit (produit biocide autorisé, applicateur certifié Certibiocide).
 
 ## Prestations principales

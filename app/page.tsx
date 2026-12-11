@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import type { ReactNode } from "react";
+import { isValidElement, type ReactNode } from "react";
 import Link from "next/link";
 import { HeroCarousel } from "../components/HeroCarousel";
 import { HeroContent } from "../components/HeroContent";
@@ -15,7 +15,8 @@ import { getLang } from "../lib/getLang";
 export const metadata: Metadata = {
   // Title absolu : le nom complet de la marque doit figurer sur l'accueil
   // (requêtes « ellipsys » et « ellipsys-solutions.com » mal classées en GSC).
-  title: { absolute: "Nettoyage solaire et toiture par drone | Ellipsys Solutions" },
+  // Montpellier ajouté le 11/12/2026 : l'accueil est la page reliée à la fiche Google, la ville y renforce la pertinence locale.
+  title: { absolute: "Nettoyage solaire et toiture par drone Montpellier | Ellipsys Solutions" },
   description: "Ellipsys Solutions nettoie panneaux solaires, toitures et façades par drone et robot, sans échafaudage. Pilotes DGAC, base à Montpellier. Devis 24 h.",
   alternates: {
     canonical: "https://ellipsys-solutions.com",
@@ -165,7 +166,7 @@ export default async function HomePage() {
           a: (
             <div className="space-y-3">
               <p>We manage all administrative procedures related to drone operations across Europe. Depending on your site location, we may face specific regulatory or environmental constraints (proximity to an airport, military base, school, Natura 2000 designated area, etc.). Rest assured: in all cases, we handle the entirety of the procedures related to these specific flights.</p>
-              <p className="bg-slate-50 border border-slate-200 rounded-xl p-4 text-sm"><strong>Important:</strong> French airspace regulations (<strong>AlphaTango</strong>) impose mandatory lead times of <strong>10 working days</strong> after the flight application, which itself is only submitted after your order confirmation, in order to operate in full legal compliance.</p>
+              <p className="bg-slate-50 border border-slate-200 rounded-xl p-4 text-sm"><strong>Important:</strong> In populated areas, regulations require the flight to be declared to the prefecture via <strong>AlphaTango</strong> at least <strong>10 working days</strong> before the operation. This declaration is only made after your order confirmation, so that we operate in full legal compliance.</p>
               <Link href="/methode" className="inline-flex items-center gap-1 text-brand-orange-500 font-semibold hover:underline">➔ View Our Commitments</Link>
             </div>
           ),
@@ -247,7 +248,7 @@ export default async function HomePage() {
           a: (
             <div className="space-y-3">
               <p>Nous gérons l&apos;intégralité des démarches administratives liées à l&apos;exploitation des drones à l&apos;échelle européenne. Selon la localisation de votre site, nous pouvons être confrontés à des contraintes réglementaires ou environnementales particulières (proximité d&apos;un aéroport, base militaire, établissement scolaire, zone classée Natura 2000, etc.). Soyez rassuré : dans tous les cas, nous prenons en charge la totalité des démarches liées à ces vols spécifiques.</p>
-              <p className="bg-slate-50 border border-slate-200 rounded-xl p-4 text-sm"><strong>Important :</strong> La réglementation aérienne française (<strong>AlphaTango</strong>) impose des délais incompressibles de <strong>10 jours ouvrables</strong> après la demande de vol, qui ne s&apos;effectue elle-même qu&apos;après votre validation de commande, et ce, afin d&apos;opérer en toute légalité.</p>
+              <p className="bg-slate-50 border border-slate-200 rounded-xl p-4 text-sm"><strong>Important :</strong> En zone habitée, la réglementation impose de déclarer le vol en préfecture via <strong>AlphaTango</strong> au moins <strong>10 jours ouvrés</strong> avant l&apos;intervention. Cette déclaration ne s&apos;effectue qu&apos;après votre validation de commande, afin d&apos;opérer en toute légalité.</p>
               <Link href="/methode" className="inline-flex items-center gap-1 text-brand-orange-500 font-semibold hover:underline">➔ Voir nos Engagements</Link>
             </div>
           ),
@@ -266,76 +267,27 @@ export default async function HomePage() {
         },
       ];
 
-  // ── JSON-LD FAQPage schema (featured snippets Google + voice search)
+  // ── JSON-LD FAQPage généré depuis la FAQ affichée (Google exige que le balisage reflète le contenu visible).
+  const texteDe = (n: ReactNode): string => {
+    if (n === null || n === undefined || typeof n === "boolean") return "";
+    if (typeof n === "string" || typeof n === "number") return String(n);
+    if (Array.isArray(n)) return n.map(texteDe).join("");
+    if (isValidElement(n)) {
+      const props = n.props as { children?: ReactNode; href?: string };
+      if (props.href) return ""; // liens « ➔ Voir… » : navigation, pas réponse
+      const t = texteDe(props.children);
+      return typeof n.type === "string" && ["p", "li", "div", "ol", "ul"].includes(n.type) ? ` ${t} ` : t;
+    }
+    return "";
+  };
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Le drone peut-il endommager ma toiture ou mes panneaux solaires ?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Non. Nos drones sont pilotés à distance, sans contact physique avec votre toiture, et nous utilisons une pulvérisation à pression contrôlée (jamais de haute pression). Cette méthode est strictement compatible avec les garanties constructeur des panneaux photovoltaïques (Trina, JinkoSolar, Q-CELLS, etc.) et préserve l'imperméabilité originelle des tuiles.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Quels produits utilisez-vous pour le nettoyage par drone ?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Pour les panneaux et surfaces vitrées, nous privilégions un nettoyage sans détergent qui sèche sans laisser de trace. Pour les traitements de toiture, nous proposons trois familles : choc (action rapide), action lente (sans rinçage, respect des matériaux fragiles) et enzymatique (bio-nettoyage 90% biodégradable conforme ISO 14001).",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Quels sont les tarifs d'un nettoyage de toiture ou de panneaux solaires par drone ?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Le coût varie selon la surface, l'accessibilité, le type de prestation (toiture seule, panneaux solaires, façade, combinaison) et la zone géographique. Pour un devis personnalisé et gratuit sous 24h, contactez-nous via le formulaire en ligne ou au 04 67 20 97 09. Nous proposons également des contrats annuels pour les exploitants de centrales photovoltaïques.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Quels sont vos délais d'intervention ?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Nous proposons un protocole personnalisé sous 24 heures après réception de votre demande. L'intervention peut être planifiée sous 10 jours ouvrables (délai réglementaire des autorisations DGAC). En cas de conditions météorologiques défavorables, nous reprogrammons gratuitement.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Êtes-vous assurés et certifiés ?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Oui. Ellipsys Solutions est certifié DGAC et EASA (scénarios européens STS-01 et STS-02 + SORA), couvert par une RC Pro et une RC Aéronautique. Nous respectons également les normes ISO 14001 (produits biodégradables) et nos pilotes sont brevetés.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Intervenez-vous dans toute la France ?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Oui, partout en France métropolitaine. Notre base opérationnelle est à Montpellier (34), et nous intervenons en priorité dans l'Hérault, le Gard, le Vaucluse, les Bouches-du-Rhône, l'Auvergne-Rhône-Alpes, l'Île-de-France et la Nouvelle-Aquitaine. Pour l'Europe, sur étude.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Quelle est la différence entre nettoyage par drone et par robot ?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Le drone est idéal pour les hauteurs et les accès difficiles (toitures industrielles, ombrières, façades en hauteur). Notre robot terrestre est conçu pour les grandes surfaces planes : centrales photovoltaïques au sol, parkings ombrières, toitures industrielles plates. Nous choisissons l'outil le mieux adapté à votre installation lors du diagnostic préalable.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Combien de temps dure une intervention de nettoyage par drone ?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Pour une toiture résidentielle classique (100-150 m²), comptez 1 à 3 heures. Pour une centrale photovoltaïque, notre robot traite jusqu'à 1 200 m²/heure, soit environ 2 MWc par jour. Un devis détaillé précise toujours la durée estimée. La planification tient compte des autorisations DGAC et de la météo.",
-        },
-      },
-    ],
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: texteDe(f.a).replace(/\s+/g, " ").trim() },
+    })),
   };
 
   return (

@@ -39,7 +39,7 @@ export const blogPosts: BlogPost[] = [
     ],
     image: "/images/robot-centrale-sol.jpg",
     category: "Énergie Solaire",
-    date: "12 Décembre 2026",
+    date: "11 Décembre 2026",
     readTime: "8 min",
     badge: "bg-amber-50 text-amber-600",
     title: "Panneaux solaires en Normandie : la pluie suffit-elle à les nettoyer ?",
@@ -164,7 +164,7 @@ export const blogPosts: BlogPost[] = [
     ],
     image: "/images/demoussage-toiture-pullay-pulverisation-drone.webp",
     category: "Toiture & Traitement",
-    date: "12 Décembre 2026",
+    date: "11 Décembre 2026",
     readTime: "8 min",
     badge: "bg-slate-100 text-slate-700",
     title: "Démoussage de toiture en Normandie : ardoise, tuile plate, fibres-ciment, par drone et au bon moment",
@@ -241,7 +241,7 @@ export const blogPosts: BlogPost[] = [
 <p>Le prix est établi sur devis. Il dépend de la surface réelle de couverture, de la pente, du matériau, de l'état de la toiture, de l'accès, des contraintes de vol et du choix d'un hydrofuge. Le regroupement de plusieurs toitures voisines dans une même tournée réduit la part du déplacement. Pour des repères, notre page <a href="/prix-demoussage-toiture-drone">prix d'un démoussage par drone</a> rassemble des prix observés sur le marché, qui ne sont pas nos tarifs.</p>
 
 <h2>Où intervenons-nous en Normandie ?</h2>
-<p>Notre robot, nos drones et notre camion sont basés autour de <a href="/intervention/verneuil-sur-avre">Verneuil-sur-Avre</a>, dans le sud de l'Eure. L'équipe y séjourne trois semaines à un mois et intervient dans un rayon d'environ 60 km : Pullay, Breteuil, Rugles, L'Aigle, Évreux, Dreux, Chartres, Bernay, Mortagne-au-Perche. Le reste de la Normandie est desservi sur projet. Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; en Normandie, nous intervenons sur projet, avec la même méthode et les mêmes pilotes. Sur un même bâtiment, nous pouvons traiter la toiture et nettoyer les panneaux solaires pendant le même séjour : voir notre article <a href="/blog/panneaux-solaires-normandie-pluie-nettoyage">la pluie suffit-elle à nettoyer les panneaux solaires en Normandie ?</a></p>
+<p>Notre robot, nos drones et notre camion sont basés autour de <a href="/intervention/verneuil-sur-avre">Verneuil-sur-Avre</a>, dans le sud de l'Eure. L'équipe y séjourne trois semaines à un mois et intervient dans un rayon d'environ 60 km : Pullay, Breteuil, Rugles, L'Aigle, Évreux, Dreux, Chartres, Bernay, Mortagne-au-Perche. Le reste de la Normandie est desservi sur projet. Nos centrales documentées se trouvent en Haute-Garonne et en Saône-et-Loire ; en Normandie, nous avons démoussé une toiture de 240 m² à Pullay et intervenons sur projet, avec la même méthode et les mêmes pilotes. Sur un même bâtiment, nous pouvons traiter la toiture et nettoyer les panneaux solaires pendant le même séjour : voir notre article <a href="/blog/panneaux-solaires-normandie-pluie-nettoyage">la pluie suffit-elle à nettoyer les panneaux solaires en Normandie ?</a></p>
 
 <h2>Questions fréquentes</h2>
 <h3>Peut-on démousser une toiture par drone en Normandie ?</h3>
@@ -288,7 +288,7 @@ export const blogPosts: BlogPost[] = [
     ],
     image: "/images/robot-brosse-action.jpg",
     category: "Énergie Solaire",
-    date: "12 Décembre 2026",
+    date: "11 Décembre 2026",
     readTime: "8 min",
     badge: "bg-amber-50 text-amber-600",
     title: "Panneaux solaires en bord de mer : sel, embruns et nettoyage sur le littoral méditerranéen",
@@ -1528,7 +1528,7 @@ export const blogPosts: BlogPost[] = [
 <h2>Plus rapide : où se gagne vraiment le temps</h2>
 <p>Le gain se fait sur le chantier lui-même. Un échafaudage de façade passe par une visite préalable, un montage par des monteurs formés, un procès-verbal de réception, des contrôles quotidiens, puis un démontage. Pendant tout ce temps, il occupe le trottoir, le parking ou l'accès au bâtiment.</p>
 <p>Le drone, lui, s'installe le jour même et repart le soir. Sur un bâtiment professionnel à Montpellier, deux façades vitrées ont été nettoyées en <strong>deux jours</strong>, sans nacelle, sans bloquer les accès et sans interrompre l'activité des locaux.</p>
-<p>Soyons honnêtes sur un point : <strong>l'administratif ne disparaît pas</strong>. En zone peuplée, un vol de drone professionnel se déclare à l'avance à la préfecture (10 jours ouvrables selon le guide de la DSAC). C'est du même ordre qu'une autorisation de voirie pour un échafaudage. La différence est ailleurs : une fois la date fixée, l'intervention dure quelques heures ou quelques jours, au lieu d'immobiliser le site pendant une ou deux semaines. Nous nous chargeons des déclarations.</p>
+<p>Soyons honnêtes sur un point : <strong>l'administratif ne disparaît pas</strong>. En zone peuplée, un vol de drone professionnel se déclare à l'avance à la préfecture (au moins 10 jours ouvrés avant, via AlphaTango). C'est du même ordre qu'une autorisation de voirie pour un échafaudage. La différence est ailleurs : une fois la date fixée, l'intervention dure quelques heures ou quelques jours, au lieu d'immobiliser le site pendant une ou deux semaines. Nous nous chargeons des déclarations.</p>
 
 <h2>Plus efficace : un résultat contrôlé sans monter</h2>
 <ul>

@@ -165,6 +165,13 @@ const jsonLd = {
         { "@type": "City", "name": "Toulouse" },
         { "@type": "City", "name": "Avignon" },
         { "@type": "City", "name": "Marseille" },
+        { "@type": "City", "name": "Aix-en-Provence" },
+        { "@type": "City", "name": "Toulon" },
+        { "@type": "City", "name": "Nice" },
+        { "@type": "City", "name": "Carcassonne" },
+        { "@type": "City", "name": "Agde" },
+        { "@type": "AdministrativeArea", "name": "Hérault" },
+        { "@type": "AdministrativeArea", "name": "Gard" },
         { "@type": "State", "name": "Normandie" },
         { "@type": "AdministrativeArea", "name": "Eure" },
         { "@type": "City", "name": "Verneuil-sur-Avre" },
@@ -239,7 +246,7 @@ const jsonLd = {
       },
       // Profils officiels : permettent à Google de relier explicitement le site
       // à l'entité. À compléter au fur et à mesure des citations obtenues.
-      // Fiche Google Business Profile (lien direct par identifiant cid, vérifié le 12/12/2026).
+      // Fiche Google Business Profile (lien direct par identifiant cid, vérifié le 11/12/2026).
       "hasMap": "https://www.google.com/maps?cid=1566841947507814679",
       "sameAs": [
         "https://www.linkedin.com/company/ellipsys-solutions-drones",

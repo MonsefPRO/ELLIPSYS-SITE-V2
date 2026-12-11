@@ -197,7 +197,7 @@ export default async function VillePage({ params }: Props) {
             <div className="container mx-auto px-4 max-w-5xl grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
               {[
                 { k: data.departement, v: `Département ${data.codeDept}` },
-                { k: data.delai, v: "Mobilisation d'une équipe" },
+                { k: data.delai, v: "Mobilisation (hors déclaration de vol)" },
                 { k: "24 h", v: "Devis gratuit" },
                 { k: `${data.communes.length + 1}`, v: "Communes desservies" },
               ].map((s) => (
@@ -383,8 +383,8 @@ export default async function VillePage({ params }: Props) {
                 </h3>
                 <p className="text-slate-600 text-sm leading-relaxed">
                   {isEn
-                    ? <>Our teams are mobilisable <strong>{(data?.delai ?? "within 48h").toLowerCase()}</strong> in {villeName} and the surrounding area. Response and free quote within <strong>24h</strong>, guaranteed.</>
-                    : <>Nos équipes sont mobilisables <strong>{(data?.delai ?? "sous 48 h").toLowerCase()}</strong> sur {villeName} et son agglomération. Réponse et devis gratuit sous <strong>24 h</strong> garanti.</>}
+                    ? <>Our teams are mobilisable <strong>{(data?.delai ?? "within 48h").toLowerCase()}</strong> in {villeName} and the surrounding area. Response and free quote within <strong>24h</strong>, guaranteed. A drone flight over a populated area must be declared to the prefecture at least <strong>10 working days</strong> in advance.</>
+                    : <>Nos équipes sont mobilisables <strong>{(data?.delai ?? "sous 48 h").toLowerCase()}</strong> sur {villeName} et son agglomération. Réponse et devis gratuit sous <strong>24 h</strong> garantis. Un vol de drone en zone habitée se déclare en préfecture au moins <strong>10 jours ouvrés</strong> avant.</>}
                 </p>
               </div>
             </div>

@@ -81,7 +81,7 @@ export default async function TraitementToiturePage() {
   ];
 
   const stats = [
-    { value: "5–10 ans", label: isEn ? "Waterproofing protection lifespan" : "Durée de protection hydrofuge" },
+    { value: isEn ? "5–8 years" : "5–8 ans", label: isEn ? "Waterproofing protection lifespan" : "Durée de protection hydrofuge" },
     { value: "0 kg",     label: isEn ? "On the roof covering, zero contact" : "Sur la couverture, aucun contact" },
     { value: "ABF",      label: isEn ? "Compatible with Listed Heritage Buildings" : "Compatible Monuments Historiques" },
     { value: "< 4 h",   label: isEn ? "Intervention on 200 m²" : "Intervention sur 200 m²" },
@@ -101,11 +101,11 @@ export default async function TraitementToiturePage() {
 
   const hydrofugeFeatures = isEn ? [
     { title: "Invisible, Breathable Protective Film", desc: <>The <strong>waterproofing agents</strong> penetrate the micropores of the substrate and create a <strong>powerful beading effect</strong>. Rainwater rolls off the surface, preventing future infiltration and blocking the return of biological growth.</> },
-    { title: "UV and Frost Resistance",               desc: <>Our products are formulated to withstand <strong>freeze-thaw cycles</strong> and UV radiation, guaranteeing <strong>long-term protection of 5 to 10 years</strong> depending on the substrate and local climatic conditions.</> },
+    { title: "UV and Frost Resistance",               desc: <>Our products are formulated to withstand <strong>freeze-thaw cycles</strong> and UV radiation, guaranteeing <strong>long-term protection of 5 to 8 years</strong> depending on the substrate and local climatic conditions.</> },
     { title: "Uniform Aerial Application",            desc: <>Drone-based <strong>aerial spraying</strong> ensures perfectly uniform coverage, including on <strong>inaccessible areas</strong> or steeply pitched sections. Annual preventive maintenance contracts are available to guarantee the longevity of the treatment.</> },
   ] : [
     { title: "Film Protecteur Invisible et Respirant", desc: <>Les produits <strong>hydrofuges</strong> s&apos;infiltrent dans les micropores des revêtements et créent un <strong>puissant effet perlant</strong>. L&apos;eau de pluie glisse sur la surface, prévenant les futures infiltrations et bloquant le retour végétal.</> },
-    { title: "Résistance aux UV et au Gel",            desc: <>Nos produits sont formulés pour résister aux <strong>cycles de gel-dégel</strong> et aux rayonnements UV, garantissant une <strong>protection longue durée de 5 à 10 ans</strong> selon le support et les conditions climatiques.</> },
+    { title: "Résistance aux UV et au Gel",            desc: <>Nos produits sont formulés pour résister aux <strong>cycles de gel-dégel</strong> et aux rayonnements UV, garantissant une <strong>protection longue durée de 5 à 8 ans</strong> selon le support et les conditions climatiques.</> },
     { title: "Application Aérienne Homogène",          desc: <>La <strong>pulvérisation par drone</strong> assure une couverture parfaitement uniforme, y compris sur les <strong>zones inaccessibles</strong> ou à forte inclinaison. Des contrats d&apos;entretien préventif annuel sont disponibles pour garantir la longévité de l&apos;ouvrage.</> },
   ];
 
@@ -113,7 +113,7 @@ export default async function TraitementToiturePage() {
     { icon: "🛡️", title: isEn ? "Zero Fall Risk (CARSAT Compliant)"       : "Aucun Risque de Chute (CARSAT)",      desc: isEn ? <>No more scaffolding rental costs or exposure of technicians to serious accidents. By eliminating all <strong>work at height</strong>, you are fully relieved of the legal obligations incumbent upon the project owner (<strong>Prevention Plan, PPSPS</strong>) and associated civil and criminal liabilities, in compliance with <strong>CARSAT</strong> directives.</> : <>Fini les coûts de location d&apos;<strong>échafaudages</strong> ou l&apos;exposition des techniciens aux accidents graves. En supprimant tout <strong>travail en hauteur</strong>, vous êtes déchargé des obligations légales du donneur d&apos;ordre (Plan de Prévention, PPSPS).</> },
     { icon: "🏛️", title: isEn ? "Heritage and Listed Building Compatibility" : "Patrimoine et Monuments Historiques", desc: isEn ? <>The drone treats listed and extremely fragile roofs (<strong>lauze stone, glazed tiles</strong>) by spraying at <strong>ultra-low pressure</strong> with no physical contact, preserving the absolute structural integrity of the building.</> : <>Le drone traite des toitures classées et extrêmement fragiles (<strong>lauzes, tuiles vernissées</strong>) en pulvérisant à <strong>très basse pression</strong> sans aucun contact physique, respectant l&apos;intégrité absolue de l&apos;édifice.</> },
     { icon: "⚡",  title: isEn ? "Rapid Execution"                           : "Rapidité d'Exécution",               desc: isEn ? <>A roof of <strong>200 m²</strong> is treated within a few hours, where a conventional crew would require <strong>2 days</strong> of scaffolding assembly plus intervention. Minimal downtime, identical results.</> : <>Une toiture de <strong>200 m²</strong> se traite en quelques heures là où une équipe classique mobilise <strong>2 jours</strong> de montage + intervention. Moins de temps d&apos;immobilisation, résultat identique.</> },
-    { icon: "💧", title: isEn ? "Long-Term Protection"                       : "Protection Longue Durée",            desc: isEn ? <><strong>Moss removal + waterproofing</strong> as a complete package: biological growth is eliminated, then the roof is sealed. A dual-layer protection that safeguards your roof covering for <strong>5 to 10 years</strong>.</> : <><strong>Démoussage + hydrofuge</strong> en pack complet : la mousse est éliminée, puis la toiture est imperméabilisée. Une double protection qui protège votre couverture pendant <strong>5 à 10 ans</strong>.</> },
+    { icon: "💧", title: isEn ? "Long-Term Protection"                       : "Protection Longue Durée",            desc: isEn ? <><strong>Moss removal + waterproofing</strong> as a complete package: biological growth is eliminated, then the roof is sealed. A dual-layer protection that safeguards your roof covering for <strong>5 to 8 years</strong>.</> : <><strong>Démoussage + hydrofuge</strong> en pack complet : la mousse est éliminée, puis la toiture est imperméabilisée. Une double protection qui protège votre couverture pendant <strong>5 à 8 ans</strong>.</> },
   ];
 
   const etapes = isEn ? [
@@ -208,8 +208,8 @@ export default async function TraitementToiturePage() {
             <div>
               <p className="text-slate-600 leading-relaxed text-lg mb-6">
                 {isEn
-                  ? <>Time, pollution and micro-organisms silently degrade the watertightness of your roofs. Our specialist drones apply an <strong className="text-slate-900">authorised biocide product</strong>, handled by Certibiocide-certified operators, remotely, without any contact with the roof covering. Moss, lichens and algae are eliminated at the root, then a <strong className="text-slate-900">breathable waterproofing agent</strong> seals the roof for 5 to 10 years.</>
-                  : <>Le temps, la pollution et les micro-organismes dégradent silencieusement l&apos;étanchéité de vos toitures. Nos drones spécialisés pulvérisent à distance un <strong className="text-slate-900">produit biocide autorisé</strong>, mis en œuvre par des applicateurs certifiés Certibiocide, sans poser un pied sur la couverture. Mousses, lichens et algues sont éliminés à la racine, puis un <strong className="text-slate-900">hydrofuge respirant</strong> scelle la couverture pour 5 à 10 ans.</>
+                  ? <>Time, pollution and micro-organisms silently degrade the watertightness of your roofs. Our specialist drones apply an <strong className="text-slate-900">authorised biocide product</strong>, handled by Certibiocide-certified operators, remotely, without any contact with the roof covering. Moss, lichens and algae are eliminated at the root, then a <strong className="text-slate-900">breathable waterproofing agent</strong> seals the roof for 5 to 8 years.</>
+                  : <>Le temps, la pollution et les micro-organismes dégradent silencieusement l&apos;étanchéité de vos toitures. Nos drones spécialisés pulvérisent à distance un <strong className="text-slate-900">produit biocide autorisé</strong>, mis en œuvre par des applicateurs certifiés Certibiocide, sans poser un pied sur la couverture. Mousses, lichens et algues sont éliminés à la racine, puis un <strong className="text-slate-900">hydrofuge respirant</strong> scelle la couverture pour 5 à 8 ans.</>
                 }
               </p>
               <div className="grid grid-cols-2 gap-3">
@@ -247,8 +247,8 @@ export default async function TraitementToiturePage() {
                 <h2 className="text-2xl font-bold mb-3">{isEn ? "Waterproofing, Your Building's Shield" : "Hydrofuge, Le Bouclier de votre Bâtiment"}</h2>
                 <p className="text-slate-300 leading-relaxed text-sm">
                   {isEn
-                    ? <>After complete sanitation, the drone applies a waterproofing agent that penetrates the micropores and creates a <strong className="text-white">powerful beading effect</strong>. Water rolls off, infiltration is prevented, biological regrowth blocked for <strong className="text-white">5 to 10 years</strong>.</>
-                    : <>Après l&apos;assainissement complet, le drone applique un hydrofuge qui s&apos;infiltre dans les micropores et crée un <strong className="text-white">puissant effet perlant</strong>. L&apos;eau glisse, les infiltrations sont prévenues, le retour végétal bloqué pour <strong className="text-white">5 à 10 ans</strong>.</>
+                    ? <>After complete sanitation, the drone applies a waterproofing agent that penetrates the micropores and creates a <strong className="text-white">powerful beading effect</strong>. Water rolls off, infiltration is prevented, biological regrowth blocked for <strong className="text-white">5 to 8 years</strong>.</>
+                    : <>Après l&apos;assainissement complet, le drone applique un hydrofuge qui s&apos;infiltre dans les micropores et crée un <strong className="text-white">puissant effet perlant</strong>. L&apos;eau glisse, les infiltrations sont prévenues, le retour végétal bloqué pour <strong className="text-white">5 à 8 ans</strong>.</>
                   }
                 </p>
               </div>

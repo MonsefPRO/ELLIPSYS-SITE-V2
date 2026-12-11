@@ -288,7 +288,7 @@ export default function NettoyagePanneauxPhotovoltaiques() {
               <p className="text-xs font-bold uppercase tracking-widest text-brand-orange-400 mb-2">Centrales au sol, ⭐ Recommandé</p>
               <h3 className="text-2xl font-black mb-3">Contrat annuel multi-sites</h3>
               <p className="text-slate-300 text-sm leading-relaxed mb-4">
-                Tarification €/MWc/an. 2 à 4 passages annuels selon votre exposition. Audit soiling intégré, reporting trimestriel.
+                Tarification €/MWc/an. Un à deux passages par an selon l'encrassement. Audit soiling intégré, reporting trimestriel.
               </p>
               <p className="text-brand-orange-400 text-xs italic">Pour parcs &gt;1 MWc · Asset Managers · IPP</p>
             </div>

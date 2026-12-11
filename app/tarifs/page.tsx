@@ -50,7 +50,7 @@ const facteurs = [
   },
   {
     title: "La récurrence",
-    desc: "Un contrat annuel (1 à 4 passages/an) bénéficie de tarifs préférentiels par rapport à une intervention unique. Idéal pour les exploitants PV, syndics et industriels.",
+    desc: "Un contrat annuel (un à deux passages par an) bénéficie de tarifs préférentiels par rapport à une intervention unique. Idéal pour les exploitants PV, syndics et industriels.",
   },
 ];
 
@@ -63,7 +63,7 @@ const ranges = [
   {
     label: "Hydrofuge protection toiture",
     typical: "Devis sous 24 h",
-    sub: "Souvent en option après démoussage. Protection 10 ans selon produit.",
+    sub: "Souvent en option après démoussage. Protection 5 à 8 ans selon l'exposition.",
   },
   {
     label: "Nettoyage panneaux solaires résidentiel",

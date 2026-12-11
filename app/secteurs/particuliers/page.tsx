@@ -119,7 +119,7 @@ export default async function ParticuliersPage() {
       ]
     : [
         { value: "< 4 h",   label: "Intervention sur 200 m² de toiture" },
-        { value: "5–10 ans", label: "Durée de protection hydrofuge" },
+        { value: "5–8 ans", label: "Durée de protection hydrofuge" },
         { value: "24 h",     label: "Devis gratuit remis" },
         { value: "0 kg",     label: "Sur votre couverture, aucun contact" },
       ];
@@ -143,14 +143,14 @@ export default async function ParticuliersPage() {
         { icon: "🚫", text: <span><strong>No high-pressure jet washing</strong> that strips granules from your tiles and voids manufacturer warranties.</span> },
         { icon: "🚫", text: <span><strong>No scaffolding</strong> that damages your garden, blocks your access, and takes half a day to erect.</span> },
         { icon: "✅", text: <span>An <strong>authorised biocide product</strong>, applied by Certibiocide-certified operators, that eliminates moss and lichen at the root without damaging your tiles.</span> },
-        { icon: "✅", text: <span>A <strong>breathable waterproof coating</strong> that protects your roof covering for 5 to 10 years without trapping moisture.</span> },
+        { icon: "✅", text: <span>A <strong>breathable waterproof coating</strong> that protects your roof covering for 5 to 8 years without trapping moisture.</span> },
         { icon: "✅", text: <span>A <strong>before/after photo report</strong> to enhance your property value and support any insurance procedures.</span> },
       ]
     : [
         { icon: "🚫", text: <span><strong>Pas de karcher haute pression</strong> qui arrache les granulats de vos tuiles et annule les garanties fabricant.</span> },
         { icon: "🚫", text: <span><strong>Pas d&apos;échafaudage</strong> qui abîme votre jardin, bloque votre accès et mobilise une demi-journée de montage.</span> },
         { icon: "✅", text: <span>Un <strong>produit biocide autorisé</strong>, appliqué par des applicateurs certifiés Certibiocide, qui élimine mousses et lichens à la racine, sans agresser vos tuiles.</span> },
-        { icon: "✅", text: <span>Un <strong>hydrofuge respirant</strong> qui protège votre couverture de 5 à 10 ans sans piéger l&apos;humidité.</span> },
+        { icon: "✅", text: <span>Un <strong>hydrofuge respirant</strong> qui protège votre couverture de 5 à 8 ans sans piéger l&apos;humidité.</span> },
         { icon: "✅", text: <span>Un <strong>rapport photo avant/après</strong> pour valoriser votre bien et faciliter vos démarches d&apos;assurance.</span> },
       ];
 

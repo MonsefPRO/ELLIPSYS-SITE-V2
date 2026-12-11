@@ -52,12 +52,12 @@ export const VILLES: Record<string, VilleData> = {
     codeDept: "34",
     region: "Occitanie",
     delai: "Sous 48 h",
-    accroche: "Base opérationnelle Ellipsys. Intervention sous 48 h sur Montpellier et les 31 communes de la Métropole.",
+    accroche: "Base opérationnelle Ellipsys. Devis sous 24 h sur Montpellier et les 31 communes de la Métropole.",
     titreSeo: "Nettoyage toiture, façade, solaire à Montpellier",
     descriptionSeo:
-      "Montpellier (34), notre base : démoussage de toiture, nettoyage de façade et de panneaux solaires par drone, sans échafaudage. Équipe sous 48 h.",
+      "Montpellier (34), notre base : démoussage de toiture, nettoyage de façade et de panneaux solaires par drone, sans échafaudage. Devis sous 24 h.",
     intro: [
-      "Montpellier est notre base opérationnelle : nos drones et notre robot de nettoyage partent du 159 rue de Thor, ce qui nous permet d'intervenir sur toute la Métropole sans frais de déplacement et de mobiliser une équipe sous 48 h. C'est aussi la ville où nous connaissons le mieux le bâti, et ses points faibles.",
+      "Montpellier est notre base opérationnelle : nos drones et notre robot de nettoyage partent du 159 rue de Thor, ce qui nous permet d'intervenir sur toute la Métropole sans frais de déplacement et de mobiliser rapidement une équipe (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant). C'est aussi la ville où nous connaissons le mieux le bâti, et ses points faibles.",
       "Le parc immobilier montpelliérain pose trois problèmes très concrets. Les toitures en tuile canal des villas des années 1970-1990, majoritaires de Grabels à Vendargues, sont fragiles : elles ne supportent ni la circulation d'un couvreur ni le nettoyage haute pression. Les façades en béton architectonique d'Antigone et les résidences récentes de Port Marianne s'encrassent vite sous l'effet combiné de la pollution urbaine et des vents de sud-est. Enfin, l'Occitanie est la première région photovoltaïque de France : la densité d'installations résidentielles et de centrales au sol autour de Montpellier est telle que la perte de rendement liée à l'encrassement représente un manque à gagner mesurable dès la première année.",
     ],
     facteurs: [
@@ -182,7 +182,7 @@ export const VILLES: Record<string, VilleData> = {
     accroche: "Bâti vigneronne, grandes toitures agricoles et proximité du littoral : nettoyage drone et robot.",
     titreSeo: "Nettoyage panneaux solaires à Béziers, par drone",
     descriptionSeo:
-      "Béziers (34) : panneaux solaires de hangars agricoles et de caves, toitures et façades nettoyés par drone et robot, sans échafaudage. Équipe sous 72 h.",
+      "Béziers (34) : panneaux solaires de hangars agricoles et de caves, toitures et façades nettoyés par drone et robot, sans échafaudage. Devis sous 24 h.",
     intro: [
       "Béziers combine deux environnements qui usent les bâtiments différemment : un centre urbain ancien, et un arrière-pays viticole aux très grandes surfaces bâties. Les maisons de maître vigneronnes et les caves coopératives du Biterrois présentent des toitures et des façades d'une ampleur qui rend l'échafaudage économiquement absurde, c'est précisément là que le drone change l'équation.",
       "La proximité de la mer, à moins de 15 km, ajoute une contrainte que l'on retrouve jusque dans les terres : l'air chargé en sel se dépose sur les enduits et les vitrages, et favorise sur les façades exposées au nord un encrassement biologique noir persistant. Sur les installations photovoltaïques posées sur hangars agricoles, très nombreuses dans le secteur, le sel se combine aux poussières de travaux viticoles pour former un dépôt que la pluie ne suffit pas à éliminer.",
@@ -229,7 +229,7 @@ export const VILLES: Record<string, VilleData> = {
       },
       {
         q: "Quel délai pour intervenir à Béziers ?",
-        r: "Nous partons de Montpellier, à environ 1 h de route. Nous mobilisons une équipe sous 72 h en règle générale, et le devis est établi gratuitement sous 24 h après votre demande.",
+        r: "Nous partons de Montpellier, à environ 1 h de route. Nous mobilisons une équipe sous 72 h en règle générale (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant), et le devis est établi gratuitement sous 24 h après votre demande.",
       },
     ],
   },
@@ -245,7 +245,7 @@ export const VILLES: Record<string, VilleData> = {
     accroche: "Front de mer, embruns et Mont Saint-Clair : l'environnement le plus agressif du département.",
     titreSeo: "Nettoyage toiture et façade à Sète, par drone",
     descriptionSeo:
-      "Sète (34) : toitures et façades exposées aux embruns nettoyées par drone, du front de mer au Mont Saint-Clair, sans échafaudage. Équipe sous 48 h.",
+      "Sète (34) : toitures et façades exposées aux embruns nettoyées par drone, du front de mer au Mont Saint-Clair, sans échafaudage. Devis sous 24 h.",
     intro: [
       "Sète est, de tout notre secteur d'intervention, l'environnement le plus agressif pour un bâtiment. Coincée entre la mer et l'étang de Thau, la ville subit une exposition saline permanente : ce n'est pas un épisode ponctuel comme le sable saharien, c'est une agression continue, toute l'année, sur toutes les faces exposées.",
       "Cette exposition produit des dégradations très reconnaissables. Les façades de front de mer se couvrent d'un voile blanchâtre de dépôt salin, doublé sur les orientations nord et est d'un encrassement biologique noir favorisé par l'humidité constante. Les menuiseries et fixations métalliques se corrodent. Les maisons de pêcheurs du Quartier Haut et les immeubles accrochés au Mont Saint-Clair posent en plus un problème d'accès : pentes fortes, ruelles étroites, impossibilité d'installer une nacelle. Le drone lève cette contrainte, et notre robot prend le relais sur les grandes surfaces planes.",
@@ -307,9 +307,9 @@ export const VILLES: Record<string, VilleData> = {
     accroche: "Tramontane, ensoleillement record et parc photovoltaïque dense : nettoyage drone et robot dans le 66.",
     titreSeo: "Nettoyage de panneaux solaires à Perpignan",
     descriptionSeo:
-      "Perpignan (66) : nettoyage de panneaux solaires et photovoltaïques par robot et drone, des toitures aux centrales au sol. Équipe sous 72 h, devis 24 h.",
+      "Perpignan (66) : nettoyage de panneaux solaires et photovoltaïques par robot et drone, des toitures aux centrales au sol. Devis sous 24 h.",
     intro: [
-      "Ellipsys Solutions nettoie les panneaux solaires des professionnels à Perpignan et dans les Pyrénées-Orientales : centrales au sol au robot, serres, hangars et ombrières par robot ou par drone, à l'eau filtrée et sans détergent, sans arrêt de production. L'équipe, habilitée B0-H0-H0V, part de Montpellier et se mobilise sous 72 h ; chaque intervention donne lieu à un compte rendu photo avant et après.",
+      "Ellipsys Solutions nettoie les panneaux solaires des professionnels à Perpignan et dans les Pyrénées-Orientales : centrales au sol au robot, serres, hangars et ombrières par robot ou par drone, à l'eau filtrée et sans détergent, sans arrêt de production. L'équipe, habilitée B0-H0-H0V, part de Montpellier et se mobilise sous 72 h (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant) ; chaque intervention donne lieu à un compte rendu photo avant et après.",
       "Perpignan cumule deux caractéristiques qui en font un terrain particulier : le département des Pyrénées-Orientales est l'un des plus ensoleillés de France, et l'un des plus ventés. Cet ensoleillement a fait du Roussillon un territoire à très forte densité photovoltaïque, des toitures résidentielles aux grandes centrales au sol du secteur de Rivesaltes et des Corbières.",
       "La tramontane, elle, est un facteur d'encrassement largement sous-estimé. Elle souffle fort et souvent, et transporte en permanence des particules fines : poussières de garrigue, sables, résidus agricoles. Sur un panneau photovoltaïque, cela signifie un réencrassement rapide entre deux pluies, et dans un département où les précipitations sont rares, la pluie ne joue pratiquement pas son rôle de nettoyage naturel. C'est le contexte où l'écart de rendement entre un parc entretenu et un parc laissé en l'état est le plus élevé.",
       "Sur les panneaux solaires du Roussillon, trois sources d'encrassement se cumulent. La tramontane d'abord, qui charge les modules en poussières de la plaine, des vignes et des vergers. Les épisodes de sable saharien ensuite, plusieurs fois par an : leur argile forme avec une pluie faible une pellicule adhérente que l'averse suivante ne rince pas. L'environnement agricole enfin, avec les serres photovoltaïques et les hangars équipés de la plaine maraîchère et arboricole, exposés aux poussières de travail du sol, aux pollens et aux fientes. Nous nettoyons ces installations par robot ou par drone, à l'eau filtrée et sans détergent, sans que personne ne marche sur la couverture, une précaution indispensable sur une serre ou sur un hangar aux plaques fragiles.",
@@ -355,7 +355,7 @@ export const VILLES: Record<string, VilleData> = {
     faq: [
       {
         q: "Qui nettoie les centrales solaires et les panneaux des professionnels à Perpignan ?",
-        r: "Ellipsys Solutions, basée à Montpellier, intervient dans les Pyrénées-Orientales sous 72 h : centrales au sol, serres et hangars photovoltaïques, installations agrivoltaïques, toitures d'entreprises. Toutes les centrales sont nettoyées au robot, les toitures et les serres par robot ou par drone, à l'eau filtrée et sans détergent. Nos chantiers documentés, 143 000 m² de centrales au sol, sont présentés sur notre page réalisations.",
+        r: "Ellipsys Solutions, basée à Montpellier, intervient dans les Pyrénées-Orientales : centrales au sol, serres et hangars photovoltaïques, installations agrivoltaïques, toitures d'entreprises. Toutes les centrales sont nettoyées au robot, les toitures et les serres par robot ou par drone, à l'eau filtrée et sans détergent. Nos chantiers documentés, 143 000 m² de centrales au sol, sont présentés sur notre page réalisations.",
       },
       {
         q: "Comment se déroule le nettoyage de panneaux solaires d'un site professionnel à Perpignan ?",
@@ -629,7 +629,7 @@ export const VILLES: Record<string, VilleData> = {
     accroche: "Vent parmi les plus forts de France, vignoble des Corbières et zone logistique : nettoyage drone et robot dans l'Aude.",
     titreSeo: "Nettoyage panneaux solaires et façade à Narbonne",
     descriptionSeo:
-      "Narbonne (11) : nettoyage en hauteur de panneaux solaires, façades et hangars viticoles par drone et robot, sans échafaudage. Équipe sous 72 h.",
+      "Narbonne (11) : nettoyage en hauteur de panneaux solaires, façades et hangars viticoles par drone et robot, sans échafaudage. Devis sous 24 h.",
     intro: [
       "Narbonne se trouve dans l'un des couloirs de vent les plus constants de France : le cers et la tramontane, qui soufflent depuis le golfe du Lion, justifient d'ailleurs la forte densité de parcs éoliens sur les communes voisines. Cette même exposition explique pourquoi les toitures et les panneaux solaires du Narbonnais s'encrassent différemment du reste de l'Hérault, un dépôt de poussières fines et de sel remis en suspension en permanence, plutôt qu'un encrassement lent et régulier.",
       "L'arrière-pays narbonnais est aussi un vignoble à grande échelle, les Corbières et le massif de la Clape produisent une poussière calcaire et organique qui se dépose sur les hangars viticoles et les installations photovoltaïques posées sur leurs toitures. À cela s'ajoute la zone logistique du plateau de Montredon, au croisement des autoroutes A9 et A61, qui concentre des entrepôts de grande surface aux toitures et bardages typiquement adaptés à notre méthode robot.",
@@ -687,7 +687,7 @@ export const VILLES: Record<string, VilleData> = {
       },
       {
         q: "Quel délai pour intervenir à Narbonne ?",
-        r: "Nous partons de Montpellier, à un peu plus d'une heure de route. Nous mobilisons une équipe sous 72 h en règle générale, devis gratuit établi sous 24 h après votre demande.",
+        r: "Nous partons de Montpellier, à un peu plus d'une heure de route. Nous mobilisons une équipe sous 72 h en règle générale (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant), devis gratuit établi sous 24 h après votre demande.",
       },
     ],
   },
@@ -745,7 +745,7 @@ export const VILLES: Record<string, VilleData> = {
       },
       {
         q: "Quel délai pour intervenir à Alès depuis votre base ?",
-        r: "Environ 1 h 10 de route depuis Montpellier. Nous mobilisons une équipe sous 72 h en règle générale, avec un devis gratuit établi sous 24 h après votre demande.",
+        r: "Environ 1 h 10 de route depuis Montpellier. Nous mobilisons une équipe sous 72 h en règle générale (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant), avec un devis gratuit établi sous 24 h après votre demande.",
       },
     ],
   },
@@ -1025,7 +1025,7 @@ export const VILLES: Record<string, VilleData> = {
     faq: [
       {
         q: "Qui nettoie les panneaux solaires des professionnels à Carcassonne ?",
-        r: "Ellipsys Solutions, basée au 159 rue de Thor à Montpellier, intervient dans l'Aude sous 72 h : centrales au sol, hangars agricoles et caves équipés en photovoltaïque, toitures d'entrepôts, ombrières de parking. Toutes les centrales sont nettoyées au robot, les toitures par robot ou par drone, à l'eau filtrée et sans détergent. Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; dans l'Aude, nous intervenons sur projet.",
+        r: "Ellipsys Solutions, basée au 159 rue de Thor à Montpellier, intervient dans l'Aude : centrales au sol, hangars agricoles et caves équipés en photovoltaïque, toitures d'entrepôts, ombrières de parking. Toutes les centrales sont nettoyées au robot, les toitures par robot ou par drone, à l'eau filtrée et sans détergent. Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; dans l'Aude, nous intervenons sur projet.",
       },
       {
         q: "Nettoyez-vous les centrales photovoltaïques au sol dans l'Aude ?",
@@ -1045,7 +1045,7 @@ export const VILLES: Record<string, VilleData> = {
       },
       {
         q: "Quel délai pour une intervention à Carcassonne ?",
-        r: "Carcassonne est à environ 1 h 40 de route de Montpellier par l'A61. Nous mobilisons une équipe sous 72 h en règle générale, avec un devis gratuit établi sous 24 h.",
+        r: "Carcassonne est à environ 1 h 40 de route de Montpellier par l'A61. Nous mobilisons une équipe sous 72 h en règle générale (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant), avec un devis gratuit établi sous 24 h.",
       },
     ],
   },
@@ -1061,12 +1061,12 @@ export const VILLES: Record<string, VilleData> = {
     accroche: "Basalte, embruns et résidences du Cap d'Agde : toitures, façades et panneaux solaires nettoyés par drone et robot, hors saison.",
     titreSeo: "Nettoyage panneaux solaires et toiture à Agde",
     descriptionSeo:
-      "Agde (34) : démoussage de toiture et façades par drone, panneaux solaires au robot, du centre en basalte aux résidences du Cap d'Agde. Équipe sous 48 h.",
+      "Agde (34) : démoussage de toiture et façades par drone, panneaux solaires au robot, du centre en basalte aux résidences du Cap d'Agde. Devis sous 24 h.",
     intro: [
       "Agde est la seule ville de notre zone bâtie en pierre volcanique. Le basalte noir du mont Saint-Loup, un ancien volcan aujourd'hui éteint, a servi à construire la cathédrale Saint-Étienne, édifice fortifié du XIIe siècle, et une grande partie du centre ancien, d'où le surnom de « perle noire de la Méditerranée ». Ce basalte est une pierre dense, mais ses joints et les enduits qui l'accompagnent retiennent l'humidité et se colonisent de mousses et de lichens, que la couleur sombre de la pierre rend peu visibles jusqu'à ce qu'ils soient bien installés.",
       "À quelques kilomètres, le Cap d'Agde raconte une autre histoire : une station créée par la Mission Racine, dessinée par l'architecte Jean Le Couteur à partir de 1963 et construite à partir de la fin des années 1960 autour du port. Ses résidences, ses toitures en tuile et ses façades enduites aux teintes régionales sont exposées en permanence aux embruns. Beaucoup sont des copropriétés de vacances, fermées une partie de l'année : c'est justement hors saison, quand la station est calme, que nous y intervenons par drone, sans échafaudage ni nacelle dans des rues que les plaisanciers et les vacanciers occupent l'été.",
       "Le littoral agathois cumule les sources d'encrassement : le sel des vents marins, le sable des plages de Rochelongue et de la Tamarissière, l'humidité de l'Hérault et de l'étang du Bagnas, et les épisodes de sable saharien. Sur un panneau solaire, cela forme un film que la pluie, rare l'été, ne retire pas. Pour les professionnels, nous nettoyons au robot les toitures photovoltaïques des campings, des bâtiments d'activité et des hangars agricoles de la plaine viticole, ainsi que les ombrières de parking, par zones et sans fermer le parking. Les centrales au sol de l'Hérault sont toutes nettoyées au robot, à l'eau filtrée, sans détergent ni haute pression.",
-      "Agde est à moins d'une heure de notre base de Montpellier, ce qui nous permet de mobiliser une équipe sous 48 h. Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; à Agde, nous intervenons sur projet, avec la même méthode et les mêmes pilotes.",
+      "Agde est à moins d'une heure de notre base de Montpellier, ce qui nous permet de mobiliser rapidement une équipe (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant). Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; à Agde, nous intervenons sur projet, avec la même méthode et les mêmes pilotes.",
     ],
     facteurs: [
       {
@@ -1099,7 +1099,7 @@ export const VILLES: Record<string, VilleData> = {
     faq: [
       {
         q: "Qui nettoie les panneaux solaires des professionnels à Agde ?",
-        r: "Ellipsys Solutions, basée au 159 rue de Thor à Montpellier, intervient à Agde et dans l'ouest de l'Hérault sous 48 h : toitures photovoltaïques de campings, de bâtiments d'activité et de hangars agricoles, ombrières de parking, centrales au sol. Toutes les centrales sont nettoyées au robot, les toitures par robot ou par drone, à l'eau filtrée et sans détergent. Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; à Agde, nous intervenons sur projet.",
+        r: "Ellipsys Solutions, basée au 159 rue de Thor à Montpellier, intervient à Agde et dans l'ouest de l'Hérault : toitures photovoltaïques de campings, de bâtiments d'activité et de hangars agricoles, ombrières de parking, centrales au sol. Toutes les centrales sont nettoyées au robot, les toitures par robot ou par drone, à l'eau filtrée et sans détergent. Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; à Agde, nous intervenons sur projet.",
       },
       {
         q: "Peut-on démousser une toiture par drone au Cap d'Agde ?",
@@ -1119,7 +1119,7 @@ export const VILLES: Record<string, VilleData> = {
       },
       {
         q: "Quel délai pour une intervention à Agde ?",
-        r: "Agde est à moins d'une heure de route de Montpellier. Nous mobilisons une équipe sous 48 h en règle générale, avec un devis gratuit établi sous 24 h.",
+        r: "Agde est à moins d'une heure de route de Montpellier. Nous mobilisons une équipe sous 48 h en règle générale (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant), avec un devis gratuit établi sous 24 h.",
       },
     ],
   },
@@ -1186,7 +1186,7 @@ export const VILLES: Record<string, VilleData> = {
       },
       {
         q: "Qui nettoie les panneaux solaires des professionnels autour de Verneuil-sur-Avre ?",
-        r: "Ellipsys Solutions, entreprise basée à Montpellier, avec un point d'appui dans le sud de l'Eure, autour de Verneuil-sur-Avre, où sont basés son robot et ses drones. Nous nettoyons les centrales au sol, toujours au robot, les toitures photovoltaïques de hangars agricoles et de bâtiments d'activité, par robot jusqu'à 25° de pente et par drone au-delà, et les ombrières de parking. L'eau est filtrée, sans détergent ni haute pression. Nos chantiers documentés, 143 000 m² de centrales au sol, se trouvent en Haute-Garonne et en Saône-et-Loire ; en Normandie, nous intervenons sur projet.",
+        r: "Ellipsys Solutions, entreprise basée à Montpellier, avec un point d'appui dans le sud de l'Eure, autour de Verneuil-sur-Avre, où sont basés son robot et ses drones. Nous nettoyons les centrales au sol, toujours au robot, les toitures photovoltaïques de hangars agricoles et de bâtiments d'activité, par robot jusqu'à 25° de pente et par drone au-delà, et les ombrières de parking. L'eau est filtrée, sans détergent ni haute pression. Nos centrales documentées, 143 000 m² au sol, se trouvent en Haute-Garonne et en Saône-et-Loire ; en Normandie, nous avons démoussé par drone une toiture de 240 m² à Pullay et intervenons sur projet pour le solaire.",
       },
       {
         q: "Intervenez-vous à Pullay et dans les communes voisines de Verneuil-sur-Avre ?",

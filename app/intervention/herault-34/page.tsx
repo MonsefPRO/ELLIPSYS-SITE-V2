@@ -5,7 +5,7 @@ import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 /**
  * Page pilier départementale : nettoyage et démoussage de toiture par drone dans l'Hérault (34).
- * Texte validé par Monsef le 12/12/2026, avec une consigne : AUCUN prix affiché, ni les nôtres
+ * Texte validé par Monsef le 11/12/2026, avec une consigne : AUCUN prix affiché, ni les nôtres
  * ni ceux du marché. Route statique : elle prend le pas sur app/intervention/[ville].
  * Chaque H2 commence par une réponse directe (format repris par les moteurs IA).
  * La FAQ en JSON-LD est générée depuis la FAQ affichée : les deux restent identiques.
@@ -70,7 +70,7 @@ const villesServies = [
 const sources = [
   { label: "Météo-France, fiche climatologique de Montpellier-Aéroport, normales 1991-2020", url: "https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_34154001.pdf" },
   { label: "Ministère de la Transition écologique, fiche « Catégorie spécifique » (vol en zone peuplée, restrictions près des aéroports)", url: "https://www.ecologie.gouv.fr/sites/default/files/documents/Fiche_reflexe_specifique.pdf" },
-  { label: "Ministère de la Transition écologique : exploitation de drones en catégorie spécifique", url: "https://www.ecologie.gouv.fr/exploitation-drones-en-categorie-specifique" },
+  { label: "Ministère de la Transition écologique : exploitation de drones en catégorie spécifique", url: "https://www.ecologie.gouv.fr/politiques-publiques/exploitation-drones-categorie-specifique" },
 ];
 
 const lien = "text-brand-orange-600 font-semibold underline underline-offset-2 hover:text-brand-orange-700";
@@ -204,7 +204,7 @@ export default function Herault34Page() {
               {
                 secteur: <>Métropole : <Link href="/intervention/montpellier" className={lien}>Montpellier</Link>, Castelnau-le-Lez, Lunel, Mauguio</>,
                 agression: "Sable saharien, pollution urbaine, ombre des pins et des platanes, versants nord des villas des années 1970 à 1990.",
-                protocole: "Démoussage puis hydrofuge sur les tuiles poreuses ; produits compatibles avec les exigences ABF dans l'Écusson et aux abords des monuments historiques.",
+                protocole: "Démoussage puis hydrofuge sur les tuiles poreuses ; méthode adaptée aux secteurs protégés (ABF) de l'Écusson et des abords des monuments historiques.",
               },
               {
                 secteur: <>Plaine et arrière-pays : <Link href="/intervention/beziers" className={lien}>Béziers</Link>, Pézenas, Clermont-l&apos;Hérault, Lodève</>,
@@ -252,7 +252,7 @@ export default function Herault34Page() {
         </div>
       </section>
 
-      {/* PRIX : aucun chiffre affiché (consigne de Monsef, 12/12/2026) */}
+      {/* PRIX : aucun chiffre affiché (consigne de Monsef, 11/12/2026) */}
       <section className="py-20 px-4 bg-white">
         <div className="max-w-5xl mx-auto">
           <h2 className="text-3xl md:text-5xl font-black text-slate-900 leading-tight mb-6">Combien coûte un démoussage par drone dans l&apos;Hérault ?</h2>
