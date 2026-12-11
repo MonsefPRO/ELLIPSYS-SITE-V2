@@ -162,7 +162,7 @@ export const blogPosts: BlogPost[] = [
       "demoussage-toiture-karcher-erreur",
       "demoussage-toiture-automne-bon-moment",
     ],
-    image: "/images/drone-toiture-intervention.webp",
+    image: "/images/demoussage-toiture-pullay-pulverisation-drone.webp",
     category: "Toiture & Traitement",
     date: "12 Décembre 2026",
     readTime: "8 min",
@@ -172,7 +172,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "Démoussage de toiture en Normandie par drone",
     metaDescription: "Démoussage de toiture dans l'Eure et en Normandie : ardoise, tuile plate, fibres-ciment, par drone, sans monter sur le toit. Bonne période, hydrofuge.",
     content: `
-<p><strong>Dans l'Eure et en Normandie, Ellipsys Solutions démousse les toitures par drone, sans que personne ne monte sur l'ardoise, la tuile plate ou les plaques fragiles des bâtiments agricoles. Un produit biocide autorisé est pulvérisé par des applicateurs certifiés Certibiocide, par temps sec, et un hydrofuge peut suivre. Notre matériel est basé autour de Verneuil-sur-Avre, où l'équipe séjourne trois semaines à un mois.</strong> Voici pourquoi la mousse gagne si vite ici, et comment la traiter au bon moment.</p>
+<p><strong>Dans l'Eure et en Normandie, Ellipsys Solutions démousse les toitures par drone, sans que personne ne monte sur l'ardoise, la tuile plate ou les plaques fragiles des bâtiments agricoles. Un produit biocide autorisé est pulvérisé par des applicateurs certifiés Certibiocide, par temps sec, et un hydrofuge peut suivre. Notre matériel est basé autour de Verneuil-sur-Avre, où l'équipe séjourne trois semaines à un mois. En décembre 2026, nous y avons démoussé par drone la toiture de 240 m² d'une longère à Pullay (<a href="/realisations">voir la réalisation</a>).</strong> Voici pourquoi la mousse gagne si vite ici, et comment la traiter au bon moment.</p>
 
 <h2>Pourquoi les toitures normandes se couvrent-elles de mousse ?</h2>
 <p>Mousses, lichens et algues ont besoin d'humidité, d'ombre et d'un support où s'accrocher. Le climat normand leur fournit la première en abondance. À Évreux, Météo-France relève en moyenne 112,6 jours de pluie par an (au moins 1 mm), répartis sur tous les mois : de 7,5 jours en août à 12,3 en décembre (normales 1991-2020). La couverture a rarement le temps de sécher longtemps.</p>

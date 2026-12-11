@@ -13,6 +13,7 @@ export const metadata: Metadata = {
 // Chantiers réels en données structurées : donne aux moteurs IA des références
 // datées et chiffrées, rattachées à l'entreprise par son @id.
 const CHANTIERS = [
+  { nom: "Démoussage par drone de la toiture d'une longère normande", lieu: "Pullay (27)", date: "2026-12", description: "Toiture de 240 m² en petites tuiles plates d'un particulier, démoussée par drone en une journée, sans monter sur le toit : produit biocide autorisé appliqué par un applicateur certifié Certibiocide." },
   { nom: "Nettoyage de la centrale solaire au sol de Miremont", lieu: "Miremont (31)", date: "2026-10", description: "Centrale photovoltaïque au sol de 60 000 m², nettoyée au robot par deux pilotes." },
   { nom: "Nettoyage de la centrale solaire au sol de Lapeyrouse-Fossat", lieu: "Lapeyrouse-Fossat (31)", date: "2026-09", description: "Centrale photovoltaïque au sol de 30 000 m², nettoyée au robot par deux pilotes." },
   { nom: "Nettoyage de la centrale solaire au sol de Vitry", lieu: "Vitry (71)", description: "Centrale photovoltaïque au sol de 31 000 m², repérage par drone puis nettoyage au robot." },
@@ -99,7 +100,7 @@ export default async function RealisationsPage() {
         <div className="container mx-auto px-4 max-w-7xl">
           <div className="grid lg:grid-cols-2 gap-8 items-start">
 
-          {/* PROJET MIS EN AVANT : CENTRALE SOLAIRE MIREMONT (le plus recent) */}
+          {/* PROJET MIS EN AVANT : CENTRALE SOLAIRE MIREMONT (la plus grande centrale) */}
           <div className="lg:col-span-2 bg-white rounded-[2rem] overflow-hidden shadow-xl border border-slate-100 lg:grid lg:grid-cols-2">
             <div className="relative h-56 md:h-72 lg:h-full lg:min-h-[380px]">
               <div className="absolute inset-0 bg-[url('/images/centrale-solaire-miremont.webp')] bg-cover bg-center"></div>
@@ -112,7 +113,6 @@ export default async function RealisationsPage() {
               </div>
             </div>
             <div className="p-6 md:p-8 lg:p-10 flex flex-col justify-center">
-              <span className="inline-block self-start bg-brand-orange-50 text-brand-orange-600 px-3 py-1 rounded-full text-xs font-black tracking-widest mb-4">{isEn ? "LATEST PROJECT" : "DERNIER CHANTIER"}</span>
               <div className="flex items-center gap-3 mb-4">
                 <Sun className="w-7 h-7 text-brand-orange-500 shrink-0" />
                 <h2 className="text-xl md:text-2xl font-bold text-[#0e2f52]">{isEn ? "Solar Farm Cleaning, Miremont" : "Nettoyage de Centrale Solaire, Miremont"}</h2>
@@ -129,6 +129,37 @@ export default async function RealisationsPage() {
               </p>
               <Link href="/nettoyage-panneaux-photovoltaiques" className="inline-flex items-center gap-2 font-bold text-brand-orange-500 hover:gap-4 transition-all text-sm">
                 {isEn ? "Our offer for PV farm operators" : "Notre offre exploitants de centrales PV"} <ChevronRight className="w-4 h-4" />
+              </Link>
+            </div>
+          </div>
+
+          {/* PROJET : DEMOUSSAGE TOITURE PULLAY (27), dernier chantier */}
+          <div className="bg-white rounded-[2rem] overflow-hidden shadow-xl border border-slate-100">
+            <div className="relative h-52 md:h-64">
+              <div className="absolute inset-0 bg-[url('/images/demoussage-toiture-pullay-longere-drone.webp')] bg-cover bg-center"></div>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
+              <div className="absolute bottom-3 right-3">
+                <span className="bg-black/50 text-white px-2 py-1 rounded-lg text-xs font-semibold backdrop-blur-sm">{isEn ? "Real photo, Ellipsys project" : "Photo réelle, Chantier Ellipsys"}</span>
+              </div>
+            </div>
+            <div className="p-6 md:p-8">
+              <span className="inline-block self-start bg-brand-orange-50 text-brand-orange-600 px-3 py-1 rounded-full text-xs font-black tracking-widest mb-4">{isEn ? "LATEST PROJECT" : "DERNIER CHANTIER"}</span>
+              <div className="flex items-center gap-3 mb-4">
+                <Home className="w-7 h-7 text-brand-orange-500 shrink-0" />
+                <h2 className="text-xl font-bold text-[#0e2f52]">{isEn ? "Drone Roof Moss Treatment, Pullay (Eure)" : "Démoussage de toiture par drone, Pullay (Eure)"}</h2>
+              </div>
+              <div className="flex flex-wrap gap-4 mb-6 pb-6 border-b border-slate-100 text-sm">
+                <div className="flex items-center gap-2 text-slate-600"><MapPin className="w-4 h-4 text-slate-400" /> Pullay (27)</div>
+                <div className="flex items-center gap-2 text-slate-600"><Target className="w-4 h-4 text-slate-400" /> 240 m²</div>
+                <div className="flex items-center gap-2 text-slate-600"><Clock className="w-4 h-4 text-slate-400" /> {isEn ? "1 Day" : "1 Journée"}</div>
+                <div className="flex items-center gap-2 text-slate-600"><Clock className="w-4 h-4 text-slate-400" /> {isEn ? "December 2026" : "Décembre 2026"}</div>
+              </div>
+              <p className="text-sm text-slate-600 leading-relaxed mb-6">
+                <strong>{isEn ? "The challenge:" : "Le défi :"}</strong> {isEn ? "A half-timbered Normandy longhouse with 240 m² of small flat clay tiles. A steep roof, dormers with delicate curves and tall oaks a few metres away: constant humidity where moss and lichen take hold, and old tiles that must not be weakened by anyone walking on the roof." : "Une longère normande à colombages, couverte de 240 m² de petites tuiles plates en terre cuite. Le toit est à forte pente, avec des lucarnes aux arrondis délicats, et de grands chênes poussent à quelques mètres. L'humidité y est constante, mousses et lichens s'y installent, et les tuiles anciennes ne doivent pas être fragilisées par des pas sur la couverture."}<br /><br />
+                <strong>{isEn ? "Our approach:" : "Notre action :"}</strong> {isEn ? <>The area was marked off on the ground. The drone, supplied from the ground, sprayed an approved biocide at controlled pressure, applied by a <strong>Certibiocide</strong>-certified applicator. Nobody went on the roof and no tile was moved, <strong>no scaffolding, no work platform</strong>. Moss and lichen then wash away gradually with the rain over several weeks.</> : <>La zone a été balisée au sol. Le drone, alimenté depuis le sol, a pulvérisé à pression contrôlée un produit biocide autorisé, appliqué par un applicateur certifié <strong>Certibiocide</strong>. Personne n&apos;est monté sur le toit et aucune tuile n&apos;a été déplacée, <strong>sans échafaudage ni nacelle</strong>. Mousses et lichens s&apos;éliminent ensuite progressivement avec la pluie, sur plusieurs semaines.</>}
+              </p>
+              <Link href="/intervention/verneuil-sur-avre" className="inline-flex items-center gap-2 font-bold text-brand-orange-500 hover:gap-4 transition-all text-sm mt-4">
+                {isEn ? "Roof moss treatment around Verneuil-sur-Avre" : "Démoussage de toiture autour de Verneuil-sur-Avre"} <ChevronRight className="w-4 h-4" />
               </Link>
             </div>
           </div>
