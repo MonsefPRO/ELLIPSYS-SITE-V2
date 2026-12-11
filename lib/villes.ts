@@ -1085,15 +1085,16 @@ export const VILLES: Record<string, VilleData> = {
     codeDept: "34",
     region: "Occitanie",
     delai: "Sous 48 h",
-    accroche: "Basalte, embruns et résidences du Cap d'Agde : toitures, façades et panneaux solaires nettoyés par drone et robot, hors saison.",
-    titreSeo: "Nettoyage panneaux solaires et toiture à Agde",
+    accroche: "Basalte du centre ancien, résidences du Cap d'Agde et campings : toitures, façades et panneaux solaires nettoyés par drone et robot, hors saison.",
+    titreSeo: "Démoussage toiture et panneaux solaires à Agde",
     descriptionSeo:
-      "Agde (34) : démoussage de toiture et façades par drone, panneaux solaires au robot, du centre en basalte aux résidences du Cap d'Agde. Devis sous 24 h.",
+      "Agde (34) : démoussage de toiture par drone, du centre en basalte aux résidences du Cap d'Agde, panneaux solaires au robot, hors saison. Devis sous 24 h.",
     intro: [
-      "Agde est la seule ville de notre zone bâtie en pierre volcanique. Le basalte noir du mont Saint-Loup, un ancien volcan aujourd'hui éteint, a servi à construire la cathédrale Saint-Étienne, édifice fortifié du XIIe siècle, et une grande partie du centre ancien, d'où le surnom de « perle noire de la Méditerranée ». Ce basalte est une pierre dense, mais ses joints et les enduits qui l'accompagnent retiennent l'humidité et se colonisent de mousses et de lichens, que la couleur sombre de la pierre rend peu visibles jusqu'à ce qu'ils soient bien installés.",
-      "À quelques kilomètres, le Cap d'Agde raconte une autre histoire : une station créée par la Mission Racine, dessinée par l'architecte Jean Le Couteur à partir de 1963 et construite à partir de la fin des années 1960 autour du port. Ses résidences, ses toitures en tuile et ses façades enduites aux teintes régionales sont exposées en permanence aux embruns. Beaucoup sont des copropriétés de vacances, fermées une partie de l'année : c'est justement hors saison, quand la station est calme, que nous y intervenons par drone, sans échafaudage ni nacelle dans des rues que les plaisanciers et les vacanciers occupent l'été.",
-      "Le littoral agathois cumule les sources d'encrassement : le sel des vents marins, le sable des plages de Rochelongue et de la Tamarissière, l'humidité de l'Hérault et de l'étang du Bagnas, et les épisodes de sable saharien. Sur un panneau solaire, cela forme un film que la pluie, rare l'été, ne retire pas. Pour les professionnels, nous nettoyons au robot les toitures photovoltaïques des campings, des bâtiments d'activité et des hangars agricoles de la plaine viticole, ainsi que les ombrières de parking, par zones et sans fermer le parking. Les centrales au sol de l'Hérault sont toutes nettoyées au robot, à l'eau filtrée, sans détergent ni haute pression.",
-      "Agde est à moins d'une heure de notre base de Montpellier, ce qui nous permet de mobiliser rapidement une équipe (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant). Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; à Agde, nous intervenons sur projet, avec la même méthode et les mêmes pilotes.",
+      "Agde est une ville bâtie en pierre volcanique : le basalte des anciens volcans d'Agde, dont le mont Saint-Loup, a servi à construire la cathédrale Saint-Étienne, église fortifiée du XIIe siècle classée monument historique, et une grande partie du centre ancien, d'où le surnom de « perle noire de la Méditerranée ». Ce centre est couvert par un site patrimonial remarquable, approuvé en 2016 et modifié en 2022 : son règlement impose des toitures en terre cuite, tuile canal ou tuile marseillaise selon l'origine du bâtiment, le réemploi des tuiles canal anciennes et des procédés doux pour nettoyer la pierre. Les panneaux solaires y sont interdits en toiture.",
+      "À quelques kilomètres, le Cap d'Agde raconte une autre histoire : une station de la Mission Racine, dessinée par l'architecte Jean Le Couteur et lancée en 1968 ; son port Saint-Martin, construit à partir de 1970, porte le label Architecture contemporaine remarquable. Deux logements sur trois de la commune sont des résidences secondaires, et près de trois sur quatre des appartements, selon l'INSEE. Beaucoup de ces copropriétés de vacances sont fermées une partie de l'année : c'est hors saison, quand la station est calme, que nous y intervenons par drone, sans échafaudage ni nacelle dans des rues que les vacanciers occupent l'été.",
+      "Sur une tuile canal ancienne comme sur les toitures des résidences des années 1970 et 1980, qui représentent près de quatre résidences principales sur dix, on ne démousse ni au nettoyeur haute pression, qui arrache la surface de la tuile, ni en marchant sur la couverture. Notre drone pulvérise un produit biocide autorisé, appliqué par des applicateurs certifiés Certibiocide : mousses et lichens meurent, puis se détachent avec les pluies, au fil des semaines. Ces pluies sont rares, 555 mm par an à la station voisine de Béziers-Vias, mais violentes en automne : octobre est le mois le plus arrosé, et la commune compte dix-neuf arrêtés de catastrophe naturelle pour inondations, dont un pour les pluies de décembre 2025.",
+      "Pour les professionnels, nous nettoyons au robot les toitures photovoltaïques des campings, des bâtiments d'activité et des hangars agricoles de la plaine viticole, ainsi que les ombrières de parking, par zones et sans fermer le parking. Le sel du vent marin et le sable des plages de Rochelongue et de la Tamarissière y forment un film que la pluie, rare l'été, ne retire pas. Toutes les centrales au sol sont nettoyées au robot, à l'eau filtrée, sans détergent ni haute pression.",
+      "Agde est à moins d'une heure de notre base de Montpellier : nous mobilisons rapidement une équipe (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant). Nos centrales documentées se trouvent en Haute-Garonne et en Saône-et-Loire ; à Agde, nous intervenons sur projet, avec la même méthode et les mêmes pilotes.",
     ],
     facteurs: [
       {
@@ -1102,11 +1103,11 @@ export const VILLES: Record<string, VilleData> = {
       },
       {
         titre: "Basalte et joints humides",
-        texte: "Le basalte du centre ancien est peu poreux, mais ses joints et ses enduits gardent l'humidité. Mousses et lichens s'y installent sur les murs à l'ombre et les toitures au nord. Ils se traitent sans haute pression, qui creuse les joints.",
+        texte: "Le basalte du centre ancien est peu poreux, mais ses joints et ses enduits gardent l'humidité. Mousses et lichens s'y installent sur les murs à l'ombre et les toitures au nord. Le règlement du site patrimonial impose des procédés doux pour nettoyer la pierre : pas de haute pression, qui creuse les joints.",
       },
       {
-        titre: "Sable des plages et sable saharien",
-        texte: "Le sable soulevé sur le littoral et les épisodes de poussière saharienne se déposent sur les panneaux solaires et les toitures. Mélangés au sel, ils forment une pellicule adhérente.",
+        titre: "Coups de mer",
+        texte: "Agde a fait l'objet d'arrêtés de catastrophe naturelle pour chocs de vagues en 1997 et en 2014, et son plan de prévention des risques, approuvé en 2014, couvre aussi la submersion marine. Après un coup de mer, une inspection par drone vérifie toitures et façades exposées.",
       },
       {
         titre: "Fréquentation estivale",
@@ -1114,23 +1115,27 @@ export const VILLES: Record<string, VilleData> = {
       },
     ],
     typologies: [
-      "Bâti en basalte du centre ancien",
+      "Bâti en basalte du centre ancien, en tuile canal",
       "Résidences et copropriétés de la Mission Racine au Cap d'Agde",
-      "Villas en tuile canal de Rochelongue et du Grau d'Agde",
+      "Villas de Rochelongue et du Grau d'Agde",
       "Toitures photovoltaïques de campings et de résidences de tourisme",
       "Hangars et caves photovoltaïques de la plaine viticole",
       "Bâtiments d'activité et ombrières de parking",
     ],
-    quartiers: ["Centre historique", "Le Cap d'Agde", "Le Grau d'Agde", "La Tamarissière", "Rochelongue", "Port Ambonne"],
+    quartiers: ["Centre historique", "Le Cap d'Agde", "Le Grau d'Agde", "La Tamarissière", "Rochelongue", "Richelieu", "Port Ambonne", "Mont Saint-Loup"],
     communes: ["Marseillan", "Vias", "Bessan", "Florensac", "Pomérols", "Pinet", "Portiragnes", "Saint-Thibéry", "Pézenas", "Mèze", "Montagnac", "Sérignan"],
     faq: [
+      {
+        q: "Peut-on démousser une toiture dans le centre ancien d'Agde ?",
+        r: "Oui. Le centre ancien est dans le site patrimonial remarquable : son règlement impose des toitures en terre cuite et le réemploi des tuiles canal anciennes, et les travaux qui modifient l'aspect extérieur passent par l'avis de l'Architecte des Bâtiments de France. Un simple démoussage ne change en principe pas l'aspect de la toiture ; renseignez-vous tout de même auprès du service urbanisme de la Ville. Le drone traite la couverture sans que personne ne marche sur les tuiles.",
+      },
       {
         q: "Qui nettoie les panneaux solaires des professionnels à Agde ?",
         r: "Ellipsys Solutions, basée au 159 rue de Thor à Montpellier, intervient à Agde et dans l'ouest de l'Hérault : toitures photovoltaïques de campings, de bâtiments d'activité et de hangars agricoles, ombrières de parking, centrales au sol. Toutes les centrales sont nettoyées au robot, les toitures par robot ou par drone, à l'eau filtrée et sans détergent. Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; à Agde, nous intervenons sur projet.",
       },
       {
         q: "Peut-on démousser une toiture par drone au Cap d'Agde ?",
-        r: "Oui. Le drone pulvérise un produit biocide autorisé, appliqué par des applicateurs certifiés Certibiocide, à pression contrôlée, sans que personne ne marche sur les tuiles. Le vol en zone peuplée relève du scénario STS-01, déclaré à la DGAC. Nous intervenons hors saison, par temps sec et sans vent fort, de préférence entre la fin de l'été et l'automne.",
+        r: "Oui. Le drone pulvérise un produit biocide autorisé, appliqué par des applicateurs certifiés Certibiocide, à pression contrôlée, sans que personne ne marche sur les tuiles. En zone habitée, le vol relève du scénario STS-01 et se déclare en préfecture via AlphaTango au moins 10 jours ouvrés avant. Nous intervenons hors saison, par temps sec et sans vent fort, de préférence au printemps ou au début de l'automne.",
       },
       {
         q: "Intervenez-vous sur les copropriétés de vacances hors saison ?",
@@ -1138,7 +1143,7 @@ export const VILLES: Record<string, VilleData> = {
       },
       {
         q: "Comment nettoyer une façade en basalte du centre d'Agde ?",
-        r: "À basse pression, sans abrasion : le basalte résiste, mais ses joints et ses enduits se creusent sous un jet trop fort. Nous faisons un essai sur une zone témoin. Aux abords de la cathédrale, monument historique, un traitement qui change l'aspect d'une façade relève de l'avis de l'Architecte des Bâtiments de France.",
+        r: "À basse pression, sans abrasion : le basalte résiste, mais ses joints et ses enduits se creusent sous un jet trop fort, et le règlement du site patrimonial impose des procédés doux pour nettoyer la pierre du centre ancien. Nous faisons un essai sur une zone témoin. Un traitement qui change l'aspect d'une façade passe par l'avis de l'Architecte des Bâtiments de France : renseignez-vous auprès du service urbanisme de la Ville avant l'intervention.",
       },
       {
         q: "Le sel marin pose-t-il problème aux panneaux solaires à Agde ?",
