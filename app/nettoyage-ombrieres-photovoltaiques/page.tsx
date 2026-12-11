@@ -98,7 +98,7 @@ export default function Page() {
         },
         {
           q: "L'encrassement d'une ombrière coûte-t-il vraiment de la production ?",
-          r: "Oui. Le programme photovoltaïque de l'Agence internationale de l'énergie évalue les pertes dues à l'encrassement à 3 à 5 % de la production photovoltaïque annuelle mondiale, de l'ordre de 3 à 5 milliards d'euros (AIE PVPS, rapport T13-21:2022, publié en janvier 2023). Une ombrière, souvent peu inclinée, rince mal : photovoltaique.info (HESPUL) ne compte sur la pluie qu'au-delà de 15° d'inclinaison, en environnement peu poussiéreux.",
+          r: "Oui. Le programme photovoltaïque de l'Agence internationale de l'énergie évalue les pertes dues à l'encrassement à 3 à 5 % de la production photovoltaïque annuelle mondiale, de l'ordre de 3 à 5 milliards d'euros (AIE PVPS, programme Task 13 sur l'encrassement). Une ombrière, souvent peu inclinée, rince mal : photovoltaique.info (HESPUL) ne compte sur la pluie qu'au-delà de 15° d'inclinaison, en environnement peu poussiéreux.",
         },
         {
           q: "Faut-il fermer le parking pendant l'intervention ?",

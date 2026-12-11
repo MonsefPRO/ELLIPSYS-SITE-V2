@@ -19,6 +19,376 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  // ──────────────────────────────────────────────────────────────────────────
+  // ARTICLE 1 (Normandie) — « la pluie suffit-elle ? »
+  // Sources ouvertes et vérifiées :
+  //  - https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_27347001.pdf
+  //  - https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_34154001.pdf
+  //  - https://iea-pvps.org/key-topics/soiling-losses-impact-on-the-performance-of-photovoltaic-power-plants/
+  //  - https://iea-pvps.org/wp-content/uploads/2023/01/IEA-PVPS-T13-21-2022-REPORT-Soiling-Losses-PV-Plants.pdf
+  //  - https://assets.rte-france.com/prod/public/2026-07/2026-07-bilan-electrique-normandie.pdf
+  //  - https://www.photovoltaique.info/fr/exploiter-une-installation/exploitation-technique/entretien-et-maintenance/operations-de-maintenance-preventive-a-realiser-par-un-professionnel-habilite/
+  //  - https://assets.vde-verlag.de/iec-normen/preview-pdf/info_iec61701%7Bed3.0%7Db.pdf
+  // ──────────────────────────────────────────────────────────────────────────
+  {
+    slug: "panneaux-solaires-normandie-pluie-nettoyage",
+    related: [
+      "nettoyer-panneaux-solaires-karcher-eau-osmosee-methode",
+      "demoussage-toiture-normandie-drone-ardoise-tuile",
+      "centrale-solaire-au-sol-nettoyage-robot-methode-prestataire",
+    ],
+    image: "/images/robot-centrale-sol.jpg",
+    category: "Énergie Solaire",
+    date: "12 Décembre 2026",
+    readTime: "8 min",
+    badge: "bg-amber-50 text-amber-600",
+    title: "Panneaux solaires en Normandie : la pluie suffit-elle à les nettoyer ?",
+    excerpt: "Il pleut près de deux fois plus souvent à Évreux qu'à Montpellier, et pourtant les panneaux solaires s'y encrassent. Ce que la pluie fine retire, ce qu'elle laisse (fientes, pollens, bande de saleté au bas des modules), comment vérifier qu'un nettoyage se justifie et quand le programmer en Normandie.",
+    metaTitle: "Panneaux solaires en Normandie : la pluie suffit ?",
+    metaDescription: "Plus de 112 jours de pluie par an à Évreux, et des panneaux qui s'encrassent quand même : ce que la pluie retire, ce qu'elle laisse, quand nettoyer.",
+    content: `
+<p><strong>Pas toujours. En Normandie, il pleut souvent mais peu : plus de 112 jours de pluie par an à Évreux, près de deux fois plus qu'à Montpellier. Elle rince la poussière sèche, pas les fientes, les pollens collants ni la bande de saleté au bas des modules. Ellipsys Solutions vérifie la production avant de nettoyer, au robot ou par drone.</strong> Voici ce que disent les mesures, et comment décider.</p>
+
+<h2>Il pleut souvent en Normandie : pourquoi les panneaux s'encrassent-ils quand même ?</h2>
+<p>Parce que ce qui rince un panneau, c'est moins la quantité de pluie que son intensité. Les normales de Météo-France le montrent bien : Évreux reçoit un peu moins d'eau que Montpellier sur l'année, mais répartie sur près de deux fois plus de jours.</p>
+<div style="overflow-x:auto"><table>
+  <thead>
+    <tr><th>Normales Météo-France 1991-2020</th><th>Évreux-Huest (Eure)</th><th>Montpellier-Aéroport (Hérault)</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Cumul annuel de pluie</td><td>600,6 mm</td><td>639,2 mm</td></tr>
+    <tr><td>Jours avec au moins 1 mm de pluie</td><td>112,6</td><td>57,8</td></tr>
+    <tr><td>Jours avec au moins 10 mm de pluie</td><td>13,8</td><td>17,7</td></tr>
+    <tr><td>Ensoleillement annuel</td><td>1 689,8 h (1991-2017)</td><td>2 705,2 h</td></tr>
+  </tbody>
+</table></div>
+<p>En Normandie, la pluie est fréquente et faible ; sur la Méditerranée, rare et forte. Le rapport de l'AIE PVPS sur l'encrassement (Task 13, rapport T13-21:2022) l'explique : les particules de moins d'un micromètre sont lessivées de l'air par la pluie et se déposent peu, mais une pluie légère ou la condensation ne nettoient qu'en partie un module incliné, et la saleté s'accumule sur la rangée de cellules du bas.</p>
+<p>L'humidité aggrave le phénomène. Le même rapport décrit la « cimentation » : par temps humide ou sous la rosée, une partie des dépôts se dissout dans le film d'eau, puis recristallise en séchant et soude les particules au verre. Un dépôt qui a connu plusieurs cycles d'humidité et de séchage ne part plus à la pluie.</p>
+
+<h2>Que retire la pluie, et que laisse-t-elle ?</h2>
+<div style="overflow-x:auto"><table>
+  <thead>
+    <tr><th>Dépôt</th><th>Effet d'une pluie fine</th><th>Ce qu'il faut faire</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Poussière sèche et fine</td><td>Retirée en grande partie</td><td>Rien, tant que la production suit</td></tr>
+    <tr><td>Pollens de printemps (colza, arbres)</td><td>Le pollen humide colle et s'étale</td><td>Contrôler la production après la floraison</td></tr>
+    <tr><td>Fientes d'oiseaux</td><td>Elles ne partent pas et ombrent les cellules</td><td>Nettoyer, surtout près des silos, des stabulations et des bâtiments de stockage</td></tr>
+    <tr><td>Poussières de moisson et de travaux du sol</td><td>Elles forment une boue qui sèche en film</td><td>Prévoir un passage après les moissons si la production a baissé</td></tr>
+    <tr><td>Bande de saleté au bas des modules</td><td>La pluie y concentre la saleté au lieu de l'évacuer</td><td>Nettoyer : c'est souvent elle qui coûte le plus de production</td></tr>
+    <tr><td>Films biologiques, mousses et lichens sur les bords</td><td>L'humidité les entretient</td><td>Nettoyer à l'eau et à la brosse souple</td></tr>
+  </tbody>
+</table></div>
+<p>L'AIE PVPS le dit sans détour pour les climats tempérés et pluvieux : les films biologiques, en particulier ceux d'origine animale ou industrielle, sont difficiles à retirer, et les modules doivent y être nettoyés régulièrement, à l'eau.</p>
+
+<h2>Un climat humide garde-t-il les panneaux propres ?</h2>
+<p>L'AIE PVPS répond par une étude de cas : une installation de 60 kWc posée sur un toit de Burgdorf, en Suisse, dans une région humide où il tombe plus de 1 000 litres d'eau par m² et par an, bien répartis. On avait jugé que la pluie suffirait à la nettoyer. Les modules sont inclinés à 30°, entre petites industries, forêts, fermes et une voie ferrée.</p>
+<p>Après une période sèche, de fin juillet à début novembre 1997, une bande de saleté compacte s'est formée le long du bord inférieur du cadre. Les cellules n'étant qu'à 1 ou 2 mm du cadre, la perte a atteint 10 % au printemps 1998. Depuis, l'installation est nettoyée périodiquement ; selon les années, chaque nettoyage a fait regagner entre 2,3 % et 10 % de puissance.</p>
+<p>La leçon vaut pour la Normandie : un climat pluvieux retarde l'encrassement, il ne l'empêche pas.</p>
+
+<h2>Les installations normandes sont-elles particulièrement exposées ?</h2>
+<ul>
+  <li><strong>Des pans peu inclinés</strong> : photovoltaique.info, le centre de ressources animé par l'association HESPUL, estime qu'un champ incliné à plus de 15° peut être nettoyé par les intempéries dans un environnement peu poussiéreux et non agressif. Hangars, stabulations et bâtiments d'activité sont souvent moins inclinés.</li>
+  <li><strong>Un environnement agricole</strong> : moissons, travaux du sol et floraisons apportent poussières et pollens ; silos et stabulations attirent les oiseaux.</li>
+  <li><strong>Des lisières boisées</strong>, qui entretiennent l'humidité et les mousses sur les bords des modules.</li>
+  <li><strong>Le sel</strong>, près des côtes et des routes salées en hiver : la norme IEC 61701 range ces atmosphères parmi celles qui peuvent corroder certains composants des modules.</li>
+  <li><strong>Un parc jeune</strong> : la Normandie comptait environ 0,6 GW de solaire installé fin 2025, et sa production solaire a progressé de 41,4 % en un an, selon RTE. Beaucoup d'installations n'ont pas encore les deux ans d'observation que photovoltaique.info conseille avant de fixer une fréquence de nettoyage.</li>
+</ul>
+
+<h2>Avec moins de soleil, un nettoyage est-il rentable ?</h2>
+<p>Évreux compte environ 1 690 heures d'ensoleillement par an, contre 2 705 à Montpellier : à pourcentage de perte égal, un panneau sale perd moins de kilowattheures en Normandie. L'AIE PVPS évalue les pertes dues à l'encrassement à 3 à 5 % de la production photovoltaïque annuelle mondiale, de l'ordre de 3 à 5 milliards d'euros (programme Task 13 sur l'encrassement), et recommande de comparer le coût d'un nettoyage à la valeur de l'énergie perdue.</p>
+<p>Ce calcul se fait installation par installation : sur une grande toiture ou une centrale au sol, quelques points de production regagnés comptent vite ; sur une petite surface peu encrassée, attendre est souvent le bon choix. Nos tournées depuis Verneuil-sur-Avre améliorent l'équation : plusieurs sites voisins partagent les frais de déplacement.</p>
+
+<h2>Comment savoir s'il faut nettoyer ?</h2>
+<ol>
+  <li><strong>Comparer la production</strong> à ensoleillement comparable, d'une période à l'autre ou d'un onduleur à l'autre : un pan qui décroche signale souvent un encrassement localisé.</li>
+  <li><strong>Regarder le bas des modules</strong>, depuis le sol ou par drone : une bande grise ou verte le long du cadre est le signe typique d'une installation que la pluie ne nettoie plus.</li>
+  <li><strong>Surveiller les moments à risque</strong> : fin des moissons, floraison du colza, longue période sèche, oiseaux qui se posent sur la toiture.</li>
+  <li><strong>Distinguer saleté et défaut</strong> : une baisse de production peut venir d'un module ou d'une connexion défaillants. Une <a href="/prestations/thermographie">thermographie par drone</a> fait la différence.</li>
+</ol>
+<p>En pratique, nous recommandons un à deux passages par an selon l'encrassement, une fois le besoin vérifié sur la production. Une installation peu inclinée, entourée de cultures ou d'élevages, se situe plutôt dans le haut de la fourchette.</p>
+
+<h2>Quand programmer le nettoyage en Normandie ?</h2>
+<p>Les normales d'Évreux donnent les repères. Juillet, août et septembre sont les mois les moins pluvieux, avec 7,5 à 7,9 jours de pluie chacun, contre 12,3 en décembre. De juin à août, l'ensoleillement dépasse 200 heures par mois. De décembre à février, on compte une dizaine de nuits de gel par mois.</p>
+<ul>
+  <li><strong>Au printemps</strong>, avant les mois de forte production, pour retirer les dépôts de l'hiver et les premiers pollens.</li>
+  <li><strong>En fin d'été</strong>, après les moissons, quand les poussières agricoles sont retombées et que le temps reste sec.</li>
+  <li><strong>Sans choc thermique</strong> : l'AIE PVPS recommande une eau à une température proche de celle du module ; par forte chaleur, on privilégie les heures les plus fraîches. Pas de nettoyage les jours de gel.</li>
+</ul>
+
+<h2>Comment Ellipsys Solutions nettoie-t-elle les panneaux en Normandie ?</h2>
+<p>Ellipsys Solutions, entreprise basée à Montpellier, dispose d'un point d'appui dans le sud de l'Eure, autour de <a href="/intervention/verneuil-sur-avre">Verneuil-sur-Avre</a>, où sont basés notre robot, nos drones et notre camion. L'équipe s'y installe par séjours de trois semaines à un mois et enchaîne les sites dans un rayon d'environ 60 km : L'Aigle, Évreux, Dreux, Chartres, Bernay, Mortagne-au-Perche, Breteuil, Rugles, Pullay. Le reste de la Normandie est desservi sur projet.</p>
+<ul>
+  <li><strong>Centrales au sol</strong> : toutes nettoyées au robot, pendant que le site continue de produire.</li>
+  <li><strong>Toitures de hangars et de bâtiments d'activité</strong> : robot jusqu'à 25° de pente, drone au-delà. Personne ne marche sur les modules ni sur les plaques, souvent fragiles.</li>
+  <li><strong>Méthode</strong> : brosse rotative souple, eau filtrée, sans détergent ni haute pression ; aucun produit ne retombe sur un bâtiment d'élevage ou un stockage de grain.</li>
+  <li><strong>Sécurité</strong> : intervenants habilités B0-H0-H0V pour les travaux au voisinage d'installations électriques, plan de prévention avec l'exploitant, compte rendu photographié.</li>
+</ul>
+<p>Nos chantiers documentés, 143 000 m² de centrales au sol, se trouvent en Haute-Garonne (Miremont, 60 000 m² ; Lapeyrouse-Fossat, 30 000 m²) et en Saône-et-Loire (Vitry, 31 000 m² ; Montchanin, 22 000 m²) : voir nos <a href="/realisations">réalisations</a>. En Normandie, nous intervenons sur projet, avec la même méthode et les mêmes pilotes. Pendant le séjour, nous traitons aussi les toitures : voir notre article sur le <a href="/blog/demoussage-toiture-normandie-drone-ardoise-tuile">démoussage de toiture en Normandie</a>. Si vous nettoyez vous-même, lisez d'abord notre guide <a href="/blog/nettoyer-panneaux-solaires-karcher-eau-osmosee-methode">Kärcher, eau osmosée, savon : ce qui marche et ce qui abîme</a>.</p>
+
+<h2>Questions fréquentes</h2>
+<h3>La pluie nettoie-t-elle les panneaux solaires ?</h3>
+<p>En partie. Une pluie forte rince la poussière sèche ; une pluie fine, fréquente en Normandie, ne nettoie qu'une partie du module et concentre la saleté sur le bas. Elle ne retire ni les fientes, ni les pollens collants, ni les films biologiques.</p>
+<h3>Faut-il nettoyer ses panneaux solaires en Normandie ?</h3>
+<p>Pas systématiquement. Il faut d'abord vérifier, à ensoleillement comparable, que la production a baissé, et regarder le bas des modules. Les installations peu inclinées, proches de cultures, d'élevages ou de lisières boisées sont les plus concernées.</p>
+<h3>À quelle fréquence nettoyer des panneaux solaires en Normandie ?</h3>
+<p>Un à deux passages par an selon l'encrassement, une fois le besoin vérifié. Photovoltaique.info conseille d'observer l'encrassement pendant les deux premières années avant de fixer une périodicité.</p>
+<h3>Quelle est la meilleure période pour nettoyer ses panneaux en Normandie ?</h3>
+<p>Le printemps, avant les mois de forte production, et la fin de l'été, après les moissons. On évite les jours de gel et, par forte chaleur, les heures les plus chaudes, pour ne pas exposer le verre à un choc thermique.</p>
+<h3>Qui nettoie les panneaux solaires des professionnels dans l'Eure ?</h3>
+<p>Ellipsys Solutions, basée à Montpellier, dispose d'un point d'appui autour de Verneuil-sur-Avre, où sont basés son robot et ses drones. Elle nettoie centrales au sol, hangars agricoles et toitures d'entreprises dans un rayon d'environ 60 km, et dans toute la Normandie sur projet.</p>
+
+<h2>Comment demander une intervention en Normandie ?</h2>
+<p>Indiquez la commune, la surface ou la puissance, le type d'installation et, si possible, vos données de production : nous proposons une date dans la tournée en cours ou la suivante. Découvrez notre offre de <a href="/prestations/nettoyage-solaire">nettoyage de panneaux solaires</a>.</p>
+<p><strong>Des panneaux à nettoyer en Normandie ? <a href="/devis">Demandez un devis</a>, établi sous 24 h selon la surface, l'accès et l'encrassement.</strong></p>
+<p><em>Sources : Météo-France, fiches climatologiques d'Évreux-Huest et de Montpellier-Aéroport, statistiques 1991-2020 ; AIE PVPS Task 13, rapport T13-21:2022 « Soiling Losses: Impact on the Performance of Photovoltaic Power Plants » (janvier 2023), dont l'étude de cas de Burgdorf ; RTE, bilan électrique 2025 en Normandie (juillet 2026) ; photovoltaique.info (HESPUL), opérations de maintenance préventive (novembre 2024) ; IEC 61701:2020, essai de corrosion au brouillard salin des modules photovoltaïques.</em></p>
+`,
+  },
+
+  // ──────────────────────────────────────────────────────────────────────────
+  // ARTICLE 2 (Normandie) — démoussage de toiture par drone
+  // Sources ouvertes et vérifiées :
+  //  - https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_27347001.pdf
+  //  - https://normandie.dreets.gouv.fr/sites/normandie.dreets.gouv.fr/IMG/pdf/24_08_30_actua_normandes_des_at_externe_numero_2.pdf
+  //  - https://www.inrs.fr/publications/juridique/focus-juridiques/focus-juridique-reperage-amiante-avant-travaux.html
+  //  - Fiche technique d'un anti-mousse de toiture (juin 2014), action et précautions :
+  //    https://gobert.groupegobert.com/ressources/images/articles/Fiches_techniques/TECHNICHEM FT C101 TECHNICIDE PLUS.pdf
+  //    (marque non citée dans l'article)
+  // ──────────────────────────────────────────────────────────────────────────
+  {
+    slug: "demoussage-toiture-normandie-drone-ardoise-tuile",
+    related: [
+      "panneaux-solaires-normandie-pluie-nettoyage",
+      "demoussage-toiture-karcher-erreur",
+      "demoussage-toiture-automne-bon-moment",
+    ],
+    image: "/images/drone-toiture-intervention.webp",
+    category: "Toiture & Traitement",
+    date: "12 Décembre 2026",
+    readTime: "8 min",
+    badge: "bg-slate-100 text-slate-700",
+    title: "Démoussage de toiture en Normandie : ardoise, tuile plate, fibres-ciment, par drone et au bon moment",
+    excerpt: "Plus de 112 jours de pluie par an à Évreux : en Normandie, mousses et lichens s'installent vite sur l'ardoise, la tuile plate et les plaques des bâtiments agricoles. Pourquoi ne pas monter sur le toit, comment se déroule un démoussage par drone, quand le programmer et quand ajouter un hydrofuge.",
+    metaTitle: "Démoussage de toiture en Normandie par drone",
+    metaDescription: "Démoussage de toiture dans l'Eure et en Normandie : ardoise, tuile plate, fibres-ciment, par drone, sans monter sur le toit. Bonne période, hydrofuge.",
+    content: `
+<p><strong>Dans l'Eure et en Normandie, Ellipsys Solutions démousse les toitures par drone, sans que personne ne monte sur l'ardoise, la tuile plate ou les plaques fragiles des bâtiments agricoles. Un produit biocide autorisé est pulvérisé par des applicateurs certifiés Certibiocide, par temps sec, et un hydrofuge peut suivre. Notre matériel est basé autour de Verneuil-sur-Avre, où l'équipe séjourne trois semaines à un mois.</strong> Voici pourquoi la mousse gagne si vite ici, et comment la traiter au bon moment.</p>
+
+<h2>Pourquoi les toitures normandes se couvrent-elles de mousse ?</h2>
+<p>Mousses, lichens et algues ont besoin d'humidité, d'ombre et d'un support où s'accrocher. Le climat normand leur fournit la première en abondance. À Évreux, Météo-France relève en moyenne 112,6 jours de pluie par an (au moins 1 mm), répartis sur tous les mois : de 7,5 jours en août à 12,3 en décembre (normales 1991-2020). La couverture a rarement le temps de sécher longtemps.</p>
+<p>Le reste dépend du bâtiment : les versants nord, les pans à l'ombre d'une haie ou d'une lisière, les bâtiments agricoles proches des prairies et des bois verdissent les premiers. Une fois installée, la mousse retient l'eau comme une éponge. Or Évreux compte une dizaine de nuits de gel par mois de décembre à février : l'eau retenue dans un matériau poreux gèle, se dilate et le fragilise. Mousses et lichens finissent aussi par gêner l'écoulement de l'eau aux recouvrements.</p>
+
+<h2>Quelles toitures démousse-t-on en Normandie, et avec quelles précautions ?</h2>
+<div style="overflow-x:auto"><table>
+  <thead>
+    <tr><th>Couverture</th><th>Où on la trouve</th><th>Point de vigilance</th><th>Notre approche</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Ardoise</td><td>Maisons et bâtiments anciens, toits à forte pente</td><td>Casse sous le pas ; lichens dans les recouvrements</td><td>Drone, sans contact ni haute pression</td></tr>
+    <tr><td>Petite tuile plate en terre cuite</td><td>Bâti ancien du pays d'Ouche et du Perche</td><td>Poreuse, elle garde l'humidité ; fragile</td><td>Drone, puis hydrofuge si la tuile est très absorbante</td></tr>
+    <tr><td>Tuile mécanique</td><td>Maisons plus récentes</td><td>Casse aux emboîtements, glissante quand elle est moussue</td><td>Drone</td></tr>
+    <tr><td>Plaques en fibres-ciment</td><td>Hangars, stabulations, bâtiments de stockage</td><td>Matériau fragile ; amiante possible si le permis de construire est antérieur au 1er juillet 1997</td><td>Drone, après repérage de l'amiante ; jamais de haute pression</td></tr>
+    <tr><td>Bac acier</td><td>Bâtiments d'activité et agricoles récents</td><td>Mousses aux recouvrements et en bas de pente ; revêtement à ne pas rayer</td><td>Drone</td></tr>
+  </tbody>
+</table></div>
+<p>Dans tous les cas, le produit est choisi selon le support, et la toiture est examinée avant le devis : une tuile cassée ou une ardoise glissée se signale avant le traitement, pas après.</p>
+
+<h2>Pourquoi ne pas monter sur le toit ?</h2>
+<p>Parce que c'est là que se produisent les accidents. En Normandie, selon la DREETS, les chutes de hauteur représentent plus de 30 % des accidents du travail graves signalés par l'inspection du travail, et les chutes à travers un matériau fragile en sont la troisième cause. Son bulletin d'août 2024 relate plusieurs chutes de 3 à 7 mètres à travers des plaques en fibres-ciment ou translucides, dont deux sur des bâtiments agricoles.</p>
+<p>Parmi les mesures de prévention, la DREETS demande de limiter le plus possible les interventions sur les toitures, en privilégiant une technique qui évite d'y monter. C'est exactement ce que permet le drone : le télépilote reste au sol, la couverture ne porte aucun poids, et aucune tuile ni ardoise n'est cassée par le passage d'un opérateur.</p>
+<p>Le drone évite aussi la haute pression, qui arrache la surface des tuiles et projette les débris. Nous détaillons ce point dans notre article <a href="/blog/demoussage-toiture-karcher-erreur">pourquoi le Kärcher haute pression est une erreur</a>, et les règles du travail en hauteur dans notre article sur le <a href="/blog/nettoyage-en-hauteur-drone">nettoyage en hauteur par drone</a>.</p>
+
+<h2>Comment se déroule un démoussage par drone ?</h2>
+<ol>
+  <li><strong>La demande</strong> : adresse, type de couverture, surface approximative et quelques photos.</li>
+  <li><strong>Le repérage</strong> : état de la couverture, zones fragiles, abords (voisins, voirie, animaux, cultures), descentes d'eau.</li>
+  <li><strong>La préparation du vol</strong> : vol en catégorie spécifique, selon le scénario STS-01, avec une zone au sol tenue à l'écart des tiers et, selon la zone, une déclaration préalable. Le détail figure sur notre page consacrée à <a href="/reglementation-demoussage-drone">la réglementation du démoussage par drone</a>.</li>
+  <li><strong>L'amiante</strong> : sur des plaques en fibres-ciment d'un bâtiment dont le permis de construire date d'avant le 1er juillet 1997, un repérage de l'amiante avant travaux est nécessaire. L'INRS rappelle que cette obligation incombe au donneur d'ordres (code du travail, articles L. 4412-2 et R. 4412-97).</li>
+  <li><strong>L'application</strong> : un produit biocide autorisé, choisi selon le support, est pulvérisé par drone par des applicateurs certifiés Certibiocide, à la dose et dans les conditions de son étiquette. Si l'eau de la toiture alimente une cuve, pour l'abreuvement par exemple, les fiches techniques de ces produits demandent de dévier les descentes d'eau pendant l'application : c'est un point à régler avant l'intervention.</li>
+  <li><strong>L'action</strong> : selon les fiches techniques, mousses et lichens brunissent en quelques jours, puis s'éliminent progressivement sous l'effet de la pluie et du vent, parfois sur plusieurs mois.</li>
+  <li><strong>La finition</strong> : un hydrofuge si la couverture le justifie, puis un compte rendu avec photos avant et après.</li>
+</ol>
+
+<h2>Quand démousser une toiture en Normandie ?</h2>
+<p>Le traitement se fait par temps sec, sans vent fort pour le drone, hors gel, et dans les conditions fixées par l'étiquette du produit, qui varient d'un produit à l'autre. Les normales d'Évreux montrent où se trouvent ces fenêtres :</p>
+<div style="overflow-x:auto"><table>
+  <thead>
+    <tr><th>Mois</th><th>Jours de pluie (au moins 1 mm)</th><th>Nuits de gel (minimale inférieure ou égale à 0 °C)</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Janvier</td><td>10,9</td><td>10,7</td></tr>
+    <tr><td>Février</td><td>9,9</td><td>10,0</td></tr>
+    <tr><td>Mars</td><td>9,5</td><td>5,9</td></tr>
+    <tr><td>Avril</td><td>8,7</td><td>2,4</td></tr>
+    <tr><td>Mai</td><td>9,0</td><td>0,1</td></tr>
+    <tr><td>Juin</td><td>8,1</td><td>0</td></tr>
+    <tr><td>Juillet</td><td>7,9</td><td>0</td></tr>
+    <tr><td>Août</td><td>7,5</td><td>0</td></tr>
+    <tr><td>Septembre</td><td>7,6</td><td>0</td></tr>
+    <tr><td>Octobre</td><td>10,4</td><td>0,9</td></tr>
+    <tr><td>Novembre</td><td>10,9</td><td>4,4</td></tr>
+    <tr><td>Décembre</td><td>12,3</td><td>10,7</td></tr>
+  </tbody>
+</table></div>
+<p>Source : Météo-France, station d'Évreux-Huest, normales 1991-2020.</p>
+<p>La fin de l'été et le début de l'automne, d'août à début octobre, réunissent les meilleures conditions : les mois les moins pluvieux, aucune gelée, et un traitement en place avant l'hiver, quand la mousse fait le plus de dégâts. Le printemps, d'avril à juin, est la seconde fenêtre. L'hiver est à éviter.</p>
+<p>Notre organisation aide à tenir ces conditions : pendant un séjour de trois semaines à un mois autour de Verneuil-sur-Avre, l'équipe peut choisir les jours secs pour les toitures, sans vous imposer une date fixée des semaines à l'avance.</p>
+
+<h2>Faut-il appliquer un hydrofuge après le démoussage ?</h2>
+<p>Pas toujours. Appliqué sur une couverture démoussée et sèche, l'hydrofuge rend le support déperlant : l'eau ruisselle au lieu de pénétrer, ce qui ralentit le retour des mousses. Il se justifie surtout sur les matériaux poreux, comme la tuile en terre cuite, et sur les versants les plus exposés à l'humidité. Sur une ardoise naturelle, peu poreuse, son intérêt se discute au cas par cas. Nous le proposons aussi en Normandie, après avoir vu la toiture, pas par principe.</p>
+
+<h2>Combien coûte un démoussage par drone en Normandie ?</h2>
+<p>Le prix est établi sur devis. Il dépend de la surface réelle de couverture, de la pente, du matériau, de l'état de la toiture, de l'accès, des contraintes de vol et du choix d'un hydrofuge. Le regroupement de plusieurs toitures voisines dans une même tournée réduit la part du déplacement. Pour des repères, notre page <a href="/prix-demoussage-toiture-drone">prix d'un démoussage par drone</a> rassemble des prix observés sur le marché, qui ne sont pas nos tarifs.</p>
+
+<h2>Où intervenons-nous en Normandie ?</h2>
+<p>Notre robot, nos drones et notre camion sont basés autour de <a href="/intervention/verneuil-sur-avre">Verneuil-sur-Avre</a>, dans le sud de l'Eure. L'équipe y séjourne trois semaines à un mois et intervient dans un rayon d'environ 60 km : Pullay, Breteuil, Rugles, L'Aigle, Évreux, Dreux, Chartres, Bernay, Mortagne-au-Perche. Le reste de la Normandie est desservi sur projet. Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; en Normandie, nous intervenons sur projet, avec la même méthode et les mêmes pilotes. Sur un même bâtiment, nous pouvons traiter la toiture et nettoyer les panneaux solaires pendant le même séjour : voir notre article <a href="/blog/panneaux-solaires-normandie-pluie-nettoyage">la pluie suffit-elle à nettoyer les panneaux solaires en Normandie ?</a></p>
+
+<h2>Questions fréquentes</h2>
+<h3>Peut-on démousser une toiture par drone en Normandie ?</h3>
+<p>Oui. Le drone pulvérise un produit biocide autorisé, appliqué par des applicateurs certifiés Certibiocide, sans que personne ne monte sur la couverture. Le vol relève du scénario STS-01 et se prépare selon la zone. Ellipsys Solutions intervient depuis Verneuil-sur-Avre, dans l'Eure, et dans toute la Normandie sur projet.</p>
+<h3>Quelle est la meilleure période pour démousser une toiture dans l'Eure ?</h3>
+<p>De la fin de l'été au début de l'automne, puis au printemps : ce sont, à Évreux, les périodes les moins pluvieuses et sans gel. Le traitement se fait par temps sec, sans vent fort, dans les conditions de l'étiquette du produit.</p>
+<h3>Le démoussage par drone convient-il à une toiture en ardoise ?</h3>
+<p>Oui. L'ardoise casse sous le pas, et le drone évite tout contact avec la couverture. Le produit est choisi pour le support et appliqué sans haute pression.</p>
+<h3>Peut-on démousser un hangar agricole en fibres-ciment ?</h3>
+<p>Oui, par drone, sans monter sur les plaques, qui ne supportent pas le poids d'une personne. Si le permis de construire du bâtiment est antérieur au 1er juillet 1997, un repérage de l'amiante avant travaux est demandé au donneur d'ordres. La haute pression est exclue.</p>
+<h3>Faut-il un hydrofuge après le démoussage ?</h3>
+<p>Pas systématiquement. Il ralentit le retour des mousses sur les matériaux poreux comme la tuile en terre cuite. Nous le recommandons après avoir vu la toiture.</p>
+<h3>Intervenez-vous à Pullay et autour de Verneuil-sur-Avre ?</h3>
+<p>Oui. Pullay, Les Barils, Mandres, Saint-Christophe-sur-Avre, Saint-Victor-sur-Avre, Breteuil et Rugles font partie de nos tournées, au même titre que Verneuil-sur-Avre.</p>
+
+<h2>Comment demander un devis de démoussage en Normandie ?</h2>
+<p>Indiquez l'adresse, le type de couverture, une estimation de la surface, et joignez quelques photos. Nous vous proposons une date dans la tournée en cours ou la suivante. Découvrez notre offre de <a href="/prestations/traitement-toiture">démoussage et traitement de toiture</a>.</p>
+<p><strong>Une toiture à démousser en Normandie ? <a href="/devis">Demandez un devis</a>, établi sous 24 h selon la surface, la couverture et l'accès.</strong></p>
+<p><em>Sources : Météo-France, fiche climatologique d'Évreux-Huest, statistiques 1991-2020 ; DREETS Normandie, « Actualités normandes des accidents du travail » n° 2 (août 2024) ; INRS, focus juridique « Repérage amiante avant travaux » (mis à jour en octobre 2026) ; code du travail, article R.4412-97 ; fiche technique d'un produit anti-mousse de toiture (action du produit et précautions d'application).</em></p>
+`,
+  },
+
+  // ──────────────────────────────────────────────────────────────────────────
+  // ARTICLE 3 (Sud) — sel, embruns et panneaux solaires sur le littoral
+  // Sources ouvertes et vérifiées :
+  //  - https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_66136001.pdf (Perpignan)
+  //  - https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_34154001.pdf (Montpellier-Aéroport)
+  //  - https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_83137001.pdf (Toulon)
+  //  - https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_06088001.pdf (Nice)
+  //  - https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_27347001.pdf (Évreux, comparaison)
+  //  - https://meteofrance.com/comprendre-la-meteo/le-vent/les-vents-regionaux
+  //  - https://meteofrance.com/meteo-a-z/la-tramontane
+  //  - https://assets.vde-verlag.de/iec-normen/preview-pdf/info_iec61701%7Bed3.0%7Db.pdf
+  //  - https://www.energy.gov/femp/managing-and-mitigating-solar-pv-corrosion
+  //  - https://iea-pvps.org/wp-content/uploads/2023/01/IEA-PVPS-T13-21-2022-REPORT-Soiling-Losses-PV-Plants.pdf
+  //  - https://www.photovoltaique.info/fr/exploiter-une-installation/exploitation-technique/entretien-et-maintenance/operations-de-maintenance-preventive-a-realiser-par-un-professionnel-habilite/
+  // ──────────────────────────────────────────────────────────────────────────
+  {
+    slug: "panneaux-solaires-bord-de-mer-sel-embruns-nettoyage",
+    related: [
+      "sable-saharien-panneaux-solaires-rendement",
+      "nettoyer-panneaux-solaires-karcher-eau-osmosee-methode",
+      "panneaux-solaires-normandie-pluie-nettoyage",
+    ],
+    image: "/images/robot-brosse-action.jpg",
+    category: "Énergie Solaire",
+    date: "12 Décembre 2026",
+    readTime: "8 min",
+    badge: "bg-amber-50 text-amber-600",
+    title: "Panneaux solaires en bord de mer : sel, embruns et nettoyage sur le littoral méditerranéen",
+    excerpt: "De Perpignan à Nice, le vent marin dépose sur les panneaux solaires un voile de sel qui fixe le sable et la poussière, et l'été méditerranéen ne le rince presque jamais. Ce que le sel fait au verre et aux pièces métalliques, la norme IEC 61701, la bonne fréquence et la bonne méthode de nettoyage.",
+    metaTitle: "Panneaux solaires en bord de mer : sel, nettoyage",
+    metaDescription: "Sel, embruns, sable : pourquoi les panneaux solaires du littoral méditerranéen s'encrassent plus vite, ce que le sel corrode et comment les nettoyer.",
+    content: `
+<p><strong>En bord de mer, le vent marin dépose sur les panneaux solaires un voile de sel qui retient l'humidité et fixe sable et poussière. L'été, la pluie ne vient presque jamais le rincer : 0,9 jour de pluie en juillet à Toulon. Ellipsys Solutions le retire à l'eau filtrée, sans détergent ni haute pression, au robot ou par drone.</strong> De Perpignan à Nice, voici ce que le sel fait aux panneaux et comment les entretenir.</p>
+
+<h2>Que font le sel et les embruns sur un panneau solaire ?</h2>
+<p>Sur le littoral méditerranéen, deux familles de vents se relaient. Le marin, vent de sud-est que Météo-France décrit comme très humide, souffle sur toute la zone littorale méditerranéenne et se charge d'humidité au-dessus de la mer : il apporte un air salé sur les toitures, les ombrières et les centrales proches de la côte. La tramontane, du Roussillon à l'ouest de l'Hérault, et le mistral, de la basse vallée du Rhône à la Provence, soufflent de la terre vers la mer et soulèvent poussières et sable.</p>
+<p>Le mélange est redoutable. Le rapport de l'AIE PVPS sur l'encrassement (Task 13, rapport T13-21:2022) rappelle qu'une partie de la poussière déposée sur les modules est faite de sels, solubles et avides d'eau. Par temps humide ou sous la rosée, le chlorure de sodium et d'autres composés se dissolvent dans le film d'eau du verre, puis recristallisent en séchant : ils forment des ponts solides entre les grains de poussière et le verre. C'est la « cimentation ». Le voile de sel devient une croûte que le vent ne décolle plus.</p>
+
+<h2>Pourquoi la pluie ne suffit-elle pas sur le littoral ?</h2>
+<p>Parce qu'elle manque au moment où il en faudrait. Sur la côte méditerranéenne, il pleut une soixantaine de jours par an, surtout en automne. L'été, quand la production est la plus forte, la pluie devient rare :</p>
+<div style="overflow-x:auto"><table>
+  <thead>
+    <tr><th>Station Météo-France (normales 1991-2020)</th><th>Jours de pluie par an</th><th>Juin</th><th>Juillet</th><th>Août</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Perpignan</td><td>54,2</td><td>3,8</td><td>2,6</td><td>3,1</td></tr>
+    <tr><td>Montpellier-Aéroport</td><td>57,8</td><td>3,6</td><td>2,5</td><td>3,4</td></tr>
+    <tr><td>Toulon</td><td>57,5</td><td>2,7</td><td>0,9</td><td>1,6</td></tr>
+    <tr><td>Nice</td><td>62,1</td><td>3,8</td><td>1,8</td><td>2,3</td></tr>
+  </tbody>
+</table></div>
+<p>Jours avec au moins 1 mm de pluie. À titre de comparaison, Évreux, en Normandie, en compte 112,6 par an : nous expliquons dans un autre article <a href="/blog/panneaux-solaires-normandie-pluie-nettoyage">pourquoi, même là, la pluie ne suffit pas</a>.</p>
+<p>De juin à août, le sel et le sable s'accumulent donc pendant les mois les plus ensoleillés : à Montpellier-Aéroport, juillet compte à lui seul près de 345 heures de soleil. Et quand la pluie revient, une averse faible ne fait souvent que dissoudre le sel, qui se redépose en séchant.</p>
+
+<h2>Le sel abîme-t-il les panneaux solaires ?</h2>
+<p>Le dépôt de sel fait d'abord perdre de la lumière, donc de la production. Mais il agit aussi sur la durée. La norme IEC 61701 (édition 3.0, 2020), consacrée aux essais de corrosion des modules au brouillard salin, rappelle que les atmosphères humides très corrosives, comme les environnements marins ou proches de la mer, peuvent finir par dégrader certains composants : corrosion des pièces métalliques, altération de certains revêtements et plastiques par absorption de sels.</p>
+<p>Le département de l'Énergie des États-Unis, dans sa fiche sur la corrosion des installations photovoltaïques (mise à jour en juillet 2025), cite parmi les pièces les plus exposées les cadres, la visserie, les structures, les connecteurs, l'électronique des onduleurs et les tableaux électriques, la visserie étant particulièrement vulnérable. Pour les sites très marins, il recommande des modules qui atteignent le niveau 6 de l'IEC 61701.</p>
+<p>Concrètement :</p>
+<ul>
+  <li>pour une installation à venir, vérifiez dans la fiche technique du module sa conformité à l'IEC 61701 et, dans la notice, les conditions d'installation près de la mer ;</li>
+  <li>pour une installation existante, un nettoyage est l'occasion d'un contrôle visuel : traces de corrosion sur les cadres, les fixations et les structures ;</li>
+  <li>nos intervenants ne touchent pas à la partie électrique : toute anomalie est photographiée et signalée à l'exploitant. Une <a href="/prestations/thermographie">thermographie par drone</a> peut compléter le contrôle pour repérer les échauffements.</li>
+</ul>
+
+<h2>Quelles installations du littoral sont les plus exposées ?</h2>
+<p>Toutes celles qui voient la mer ou un étang salé : toitures de campings et de résidences de tourisme, copropriétés du front de mer, entrepôts et bâtiments d'activité des zones portuaires, ombrières de parkings littoraux, hangars et caves proches des étangs, centrales au sol en bordure du littoral. Chaque secteur a ses particularités :</p>
+<div style="overflow-x:auto"><table>
+  <thead>
+    <tr><th>Secteur</th><th>Ce qui encrasse les panneaux</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><a href="/intervention/perpignan">Perpignan</a> et la côte roussillonnaise</td><td>Tramontane chargée de poussières, sel marin sur le littoral, pluies rares</td></tr>
+    <tr><td><a href="/intervention/narbonne">Narbonne</a></td><td>Cers et tramontane, salinité des étangs littoraux, poussières viticoles</td></tr>
+    <tr><td><a href="/intervention/agde">Agde</a> et le Cap d'Agde</td><td>Embruns, sable des plages ; interventions hors saison</td></tr>
+    <tr><td><a href="/intervention/sete">Sète</a></td><td>Exposition saline permanente, humidité de l'étang de Thau</td></tr>
+    <tr><td><a href="/intervention/montpellier">Montpellier</a> et ses étangs</td><td>Vent marin, sel, épisodes de sable saharien</td></tr>
+    <tr><td><a href="/intervention/marseille">Marseille</a></td><td>Mistral et embruns combinés</td></tr>
+    <tr><td><a href="/intervention/toulon">Toulon</a></td><td>Mistral sur la rade, embruns, pollen de pin au printemps</td></tr>
+    <tr><td><a href="/intervention/nice">Nice</a></td><td>Embruns de la baie des Anges, sable saharien</td></tr>
+  </tbody>
+</table></div>
+
+<h2>À quelle fréquence nettoyer des panneaux solaires en bord de mer ?</h2>
+<p>Nous recommandons un à deux passages par an selon l'encrassement. Sur le littoral, les sites les plus exposés se situent souvent dans le haut de la fourchette, mais la décision se prend sur des mesures, pas par principe. Photovoltaique.info, le centre de ressources animé par l'association HESPUL, conseille d'observer le niveau de salissure pendant les deux premières années avant de fixer une périodicité. Il rappelle que le besoin dépend beaucoup de l'environnement et de l'inclinaison, et estime qu'un champ incliné à plus de 15° peut être nettoyé par les intempéries dans un environnement peu poussiéreux et non agressif, ce que n'est pas un front de mer.</p>
+<p>L'AIE PVPS évalue les pertes dues à l'encrassement à 3 à 5 % de la production photovoltaïque annuelle mondiale, de l'ordre de 3 à 5 milliards d'euros (programme Task 13 sur l'encrassement). Sur un site donné, la bonne fréquence est celle où le coût du nettoyage reste inférieur à la valeur de l'énergie regagnée. Les deux moments les plus utiles :</p>
+<ul>
+  <li><strong>au printemps</strong>, avant les mois de forte production, après les pollens et les premiers épisodes de sable saharien (voir notre article sur <a href="/blog/sable-saharien-panneaux-solaires-rendement">le sable saharien et les panneaux solaires</a>) ;</li>
+  <li><strong>en fin d'été</strong>, après la saison sèche, quand sel et poussières se sont accumulés sans être rincés.</li>
+</ul>
+
+<h2>Comment nettoyer des panneaux couverts de sel sans les abîmer ?</h2>
+<ul>
+  <li><strong>De l'eau filtrée, peu minéralisée</strong> : le sel se dissout dans l'eau, et une eau peu calcaire ne laisse pas de traces en séchant. Photovoltaique.info recommande une eau faiblement concentrée en calcaire.</li>
+  <li><strong>Sans détergent</strong> : un produit mal rincé laisse un film qui retient la poussière.</li>
+  <li><strong>Sans haute pression</strong>, qui peut endommager l'installation, comme le rappelle photovoltaique.info.</li>
+  <li><strong>Jamais à sec</strong> : sable et sel sont abrasifs. L'AIE PVPS rapporte des essais où un brossage à sec a fortement endommagé le revêtement du verre, à cause du caractère abrasif des dépôts. On mouille, on brosse en douceur avec une brosse souple, on rince.</li>
+  <li><strong>Sans choc thermique</strong> : avec une eau proche de la température du module, comme le recommande l'AIE PVPS ; par forte chaleur, on privilégie les heures les plus fraîches.</li>
+  <li><strong>Sans marcher sur les modules</strong> : le poids d'une personne peut fissurer les cellules. Toutes les centrales que nous nettoyons le sont au robot ; sur les toitures, le robot travaille jusqu'à 25° de pente et le drone prend le relais au-delà.</li>
+</ul>
+<p>Le détail des erreurs courantes figure dans notre guide <a href="/blog/nettoyer-panneaux-solaires-karcher-eau-osmosee-methode">Kärcher, eau osmosée, savon : ce qui marche et ce qui abîme</a>.</p>
+
+<h2>Qui nettoie les panneaux solaires sur le littoral, de Perpignan à Nice ?</h2>
+<p>Ellipsys Solutions, basée au 159 rue de Thor à Montpellier, nettoie les panneaux solaires des professionnels sur tout l'arc méditerranéen : sous 48 h autour de Montpellier, Sète et Agde, sous 72 h vers Perpignan et Narbonne, sous 5 jours ouvrés vers Marseille et Toulon, sous 10 jours ouvrés vers Nice, en regroupant les sites d'une même côte dans une seule tournée. Toutes nos centrales sont nettoyées au robot, avec une brosse rotative souple et de l'eau filtrée, sans détergent ni haute pression. Nos intervenants sont habilités B0-H0-H0V pour les travaux au voisinage d'installations électriques, et chaque intervention suit un plan de prévention établi avec l'exploitant.</p>
+<p>Nos chantiers documentés, 143 000 m² de centrales au sol, se trouvent en Haute-Garonne (Miremont, Lapeyrouse-Fossat) et en Saône-et-Loire (Vitry, Montchanin) : voir nos <a href="/realisations">réalisations</a>. Sur le littoral, nous appliquons la même méthode, avec les mêmes pilotes.</p>
+
+<h2>Questions fréquentes</h2>
+<h3>Le sel abîme-t-il les panneaux solaires ?</h3>
+<p>Il réduit d'abord la production, en formant un voile qui retient la poussière. À long terme, la norme IEC 61701 rappelle que les atmosphères marines peuvent corroder les pièces métalliques et altérer certains revêtements et plastiques des modules. Cadres, visserie, structures et connecteurs sont à surveiller.</p>
+<h3>Faut-il nettoyer plus souvent des panneaux solaires en bord de mer ?</h3>
+<p>Souvent, oui, mais sur mesure : un à deux passages par an selon l'encrassement, les sites face à la mer se situant plutôt dans le haut de la fourchette. On vérifie d'abord la production à ensoleillement comparable.</p>
+<h3>La pluie suffit-elle à enlever le sel des panneaux solaires ?</h3>
+<p>Rarement sur la Méditerranée : en été, il pleut moins de 4 jours par mois de Perpignan à Nice, et une pluie faible dissout le sel, qui se redépose en séchant.</p>
+<h3>Peut-on nettoyer des panneaux solaires au nettoyeur haute pression en bord de mer ?</h3>
+<p>Non. La haute pression peut endommager l'installation, et un brossage à sec peut abîmer le revêtement du verre. Il faut de l'eau filtrée peu minéralisée, une brosse souple, et éviter les chocs thermiques.</p>
+<h3>Qu'est-ce que la norme IEC 61701 ?</h3>
+<p>C'est la norme internationale d'essai de corrosion des modules photovoltaïques au brouillard salin ; sa troisième édition date de 2020. Pour une installation proche de la mer, c'est un critère à vérifier dans la fiche technique du module.</p>
+<h3>Qui nettoie les panneaux solaires en bord de mer dans le Sud ?</h3>
+<p>Ellipsys Solutions, basée à Montpellier, intervient sur tout le littoral, de Perpignan à Nice. Toutes les centrales sont nettoyées au robot ; les toitures, par robot jusqu'à 25° de pente et par drone au-delà, à l'eau filtrée, sans détergent ni haute pression.</p>
+
+<h2>Comment demander un nettoyage sur le littoral ?</h2>
+<p>Indiquez la commune, la surface ou la puissance, le type d'installation et la distance à la mer, et si possible vos données de production. Découvrez notre offre de <a href="/prestations/nettoyage-solaire">nettoyage de panneaux solaires</a>.</p>
+<p><strong>Des panneaux exposés au sel ? <a href="/devis">Demandez un devis</a>, établi sous 24 h selon la surface, l'accès et l'encrassement.</strong></p>
+<p><em>Sources : Météo-France, fiches climatologiques de Perpignan, Montpellier-Aéroport, Toulon, Nice et Évreux-Huest, statistiques 1991-2020 ; Météo-France, « Les vents régionaux » et « La tramontane » ; IEC 61701:2020 (édition 3.0), essai de corrosion au brouillard salin des modules photovoltaïques ; U.S. Department of Energy, Federal Energy Management Program, « Managing and Mitigating Solar PV Corrosion » (juillet 2025) ; AIE PVPS Task 13, rapport T13-21:2022 « Soiling Losses: Impact on the Performance of Photovoltaic Power Plants » (janvier 2023) ; photovoltaique.info (HESPUL), opérations de maintenance préventive (novembre 2024).</em></p>
+`,
+  },
   {
     slug: "nettoyage-panneaux-solaires-robot-france-methode-cadence-eau-prix",
     related: [
@@ -119,7 +489,7 @@ export const blogPosts: BlogPost[] = [
 <p>Quelques repères publics de marché, qui ne sont pas nos tarifs. La FD Cuma 81 affiche pour ses adhérents 0,72 € par m², plus 100 € de mise en place par chantier (juillet 2026). Selectra situe le nettoyage professionnel d'une installation résidentielle autour de 8 à 12 € par m². En Belgique, le comparateur Bobex donne 2 à 4 € par m². L'écart tient surtout à la surface traitée et au type de prestataire. Pour un site professionnel, seul un devis sur la surface, l'accès et l'encrassement réels donne un prix fiable.</p>
 
 <h2>À quelle fréquence nettoyer ?</h2>
-<p>Il n'existe pas de fréquence universelle. L'AIE PVPS évalue les pertes dues à l'encrassement à 3 à 5 % de la production photovoltaïque annuelle mondiale, de l'ordre de 3 à 5 milliards d'euros (rapport T13-21:2022, publié en janvier 2023), et recommande de comparer le coût d'un nettoyage à la valeur de l'énergie perdue. Photovoltaique.info, le centre de ressources animé par l'association HESPUL, conseille d'observer l'encrassement pendant les deux premières années avant de fixer une périodicité. En pratique, on compare la production d'une période à l'autre, à ensoleillement comparable, et on programme le passage avant la saison de forte production.</p>
+<p>Il n'existe pas de fréquence universelle. L'AIE PVPS évalue les pertes dues à l'encrassement à 3 à 5 % de la production photovoltaïque annuelle mondiale, de l'ordre de 3 à 5 milliards d'euros (AIE PVPS, programme Task 13 sur l'encrassement), et recommande de comparer le coût d'un nettoyage à la valeur de l'énergie perdue. Photovoltaique.info, le centre de ressources animé par l'association HESPUL, conseille d'observer l'encrassement pendant les deux premières années avant de fixer une périodicité. En pratique, on compare la production d'une période à l'autre, à ensoleillement comparable, et on programme le passage avant la saison de forte production.</p>
 
 <h2>Comment se déroule une prestation de nettoyage par robot ?</h2>
 <p>Chez Ellipsys Solutions, une prestation suit cinq étapes, de la demande au compte rendu :</p>
@@ -192,7 +562,7 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Le nettoyage robotisé d'une centrale solaire au sol consiste à faire rouler un robot sur les tables de modules : une brosse rotative souple, alimentée en eau filtrée et sans détergent, retire poussière, pollen et fientes pendant que la centrale continue de produire. Il convient aux grandes surfaces et aux sites où un tracteur ne passe pas entre les rangées.</strong> Voici comment se déroule une intervention, comment préparer le site et comment choisir un prestataire, avec nos chantiers comme exemples.</p>
 
 <h2>Pourquoi nettoyer une centrale au sol</h2>
-<p>Parce que l'encrassement fait perdre de la production, de façon inégale d'un site à l'autre et d'une zone à l'autre d'une même centrale. Le programme photovoltaïque de l'Agence internationale de l'énergie (AIE PVPS, Task 13) évalue les pertes dues à l'encrassement à 3 à 5 % de la production photovoltaïque annuelle mondiale, de l'ordre de 3 à 5 milliards d'euros (rapport T13-21:2022, publié en janvier 2023). Il souligne aussi que l'encrassement est très hétérogène, à l'échelle du module comme de la centrale.</p>
+<p>Parce que l'encrassement fait perdre de la production, de façon inégale d'un site à l'autre et d'une zone à l'autre d'une même centrale. Le programme photovoltaïque de l'Agence internationale de l'énergie (AIE PVPS, Task 13) évalue les pertes dues à l'encrassement à 3 à 5 % de la production photovoltaïque annuelle mondiale, de l'ordre de 3 à 5 milliards d'euros (AIE PVPS, programme Task 13 sur l'encrassement). Il souligne aussi que l'encrassement est très hétérogène, à l'échelle du module comme de la centrale.</p>
 <p>La pluie ne suffit pas toujours : elle rince la poussière sèche, mais laisse les fientes, les pollens collants et la boue formée après un épisode de sable saharien, comme nous l'expliquons dans notre article sur <a href="/blog/sable-saharien-panneaux-solaires-rendement">le sable saharien et les panneaux solaires</a>.</p>
 
 <h2>Comment fonctionne un nettoyage par robot</h2>
@@ -385,7 +755,7 @@ export const blogPosts: BlogPost[] = [
 <p>Dans tous les cas, on ne marche pas sur les modules, et l'on n'utilise pas de haute pression de près, dont les fabricants fixent la pression maximale, comme nous l'expliquons dans notre guide <a href="/blog/nettoyer-panneaux-solaires-karcher-eau-osmosee-methode">Kärcher, eau osmosée, savon</a>.</p>
 
 <h2>À quelle fréquence nettoyer des ombrières de parking ?</h2>
-<p>Photovoltaique.info conseille d'observer le niveau de salissure pendant les deux premières années avant de fixer une périodicité. Le plus fiable est de comparer la production d'une période à l'autre, à ensoleillement comparable, et de programmer le passage avant la saison de forte production. Les parkings proches d'un axe routier chargé, du littoral ou d'arbres très pollinisants demandent souvent un passage de plus. Le programme photovoltaïque de l'Agence internationale de l'énergie (AIE PVPS) évalue les pertes dues à l'encrassement à 3 à 5 % de la production photovoltaïque annuelle mondiale, de l'ordre de 3 à 5 milliards d'euros (rapport T13-21:2022, publié en janvier 2023).</p>
+<p>Photovoltaique.info conseille d'observer le niveau de salissure pendant les deux premières années avant de fixer une périodicité. Le plus fiable est de comparer la production d'une période à l'autre, à ensoleillement comparable, et de programmer le passage avant la saison de forte production. Les parkings proches d'un axe routier chargé, du littoral ou d'arbres très pollinisants demandent souvent un passage de plus. Le programme photovoltaïque de l'Agence internationale de l'énergie (AIE PVPS) évalue les pertes dues à l'encrassement à 3 à 5 % de la production photovoltaïque annuelle mondiale, de l'ordre de 3 à 5 milliards d'euros (AIE PVPS, programme Task 13 sur l'encrassement).</p>
 
 <h2>Obligation de solarisation des parkings : le rappel</h2>
 <p>L'article 40 de la loi APER du 10 mars 2023, modifié par l'article 8 de la loi n° 2025-1129 du 26 novembre 2025 (version en vigueur depuis le 28 novembre 2025), impose aux parcs de stationnement extérieurs de plus de 1 500 m² d'être ombragés sur la moitié de leur surface, dont au moins 17,5 % par des ombrières produisant de l'énergie renouvelable, le reste pouvant être végétalisé.</p>
@@ -861,7 +1231,7 @@ export const blogPosts: BlogPost[] = [
 <p>Un passage par an est une base ; un second se justifie souvent sur les parcelles très poussiéreuses ou exposées au sable saharien. La bonne fréquence se décide en mesurant l'encrassement réel.</p>
 
 <h2>Notre approche</h2>
-<p>Basés à Montpellier, nous nettoyons les panneaux par robot et par drone, sans produit chimique et sans arrêt de production. En Occitanie et en Provence, où cohabitent vigne, élevage ovin et maraîchage sous serre, nous planifions chaque intervention avec l'exploitant de la centrale et l'exploitant agricole : voir notre page sur le <a href="/nettoyage-centrale-agrivoltaique">nettoyage des panneaux agrivoltaïques</a>, et notre offre de <a href="/prestations/nettoyage-solaire">nettoyage de panneaux solaires</a>.</p>
+<p>Basés à Montpellier, nous nettoyons les panneaux par robot et par drone, sans produit chimique et sans arrêt de production. En Occitanie et <a href="/intervention/aix-en-provence">en Provence</a>, où cohabitent vigne, élevage ovin et maraîchage sous serre, nous planifions chaque intervention avec l'exploitant de la centrale et l'exploitant agricole : voir notre page sur le <a href="/nettoyage-centrale-agrivoltaique">nettoyage des panneaux agrivoltaïques</a>, et notre offre de <a href="/prestations/nettoyage-solaire">nettoyage de panneaux solaires</a>.</p>
 <p><strong>Une centrale agrivoltaïque ou des serres photovoltaïques à entretenir ? <a href="/devis">Demandez un devis</a> ou appelez le 04 67 20 97 09.</strong></p>
 `,
   },
@@ -1080,7 +1450,7 @@ export const blogPosts: BlogPost[] = [
 <p>Une thermographie par drone dans le même déplacement permet de repérer les modules défectueux et les points chauds, un point que regardent de plus en plus les assureurs, comme nous l'expliquons à propos du <a href="/blog/apsad-d20-assurance-photovoltaique-ce-qui-change">référentiel APSAD D20</a>.</p>
 
 <h2>À quelle fréquence nettoyer une ombrière ?</h2>
-<p>Un passage par an est la base sur un site standard, idéalement au printemps, après les épisodes de sable saharien et avant la saison de forte production. Sur un parking très fréquenté, en bord de route à fort trafic ou près du littoral, deux passages par an sont souvent plus rentables. La bonne fréquence se décide en mesurant l'encrassement réel et le gain de production attendu.</p>
+<p>Un passage par an est la base sur un site standard, idéalement au printemps, après les épisodes de sable saharien et avant la saison de forte production. Sur un parking très fréquenté, en bord de route à fort trafic ou <a href="/blog/panneaux-solaires-bord-de-mer-sel-embruns-nettoyage">près du littoral</a>, deux passages par an sont souvent plus rentables. La bonne fréquence se décide en mesurant l'encrassement réel et le gain de production attendu.</p>
 
 <h2>Questions fréquentes</h2>
 <h3>Quels parkings doivent installer des ombrières photovoltaïques ?</h3>
@@ -1241,7 +1611,7 @@ export const blogPosts: BlogPost[] = [
 <h3>Le prix de 61 €/MWh s'applique-t-il aux centrales existantes ?</h3>
 <p>Non. Il correspond au prix moyen des projets lauréats de la dernière période d'appel d'offres. Les centrales en service restent rémunérées selon leur propre contrat. Ce chiffre indique en revanche la direction du marché pour les nouveaux projets.</p>
 <h3>Combien de production l'encrassement fait-il perdre ?</h3>
-<p>3 à 5 % de la production photovoltaïque annuelle mondiale selon l'AIE PVPS, avec de fortes variations selon l'environnement : un site entouré de cultures, proche d'une route très fréquentée ou du littoral s'encrasse plus vite qu'un site isolé.</p>
+<p>3 à 5 % de la production photovoltaïque annuelle mondiale selon l'AIE PVPS, avec de fortes variations selon l'environnement : un site entouré de cultures, proche d'une route très fréquentée ou <a href="/blog/panneaux-solaires-bord-de-mer-sel-embruns-nettoyage">du littoral</a> s'encrasse plus vite qu'un site isolé.</p>
 <h3>Comment savoir si un nettoyage est rentable ?</h3>
 <p>En comparant le coût de l'intervention à l'énergie récupérée. Les données de supervision permettent de mesurer l'écart de production avant et après nettoyage, à ensoleillement comparable, et donc de chiffrer le gain réel.</p>
 
@@ -1493,7 +1863,7 @@ export const blogPosts: BlogPost[] = [
 <h2>Un site industriel, deux problèmes que l'on traite d'habitude séparément</h2>
 <p>La plupart des usines, entrepôts et plateformes logistiques ont deux surfaces qui se dégradent en parallèle, sans que personne ne fasse le lien :</p>
 <ul>
-  <li>Un <strong>bardage métallique</strong> (façades et parfois toiture) qui s'encrasse sous l'effet de la pollution atmosphérique, des poussières industrielles ou agricoles, et des dépôts de sel en zone littorale.</li>
+  <li>Un <strong>bardage métallique</strong> (façades et parfois toiture) qui s'encrasse sous l'effet de la pollution atmosphérique, des poussières industrielles ou agricoles, et <a href="/blog/panneaux-solaires-bord-de-mer-sel-embruns-nettoyage">des dépôts de sel en zone littorale</a>.</li>
   <li>Une <strong>centrale photovoltaïque en toiture</strong>, de plus en plus fréquente sur les grandes toitures industrielles, qui perd du rendement à cause du même encrassement.</li>
 </ul>
 <p>En général, ces deux besoins sont gérés séparément : une entreprise pour la façade, une autre pour les panneaux, deux devis, deux plannings, deux déplacements. C'est une perte de temps et d'argent, alors que <strong>les deux se traitent en une seule intervention</strong>.</p>
@@ -1853,7 +2223,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Conclusion</h2>
 <p>Le sable saharien n'est pas une nuisance anecdotique. C'est un phénomène météorologique récurrent en Méditerranée qui a un impact financier direct et calculable sur votre production solaire. Un nettoyage professionnel annuel n'est pas un coût, c'est un investissement à ROI démontré.</p>
-<p>Ellipsys intervient sur tous types d'installations photovoltaïques en Occitanie, PACA et région parisienne. Demandez votre devis gratuit, nous intervenons sous 5 jours ouvrés.</p>
+<p>Ellipsys intervient sur tous types d'installations photovoltaïques en Occitanie, en PACA, en Normandie et partout en France sur projet. Demandez votre devis gratuit sous 24 h.</p>
     `,
   },
 
