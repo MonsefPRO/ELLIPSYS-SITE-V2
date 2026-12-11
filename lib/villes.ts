@@ -179,40 +179,44 @@ export const VILLES: Record<string, VilleData> = {
     codeDept: "34",
     region: "Occitanie",
     delai: "Sous 72 h",
-    accroche: "Bâti vigneronne, grandes toitures agricoles et proximité du littoral : nettoyage drone et robot.",
-    titreSeo: "Nettoyage panneaux solaires à Béziers, par drone",
+    accroche: "Tuile canal du centre, caves et hangars du Biterrois : toitures, façades et panneaux solaires nettoyés par drone et robot.",
+    titreSeo: "Démoussage toiture et panneaux solaires à Béziers",
     descriptionSeo:
-      "Béziers (34) : panneaux solaires de hangars agricoles et de caves, toitures et façades nettoyés par drone et robot, sans échafaudage. Devis sous 24 h.",
+      "Béziers (34) : démoussage de toiture en tuile canal par drone, panneaux solaires de hangars et de caves au robot, sans échafaudage. Devis sous 24 h.",
     intro: [
-      "Béziers combine deux environnements qui usent les bâtiments différemment : un centre urbain ancien, et un arrière-pays viticole aux très grandes surfaces bâties. Les maisons de maître vigneronnes et les caves coopératives du Biterrois présentent des toitures et des façades d'une ampleur qui rend l'échafaudage économiquement absurde, c'est précisément là que le drone change l'équation.",
-      "La proximité de la mer, à moins de 15 km, ajoute une contrainte que l'on retrouve jusque dans les terres : l'air chargé en sel se dépose sur les enduits et les vitrages, et favorise sur les façades exposées au nord un encrassement biologique noir persistant. Sur les installations photovoltaïques posées sur hangars agricoles, très nombreuses dans le secteur, le sel se combine aux poussières de travaux viticoles pour former un dépôt que la pluie ne suffit pas à éliminer.",
+      "Béziers a deux mondes de toitures. Le centre historique est un site patrimonial remarquable de 288 ha, que la Ville présente comme l'un des plus grands de France : la tuile canal en terre cuite y domine, le plan de sauvegarde exécutoire depuis février 2026 l'impose sur les immeubles protégés, et les travaux extérieurs y sont soumis à l'avis conforme de l'Architecte des Bâtiments de France. Autour, plus de la moitié des résidences principales datent de 1946 à 1990, selon l'INSEE ; plus loin, l'arrière-pays viticole aligne caves, chais et hangars agricoles aux très grandes toitures.",
+      "Sur une tuile canal ancienne, le démoussage ne se fait ni au nettoyeur haute pression, qui arrache la surface de la tuile, ni en marchant sur une couverture posée en courant et en couvert, où les tuiles cassent sous le pied. Notre drone pulvérise un produit biocide autorisé, appliqué par des applicateurs certifiés Certibiocide : mousses et lichens meurent, puis se détachent avec les pluies, au fil des semaines. L'hydrofuge, en option, s'applique sur une toiture propre et sèche et la protège 5 à 8 ans selon l'exposition.",
+      "Le climat biterrois est sec, 555 mm de pluie par an à la station de Béziers-Vias, mais les pluies arrivent en épisodes violents : octobre est le mois le plus arrosé, et la commune a connu dix-neuf arrêtés de catastrophe naturelle pour inondations depuis 1982. Le marin, vent de sud-est humide, accompagne ces épisodes ; la tramontane, appelée cers quand elle vient de l'ouest, souffle fort, avec près de 78 jours par an de rafales à 58 km/h ou plus. Les versants nord, à l'abri du soleil, restent humides et se couvrent de mousses.",
+      "Sur les hangars agricoles, les caves coopératives et les bâtiments d'activité du Biterrois, nous nettoyons les panneaux solaires au robot jusqu'à 25° de pente, au drone au-delà, à l'eau filtrée et sans détergent. Dans le centre historique, le plan de sauvegarde n'admet les panneaux que sur les versants non visibles de l'espace public : là où il y en a, le drone les nettoie sans passer sur la tuile.",
+      "Nous partons de Montpellier, à environ 1 h de route, et mobilisons une équipe sous 72 h en règle générale (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant). Le devis est gratuit et établi sous 24 h.",
     ],
     facteurs: [
       {
-        titre: "Embruns salins",
-        texte: "À cette distance du littoral, le sel véhiculé par le vent marin se dépose sur toutes les surfaces exposées. Il retient l'humidité et sert de support au développement de micro-organismes, notamment sur les façades peu ensoleillées.",
+        titre: "Épisodes méditerranéens d'automne",
+        texte: "Octobre est le mois le plus arrosé à la station de Béziers-Vias, qui a relevé 174 mm en une seule journée en septembre 2005. Ces pluies détrempent les toitures ; une couverture qui sèche mal se colonise vite de mousses.",
+      },
+      {
+        titre: "Tuile canal ancienne et versants nord",
+        texte: "La tuile canal en terre cuite est poreuse. Sur les versants à l'ombre, elle garde l'humidité et se couvre de mousses et de lichens, qui retiennent l'eau et gagnent peu à peu toute la couverture.",
+      },
+      {
+        titre: "Sécheresses et argiles",
+        texte: "Cinq arrêtés de catastrophe naturelle pour sécheresse ont été pris depuis 2016, et l'exposition au retrait-gonflement des argiles est moyenne sur la plus grande partie de la commune. Les mouvements du sol peuvent fissurer les façades : une inspection par drone les repère avant un nettoyage.",
       },
       {
         titre: "Poussières agricoles et viticoles",
-        texte: "Les travaux de vigne et les périodes de récolte remettent en suspension une quantité importante de particules terreuses qui se fixent sur les panneaux photovoltaïques et les bardages des bâtiments d'exploitation.",
-      },
-      {
-        titre: "Vent marin chargé d'humidité",
-        texte: "Le régime de vent de sud-est apporte une humidité tiède qui, sur les tuiles canal anciennes des maisons vigneronnes, accélère nettement la colonisation par les mousses et les lichens.",
+        texte: "Les travaux de vigne et les périodes de récolte remettent en suspension des particules terreuses qui se fixent sur les panneaux photovoltaïques et les bardages des bâtiments d'exploitation.",
       },
     ],
     typologies: [
+      "Immeubles et hôtels particuliers du centre historique, en tuile canal",
+      "Maisons et immeubles construits de 1946 à 1990",
       "Maisons de maître vigneronnes",
       "Caves coopératives et chais de grande surface",
       "Hangars agricoles équipés en photovoltaïque",
-      "Toitures en tuile canal ancienne",
-      "Immeubles du centre historique",
-      "Zones commerciales de Montimaran et du Capiscol",
+      "Bâtiments d'activité et zones commerciales",
     ],
-    quartiers: [
-      "Centre historique", "Capiscol", "La Devèze", "Iranget-Grangette",
-      "Hauts de Badones", "Montimaran",
-    ],
+    quartiers: ["Centre historique", "Faubourg", "La Devèze", "Iranget-Grangette", "Hauts de Badones-Montimas", "Montimaran", "Champ de Mars", "La Crouzette"],
     communes: [
       "Villeneuve-lès-Béziers", "Boujan-sur-Libron", "Sérignan", "Valras-Plage",
       "Sauvian", "Cers", "Corneilhan", "Lignan-sur-Orb", "Maraussan", "Bassan",
@@ -220,12 +224,20 @@ export const VILLES: Record<string, VilleData> = {
     ],
     faq: [
       {
-        q: "Pouvez-vous nettoyer la toiture photovoltaïque d'un hangar agricole ?",
-        r: "Oui, c'est un de nos cas d'usage principaux dans le Biterrois. Notre robot de nettoyage traite jusqu'à 1 200 m² par heure et franchit des pentes jusqu'à 25°, avec une brosse de 1,20 m qui évacue les particules vers le bas sans les redéposer. Sur un hangar de plusieurs milliers de mètres carrés, l'intervention se fait en une journée, sans arrêt d'exploitation.",
+        q: "Peut-on démousser une toiture en tuile canal dans le centre historique de Béziers ?",
+        r: "Oui. Le centre est un site patrimonial remarquable : les travaux extérieurs y sont soumis à l'avis conforme de l'Architecte des Bâtiments de France, et le plan de sauvegarde impose la tuile canal sur les immeubles protégés. Il ne fixe pas de règle particulière pour le démoussage, et un simple nettoyage ne change en principe pas l'aspect de la toiture ; renseignez-vous tout de même auprès du service urbanisme de la Ville avant l'intervention. Le drone traite la couverture sans que personne ne marche sur les tuiles.",
       },
       {
-        q: "Le sel marin abîme-t-il vraiment les panneaux solaires ?",
-        r: "Le sel n'attaque pas le verre, mais il retient l'humidité et fait adhérer les poussières. Résultat : un voile qui ne part pas à la pluie et qui, contrairement à une salissure sèche, s'épaissit avec le temps. Sur le littoral biterrois, c'est le principal facteur de perte de rendement progressive.",
+        q: "Pourquoi ne pas démousser au nettoyeur haute pression ?",
+        r: "Parce qu'il arrache la surface de la tuile canal et la rend plus poreuse : les mousses reviennent plus vite. Il oblige aussi à marcher sur la toiture, où des tuiles anciennes cassent. Le drone pulvérise un produit biocide autorisé qui tue mousses et lichens ; ils se détachent ensuite avec les pluies, au fil des semaines.",
+      },
+      {
+        q: "Quand démousser sa toiture à Béziers ?",
+        r: "Par temps sec et sans vent fort, de préférence au printemps ou au début de l'automne, avant les épisodes de pluie d'octobre. En zone habitée, le vol de drone se déclare en préfecture au moins 10 jours ouvrés avant : mieux vaut demander le devis quelques semaines à l'avance.",
+      },
+      {
+        q: "Pouvez-vous nettoyer la toiture photovoltaïque d'un hangar agricole ?",
+        r: "Oui, c'est un de nos cas d'usage principaux dans le Biterrois. Notre robot de nettoyage traite jusqu'à 1 200 m² par heure et franchit des pentes jusqu'à 25°, avec une brosse de 1,20 m qui évacue les particules vers le bas sans les redéposer. Sur un hangar de plusieurs milliers de mètres carrés, l'intervention se fait en une journée, sans arrêt d'exploitation.",
       },
       {
         q: "Quel délai pour intervenir à Béziers ?",
