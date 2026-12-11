@@ -533,6 +533,7 @@ export default async function TraitementToiturePage() {
       {!isEn && (
         <LiensUtiles
           liens={[
+            { href: "/intervention/herault-34", label: "Démoussage de toiture dans l'Hérault (34)", sub: "Montpellier, Béziers, Sète, Agde, Lunel" },
             { href: "/demoussage-toiture-montpellier", label: "Démoussage de toiture à Montpellier", sub: "Notre offre locale, devis gratuit sous 24 h" },
             { href: "/prix-demoussage-toiture-drone", label: "Prix d'un démoussage par drone", sub: "Prix constatés sur le marché, budgets indicatifs et TVA" },
             { href: "/reglementation-demoussage-drone", label: "Réglementation du démoussage par drone", sub: "Vol, produit biocide, Certibiocide, documents à demander" },

@@ -48,8 +48,8 @@ export function HeroContent({ isEn }: Props) {
           className="text-sm md:text-base text-slate-100 mb-5 max-w-2xl font-medium leading-relaxed drop-shadow-md"
         >
           {isEn
-            ? "Solar panel, roof and façade cleaning by drone and robot, no scaffolding, no work platforms. Recover up to +30% of your panels' output. Free quote within 24h."
-            : "Nettoyage de panneaux solaires, toitures et façades par drone et robot, sans échafaudage ni nacelle. Récupérez jusqu'à +30 % de rendement sur vos panneaux. Devis gratuit sous 24h."}
+            ? "Roof moss removal and water-repellent treatment, façade and solar panel cleaning by drone and robot, no scaffolding, no work platforms, for homeowners, condominium managers, local authorities and businesses. Up to +30% output on your panels. Free quote within 24h."
+            : "Démoussage et hydrofuge de toitures, nettoyage de façades et de panneaux solaires par drone et robot, sans échafaudage ni nacelle, pour les particuliers, les syndics, les collectivités et les entreprises. Jusqu'à +30 % de rendement sur vos panneaux. Devis gratuit sous 24h."}
         </motion.p>
 
         <motion.div

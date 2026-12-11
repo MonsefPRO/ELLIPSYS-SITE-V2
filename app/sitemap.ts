@@ -114,6 +114,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/intervention/carcassonne", priority: 0.7, changeFrequency: "monthly" },
     { path: "/intervention/agde", priority: 0.7, changeFrequency: "monthly" },
     { path: "/intervention/verneuil-sur-avre", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/intervention/herault-34", priority: 0.8, changeFrequency: "monthly" },
     // Paris et Lyon : hors zone, en noindex et hors sitemap.
 
     // Blog (index)

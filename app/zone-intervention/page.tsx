@@ -163,6 +163,7 @@ export default async function ZoneInterventionPage() {
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {[
+              { slug: "herault-34", nom: "Hérault (34)", dept: isEn ? "Whole département" : "Tout le département" },
               { slug: "montpellier", nom: "Montpellier", dept: "Hérault (34)" },
               { slug: "nimes",       nom: "Nîmes",       dept: "Gard (30)" },
               { slug: "beziers",     nom: "Béziers",     dept: "Hérault (34)" },

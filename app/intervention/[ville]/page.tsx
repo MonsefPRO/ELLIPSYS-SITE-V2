@@ -451,7 +451,13 @@ export default async function VillePage({ params }: Props) {
                 </h2>
                 <p className="text-slate-500 max-w-2xl mx-auto">
                   Nous nous déplaçons sur {data.nom} et l&apos;ensemble des communes
-                  limitrophes, {dansDepartement(data.departement)} et au-delà.
+                  limitrophes,{" "}
+                  {data.codeDept === "34" ? (
+                    <Link href="/intervention/herault-34" className="text-brand-orange-600 font-semibold hover:underline">{dansDepartement(data.departement)}</Link>
+                  ) : (
+                    dansDepartement(data.departement)
+                  )}{" "}
+                  et au-delà.
                 </p>
               </div>
               <div className="flex flex-wrap justify-center gap-2.5">
