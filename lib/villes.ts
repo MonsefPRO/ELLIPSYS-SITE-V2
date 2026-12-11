@@ -254,56 +254,71 @@ export const VILLES: Record<string, VilleData> = {
     codeDept: "34",
     region: "Occitanie",
     delai: "Sous 48 h",
-    accroche: "Front de mer, embruns et Mont Saint-Clair : l'environnement le plus agressif du département.",
-    titreSeo: "Nettoyage toiture et façade à Sète, par drone",
+    accroche: "Quartier Haut, Mont Saint-Clair et front de mer : toitures et façades nettoyées par drone, sans échafaudage ni nacelle.",
+    titreSeo: "Démoussage toiture et façade par drone à Sète",
     descriptionSeo:
-      "Sète (34) : toitures et façades exposées aux embruns nettoyées par drone, du front de mer au Mont Saint-Clair, sans échafaudage. Devis sous 24 h.",
+      "Sète (34) : démoussage de toiture en tuile canal et façades de copropriété nettoyées par drone, du Quartier Haut au Mont Saint-Clair. Devis sous 24 h.",
     intro: [
-      "Sète est, de tout notre secteur d'intervention, l'environnement le plus agressif pour un bâtiment. Coincée entre la mer et l'étang de Thau, la ville subit une exposition saline permanente : ce n'est pas un épisode ponctuel comme le sable saharien, c'est une agression continue, toute l'année, sur toutes les faces exposées.",
-      "Cette exposition produit des dégradations très reconnaissables. Les façades de front de mer se couvrent d'un voile blanchâtre de dépôt salin, doublé sur les orientations nord et est d'un encrassement biologique noir favorisé par l'humidité constante. Les menuiseries et fixations métalliques se corrodent. Les maisons de pêcheurs du Quartier Haut et les immeubles accrochés au Mont Saint-Clair posent en plus un problème d'accès : pentes fortes, ruelles étroites, impossibilité d'installer une nacelle. Le drone lève cette contrainte, et notre robot prend le relais sur les grandes surfaces planes.",
+      "Sète est une ville de copropriétés : plus de huit logements sur dix sont des appartements, et une résidence sur cinq est secondaire, selon l'INSEE. Un tiers des résidences principales datent des années 1971 à 1990. Entre la mer et l'étang de Thau, les immeubles du centre, du Quartier Haut et de la Corniche, comme les villas accrochées au Mont Saint-Clair, posent la même question : comment entretenir une toiture ou une façade quand la rue est étroite, la pente forte et la nacelle difficile à installer ? Le drone y répond, sans échafaudage.",
+      "Le cœur historique est couvert par un site patrimonial remarquable, étendu au Mont Saint-Clair, à la Corniche, au port, aux canaux et à la Pointe Courte. Les fiches de l'Architecte des Bâtiments de France diffusées par la Ville présentent la tuile canal en terre cuite comme la couverture du bâti ancien, avec un faîtage maçonné à la chaux et le réemploi des tuiles anciennes. L'église Saint-Louis est classée monument historique ; le théâtre Molière, le phare du Mont Saint-Clair et les anciens entrepôts Dubonnet, toitures comprises, sont inscrits. Sur ces couvertures, on ne démousse ni au nettoyeur haute pression, qui arrache la surface de la tuile, ni en marchant dessus.",
+      "Notre drone pulvérise un produit biocide autorisé, appliqué par des applicateurs certifiés Certibiocide : mousses et lichens meurent, puis se détachent avec les pluies, au fil des semaines. Ces pluies sont rares à Sète, 543 mm par an à la station Météo-France de la ville, et concentrées en automne : octobre est le mois le plus arrosé. Sur les versants nord et à l'ombre, l'humidité qu'elles laissent suffit aux mousses. L'hydrofuge, en option, s'applique sur une toiture propre et sèche et la protège 5 à 8 ans selon l'exposition.",
+      "Depuis notre base de Montpellier, nous mobilisons une équipe sous 48 h en règle générale (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant). Le devis est gratuit et établi sous 24 h.",
     ],
     facteurs: [
       {
-        titre: "Exposition saline permanente",
-        texte: "Contrairement aux villes de l'intérieur, Sète subit un dépôt de sel continu. Il forme un voile blanc sur les surfaces claires, retient l'humidité et sert de nutriment de fixation aux micro-organismes. Sans entretien, l'encrassement devient structurel en quelques années.",
+        titre: "Sel et vent de mer",
+        texte: "Le sel déposé par le vent de mer forme un voile sur les façades claires et les vitrages, retient l'humidité et fixe les poussières. Les menuiseries et les fixations métalliques exposées se corrodent.",
       },
       {
-        titre: "Humidité de l'étang de Thau",
-        texte: "La double exposition mer / étang maintient un taux d'humidité élevé même en été. Sur les façades nord, cela se traduit par des développements d'algues noires et vertes que l'on ne rencontre pratiquement pas à 20 km dans les terres.",
+        titre: "Coups de mer",
+        texte: "Sète a fait l'objet d'arrêtés de catastrophe naturelle pour chocs de vagues en 1997 et en 2014, et son plan de prévention des risques intègre la submersion marine. Après un coup de mer, une inspection par drone vérifie toitures et façades exposées sans monter dessus.",
+      },
+      {
+        titre: "Pluies d'automne et versants nord",
+        texte: "Octobre est le mois le plus arrosé à la station de Sète. Une couverture qui sèche mal, à l'ombre ou orientée au nord, se colonise de mousses et de lichens.",
       },
       {
         titre: "Accès contraints du Mont Saint-Clair",
-        texte: "Les fortes pentes et les voies étroites du Quartier Haut et de la Corniche rendent la nacelle inutilisable et l'échafaudage disproportionné. Le drone décolle depuis un point réduit et travaille sans emprise au sol.",
+        texte: "Les fortes pentes et les voies étroites du Quartier Haut et de la Corniche rendent la nacelle difficile à installer et l'échafaudage disproportionné. Le drone décolle depuis un point réduit et travaille sans emprise au sol.",
       },
     ],
     typologies: [
+      "Immeubles anciens du centre et du Quartier Haut, en tuile canal",
+      "Copropriétés des années 1970 et 1980",
+      "Villas en forte pente du Mont Saint-Clair",
       "Immeubles de front de mer et de la Corniche",
-      "Maisons de pêcheurs du Quartier Haut",
-      "Bâti en forte pente du Mont Saint-Clair",
       "Mas conchylicoles du bassin de Thau",
-      "Bâtiments portuaires et criée",
-      "Résidences balnéaires de la plage de la Corniche",
+      "Bâtiments portuaires",
     ],
-    quartiers: [
-      "Mont Saint-Clair", "Quartier Haut", "Pointe Courte", "Île de Thau",
-      "La Corniche", "Les Métairies",
-    ],
+    quartiers: ["Quartier Haut", "Mont Saint-Clair", "La Corniche", "Pointe Courte", "Île de Thau", "Barrou", "Villeroy"],
     communes: [
       "Frontignan", "Balaruc-les-Bains", "Balaruc-le-Vieux", "Marseillan", "Mèze",
       "Bouzigues", "Poussan", "Gigean", "Vic-la-Gardiole", "Loupian", "Villeveyrac",
     ],
     faq: [
       {
+        q: "Peut-on démousser une toiture en tuile canal dans le centre ancien de Sète ?",
+        r: "Oui. Le cœur historique est dans un site patrimonial remarquable : les travaux qui modifient l'aspect extérieur y passent par l'avis de l'Architecte des Bâtiments de France. Un simple nettoyage ne change en principe pas l'aspect de la toiture ; renseignez-vous tout de même auprès du service urbanisme de la Ville. Le drone traite la couverture sans que personne ne marche sur les tuiles, avec un produit biocide autorisé appliqué par des applicateurs certifiés Certibiocide.",
+      },
+      {
         q: "Un nettoyage suffit-il à protéger une façade exposée aux embruns ?",
-        r: "Le nettoyage seul retire le dépôt existant mais ne ralentit pas le suivant. Sur du front de mer sétois, nous recommandons systématiquement d'associer le nettoyage à un traitement hydrofuge : il réduit la porosité du support, limite la fixation du sel et espace nettement les entretiens suivants.",
+        r: "Le nettoyage seul retire le dépôt existant mais ne ralentit pas le suivant. Sur le front de mer sétois, nous recommandons d'associer le nettoyage à un traitement hydrofuge : il réduit la porosité du support, limite la fixation du sel et espace les entretiens suivants.",
       },
       {
         q: "Peut-on faire voler un drone au-dessus du port de Sète ?",
-        r: "Les zones portuaires comportent des restrictions spécifiques, comme les abords d'aérodromes. Nous vérifions systématiquement le statut de la zone avant intervention et déposons les déclarations nécessaires auprès de la DGAC. Cette démarche fait partie de la prestation, vous n'avez aucune formalité à gérer.",
+        r: "Certaines zones, comme les abords d'aérodromes, comportent des restrictions. Nous vérifions le statut de la zone avant chaque intervention et, en zone habitée, déclarons le vol en préfecture via AlphaTango au moins 10 jours ouvrés avant. Ces démarches font partie de la prestation : vous n'avez aucune formalité à gérer.",
+      },
+      {
+        q: "Les aides aux copropriétés du centre ancien couvrent-elles l'entretien de la toiture ?",
+        r: "L'opération programmée d'amélioration de l'habitat des quartiers anciens de Sète, menée de 2022 à 2027 par l'agglomération, l'Anah et la Ville, accompagne des travaux sur les toitures et les façades des copropriétés. Un démoussage ou un nettoyage seul n'en relève pas forcément : renseignez-vous auprès de la Maison de l'Habitat de l'agglomération avant de lancer les travaux.",
       },
       {
         q: "À quelle fréquence entretenir un bâtiment en bord de mer à Sète ?",
-        r: "Plus souvent qu'à l'intérieur des terres : comptez un entretien tous les 18 à 24 mois sur les façades exposées, contre 3 à 5 ans pour un bâtiment équivalent situé à Montpellier. Les panneaux solaires en bord de mer justifient quant à eux deux nettoyages par an.",
+        r: "Plus souvent qu'à l'intérieur des terres, sans règle fixe : tout dépend de l'exposition au vent de mer et à l'ombre. Nous en jugeons sur place, photos à l'appui. Pour les panneaux solaires, un à deux passages par an suffisent en général, selon l'encrassement.",
+      },
+      {
+        q: "Quel délai pour une intervention à Sète ?",
+        r: "Depuis notre base de Montpellier, nous mobilisons une équipe sous 48 h en règle générale (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant), avec un devis gratuit établi sous 24 h.",
       },
     ],
   },
