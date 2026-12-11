@@ -64,8 +64,18 @@ const VILLES_VOISINES: Record<string, string[]> = {
   "nice": ["toulon", "aix-en-provence", "marseille"],
   "carcassonne": ["narbonne", "toulouse", "perpignan", "beziers"],
   "agde": ["beziers", "sete", "montpellier", "narbonne"],
+  // Normandie : aucune ville enrichie voisine, le bloc ne s'affiche pas.
+  "verneuil-sur-avre": [],
 };
 const VOISINES_DEFAUT = ["montpellier", "nimes", "marseille", "toulouse"];
+
+/** « dans l'Eure », « dans le Gard », « dans les Bouches-du-Rhône », « en Haute-Garonne ». */
+function dansDepartement(dept: string) {
+  if (/^(Haute|Basse)-/.test(dept)) return `en ${dept}`;
+  if (/^(Bouches|Alpes|Pyrénées|Hautes)/.test(dept)) return `dans les ${dept}`;
+  if (/^[AEÉIOUYH]/.test(dept)) return `dans l'${dept}`;
+  return `dans le ${dept}`;
+}
 
 function formatVilleName(slug: string) {
   return slug.split("-").map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
@@ -441,7 +451,7 @@ export default async function VillePage({ params }: Props) {
                 </h2>
                 <p className="text-slate-500 max-w-2xl mx-auto">
                   Nous nous déplaçons sur {data.nom} et l&apos;ensemble des communes
-                  limitrophes, en {data.departement} et au-delà.
+                  limitrophes, {dansDepartement(data.departement)} et au-delà.
                 </p>
               </div>
               <div className="flex flex-wrap justify-center gap-2.5">

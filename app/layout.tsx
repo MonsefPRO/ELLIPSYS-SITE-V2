@@ -165,6 +165,9 @@ const jsonLd = {
         { "@type": "City", "name": "Toulouse" },
         { "@type": "City", "name": "Avignon" },
         { "@type": "City", "name": "Marseille" },
+        { "@type": "State", "name": "Normandie" },
+        { "@type": "AdministrativeArea", "name": "Eure" },
+        { "@type": "City", "name": "Verneuil-sur-Avre" },
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",

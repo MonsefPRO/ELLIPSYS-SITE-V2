@@ -178,6 +178,7 @@ export default async function ZoneInterventionPage() {
               { slug: "nice", nom: "Nice", dept: "Alpes-Maritimes (06)" },
               { slug: "carcassonne", nom: "Carcassonne", dept: "Aude (11)" },
               { slug: "agde", nom: "Agde", dept: "Hérault (34)" },
+              { slug: "verneuil-sur-avre", nom: "Verneuil-sur-Avre", dept: "Eure (27)" },
             ].map((v) => (
               <Link
                 key={v.slug}

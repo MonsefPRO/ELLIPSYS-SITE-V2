@@ -35,6 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/nettoyage-centrale-solaire", priority: 0.9, changeFrequency: "monthly" },
     { path: "/nettoyage-centrale-photovoltaique-occitanie", priority: 0.9, changeFrequency: "monthly" },
     { path: "/nettoyage-centrale-photovoltaique-paca", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/nettoyage-centrale-photovoltaique-normandie", priority: 0.9, changeFrequency: "monthly" },
     { path: "/nettoyage-robotise-centrale-photovoltaique", priority: 0.9, changeFrequency: "monthly" },
     { path: "/contrat-nettoyage-centrale-photovoltaique", priority: 0.9, changeFrequency: "monthly" },
     { path: "/nettoyage-centrale-agrivoltaique", priority: 0.9, changeFrequency: "monthly" },
@@ -112,6 +113,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/intervention/nice", priority: 0.7, changeFrequency: "monthly" },
     { path: "/intervention/carcassonne", priority: 0.7, changeFrequency: "monthly" },
     { path: "/intervention/agde", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/intervention/verneuil-sur-avre", priority: 0.7, changeFrequency: "monthly" },
     // Paris et Lyon : hors zone, en noindex et hors sitemap.
 
     // Blog (index)
@@ -126,6 +128,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/nettoyage-centrale-solaire": ["/images/avant-apres-fossat.webp", "/images/robot-franchissement.jpg"],
     "/nettoyage-centrale-photovoltaique-occitanie": ["/images/avant-apres-fossat.webp", "/images/robot-centrale-sol.webp"],
     "/nettoyage-centrale-photovoltaique-paca": ["/images/robot-vue-aerienne.webp"],
+    "/nettoyage-centrale-photovoltaique-normandie": ["/images/robot-centrale-sol.webp"],
     "/nettoyage-robotise-centrale-photovoltaique": ["/images/robot-produit.webp", "/images/robot-franchissement.jpg"],
     "/contrat-nettoyage-centrale-photovoltaique": ["/images/avant-apres-montchanin.webp", "/images/robot-vue-aerienne.webp"],
     "/nettoyage-ombrieres-photovoltaiques": ["/images/robot-intervention-structure.jpg"],

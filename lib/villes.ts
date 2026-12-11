@@ -1123,6 +1123,93 @@ export const VILLES: Record<string, VilleData> = {
       },
     ],
   },
+
+  // ────────────────────────────────────────────────────────────────────────
+  "verneuil-sur-avre": {
+    slug: "verneuil-sur-avre",
+    nom: "Verneuil-sur-Avre",
+    departement: "Eure",
+    codeDept: "27",
+    region: "Normandie",
+    delai: "Par tournée groupée",
+    accroche: "Robot, drones et camion basés dans le sud de l'Eure : centrales, hangars agricoles et toitures nettoyés par robot et drone.",
+    titreSeo: "Nettoyage panneaux solaires à Verneuil-sur-Avre",
+    descriptionSeo:
+      "Verneuil-sur-Avre (27) : nettoyage de centrales, hangars et panneaux solaires par robot et drone, démoussage de toiture par drone. Équipe sur place.",
+    intro: [
+      "Ellipsys Solutions, basée à Montpellier, dispose d'un point d'appui dans le sud de l'Eure, autour de Verneuil-sur-Avre (commune nouvelle de Verneuil d'Avre et d'Iton depuis 2017), où sont basés son camion, son robot et ses drones. L'organisation est simple : l'équipe s'installe sur place trois semaines à un mois et enchaîne les sites dans un rayon d'une soixantaine de kilomètres, de L'Aigle à Chartres et de Mortagne-au-Perche à Évreux et Bernay, en passant par Dreux, Breteuil et Rugles. Pour un exploitant de centrale, un agriculteur ou un gestionnaire de bâtiments, l'intervention prend place dans une tournée et la mobilisation est partagée entre les sites.",
+      "Le climat est ici le premier facteur d'encrassement. Verneuil-sur-Avre a un climat océanique tempéré (Cfb dans la classification de Köppen), avec près de 700 mm de pluie par an : 698 mm en moyenne sur 1991-2020 à la station Météo-France de Breteuil, à une dizaine de kilomètres. Ces pluies sont fréquentes et fines : elles entretiennent l'humidité des toitures sans les rincer. Sur l'ardoise, sur la petite tuile plate sombre du pays d'Ouche et du Perche, et sur les bardages des bâtiments agricoles exposés au nord, mousses, lichens et algues s'installent vite. Sur un panneau photovoltaïque, la pluie retire une partie de la poussière sèche mais laisse les dépôts collants : pollens, fientes, film gras.",
+      "Le sud de l'Eure est aussi un territoire de grandes cultures. La plaine de Saint-André, entre l'Avre, l'Iton et l'Eure, compte parmi les plus anciennes plaines cultivées du département, en céréales et en colza ; le pays d'Ouche, à l'ouest, associe cultures et élevage. L'Eure est en outre le deuxième département français producteur de lin textile, surtout plus au nord. Moissons, travaux du sol et arrachage du lin mettent en suspension des poussières qui se déposent sur les toitures photovoltaïques des hangars et des stabulations ; au printemps, le pollen du colza s'y ajoute. Sur ces bâtiments, personne ne monte sur la couverture, souvent en plaques fragiles : le robot travaille sur le champ de panneaux jusqu'à 25° de pente et le drone prend le relais au-delà, à l'eau filtrée, sans détergent ni haute pression.",
+      "Côté centrales au sol, la Normandie comptait environ 0,6 GW de solaire installé fin 2025 selon RTE, un parc en croissance qu'il faut entretenir pour qu'il tienne sa production attendue. Toutes les centrales que nous nettoyons le sont au robot. Nos chantiers documentés se trouvent en Haute-Garonne et en Saône-et-Loire ; en Normandie, nous intervenons sur projet, avec la même méthode et les mêmes pilotes, et un matériel déjà sur place qui évite un long convoi depuis le Sud.",
+      "Autour de Verneuil, nous desservons en particulier le secteur de Pullay, Les Barils, Mandres, Saint-Christophe-sur-Avre et Saint-Victor-sur-Avre, de part et d'autre de la vallée de l'Avre. Pullay, 381 habitants, en donne une bonne image : près des deux tiers de son territoire sont agricoles et près d'un tiers est boisé. Hangars, stabulations et bâtiments de stockage y voisinent avec des lisières de forêt qui apportent feuilles, ombre et humidité, un terrain favorable aux mousses sur les toitures et à l'encrassement des panneaux posés sur les bâtiments d'exploitation. Ces communes sont intégrées aux tournées au même titre que Verneuil-sur-Avre.",
+    ],
+    facteurs: [
+      {
+        titre: "Climat océanique humide",
+        texte: "Près de 700 mm de pluie par an, répartis sur de nombreux jours, et une humidité qui persiste sur les versants nord. Sur l'ardoise, la tuile plate et les bardages, mousses, lichens et algues s'installent plus vite qu'en climat sec et retiennent l'eau dans la couverture.",
+      },
+      {
+        titre: "Poussières agricoles et pollen",
+        texte: "Moissons des céréales, travaux du sol, arrachage du lin, floraison du colza au printemps : poussières et pollens forment sur les panneaux des hangars un film que la pluie fine ne rince pas. Nous calons les passages après les moissons ou avant les mois de forte production.",
+      },
+      {
+        titre: "Bâtiments d'élevage et fientes",
+        texte: "Autour des stabulations, des silos et des bâtiments de stockage, les oiseaux sont nombreux. Leurs fientes forment sur les modules des taches qui ombrent les cellules et ne partent pas à la pluie ; l'air humide et chargé de poussières des bâtiments d'élevage accélère aussi l'encrassement des toitures.",
+      },
+      {
+        titre: "Lisières boisées et ombre",
+        texte: "Le pays d'Ouche et la vallée de l'Avre sont très boisés : près d'un tiers du territoire de Pullay est en forêt. Feuilles, ombre portée et humidité des lisières entretiennent mousses et dépôts organiques sur les toitures et les panneaux proches.",
+      },
+    ],
+    typologies: [
+      "Centrales photovoltaïques au sol de l'Eure, de l'Orne et de l'Eure-et-Loir",
+      "Hangars agricoles photovoltaïques de la plaine de Saint-André et du pays d'Ouche",
+      "Stabulations, bâtiments d'élevage et de stockage en bac acier ou fibres-ciment",
+      "Toitures en ardoise et en petite tuile plate",
+      "Maisons à pans de bois et façades en brique, en silex ou en grison",
+      "Bardages de bâtiments d'activité et d'entrepôts",
+      "Toitures photovoltaïques industrielles et logistiques",
+      "Ombrières photovoltaïques de parkings",
+    ],
+    quartiers: [
+      "Centre historique", "Saint-Martin", "Francheville",
+    ],
+    communes: [
+      "Pullay", "Les Barils", "Mandres", "Saint-Christophe-sur-Avre", "Saint-Victor-sur-Avre",
+      "Bourth", "Tillières-sur-Avre", "Rueil-la-Gadelière", "Breteuil", "Rugles",
+      "L'Aigle", "Évreux", "Dreux", "Chartres", "Bernay", "Mortagne-au-Perche",
+    ],
+    faq: [
+      {
+        q: "Qui nettoie les panneaux solaires des professionnels autour de Verneuil-sur-Avre ?",
+        r: "Ellipsys Solutions, entreprise basée à Montpellier, avec un point d'appui dans le sud de l'Eure, autour de Verneuil-sur-Avre, où sont basés son robot et ses drones. Nous nettoyons les centrales au sol, toujours au robot, les toitures photovoltaïques de hangars agricoles et de bâtiments d'activité, par robot jusqu'à 25° de pente et par drone au-delà, et les ombrières de parking. L'eau est filtrée, sans détergent ni haute pression. Nos chantiers documentés, 143 000 m² de centrales au sol, se trouvent en Haute-Garonne et en Saône-et-Loire ; en Normandie, nous intervenons sur projet.",
+      },
+      {
+        q: "Intervenez-vous à Pullay et dans les communes voisines de Verneuil-sur-Avre ?",
+        r: "Oui. Pullay, Les Barils, Mandres, Saint-Christophe-sur-Avre et Saint-Victor-sur-Avre sont à quelques kilomètres de Verneuil-sur-Avre et font partie de nos tournées, comme Breteuil, Rugles, Bourth ou Tillières-sur-Avre. Hangars agricoles, bâtiments d'élevage, toitures et panneaux solaires y sont traités pendant la même période de présence, sans déplacement spécifique.",
+      },
+      {
+        q: "Combien de temps votre équipe reste-t-elle dans le sud de l'Eure ?",
+        r: "L'équipe s'installe dans le secteur de Verneuil-sur-Avre par séjours de trois semaines à un mois ; son camion et ses équipements y sont basés. Pendant ce temps, elle enchaîne plusieurs sites dans un rayon d'une soixantaine de kilomètres : L'Aigle, Évreux, Dreux, Chartres, Bernay, Mortagne-au-Perche, Breteuil, Rugles. Indiquez dans votre demande de devis la commune et la surface : nous vous proposons une date dans la tournée en cours ou la suivante.",
+      },
+      {
+        q: "Faites-vous le démoussage de toiture par drone dans l'Eure ?",
+        r: "Oui. Le drone applique un produit biocide autorisé, choisi selon le support (ardoise, tuile plate, fibres-ciment, bac acier), par des applicateurs certifiés Certibiocide, sans que personne ne monte sur le toit. Le climat humide du sud de l'Eure favorise les mousses sur les versants nord : un traitement à l'automne, suivi d'un hydrofuge si besoin, limite leur retour. Sur les bâtiments agricoles antérieurs à juillet 1997, un repérage amiante est exigé avant travaux.",
+      },
+      {
+        q: "Comment nettoyez-vous les panneaux solaires d'un hangar agricole en Normandie ?",
+        r: "Sans marcher sur la couverture, souvent en plaques fragiles. Le robot travaille directement sur le champ de panneaux jusqu'à 25° de pente ; au-delà, ou sur les pans difficiles d'accès, nous passons par drone. L'eau est filtrée, sans détergent ni produit chimique, ce qui compte au-dessus d'un bâtiment d'élevage ou d'un stockage de grain. Le passage est calé avec l'exploitation, après les moissons et hors des périodes de chantier.",
+      },
+      {
+        q: "Nettoyez-vous les centrales photovoltaïques au sol dans l'Eure, l'Orne et l'Eure-et-Loir ?",
+        r: "Oui, sur projet. Toutes les centrales sont nettoyées au robot, rangée par rangée, pendant que le reste du site continue de produire, avec une équipe habilitée B0-H0-H0V et un plan de prévention établi avec l'exploitant. La présence de l'équipe dans le sud de l'Eure permet d'enchaîner plusieurs centrales d'un même portefeuille dans une seule tournée. Une thermographie par drone peut compléter le nettoyage pour distinguer salissure et vrai défaut.",
+      },
+      {
+        q: "La pluie normande ne suffit-elle pas à nettoyer les panneaux solaires ?",
+        r: "Non. Une pluie fine et fréquente retire une partie de la poussière sèche, mais pas les fientes, les pollens collants ni le film qui se forme près des bâtiments agricoles et des routes. En séchant, elle laisse aussi des traces minérales. Avant de recommander un nettoyage, nous partons de vos données de production pour vérifier qu'il se justifie.",
+      },
+    ],
+  },
 };
 
 /** Toutes les villes disposant d'un contenu local enrichi */
