@@ -71,7 +71,7 @@ export default function Page() {
         {
           titre: "Un encrassement plus sévère qu'en centrale au sol",
           texte:
-            "La perte moyenne due à l'encrassement se situe entre 4 et 7 % dans le monde selon l'AIE PVPS, et peut atteindre 20 à 30 % dans les environnements contraignants : poussières de process, axes routiers, cultures voisines, sable saharien.",
+            "La perte moyenne due à l'encrassement se situe entre 3 et 5 % dans le monde selon l'AIE PVPS, et peut atteindre 20 à 30 % dans les environnements contraignants : poussières de process, axes routiers, cultures voisines, sable saharien.",
         },
         {
           titre: "Eau filtrée, garanties préservées",

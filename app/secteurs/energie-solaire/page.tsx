@@ -66,7 +66,7 @@ export default async function SolaireSecteurPage() {
     },
     {
       title: isEn ? "Annual contracts, yield optimised over the long term" : "Contrats annuels, rendement optimisé sur le long terme",
-      desc: isEn ? "1 to 2 scheduled visits for optimised year-round yield. According to IEA PVPS, natural soiling reduces output by 4 to 7% per year. During Saharan sand episodes, the loss climbs to 30%. Our intervention pays for itself within weeks." : "1 à 2 passages programmés pour un rendement optimisé toute l'année. Selon l'AIE PVPS, un encrassement naturel réduit la production de 4 à 7% par an. Lors des épisodes de sables sahariens, la perte grimpe jusqu'à 30%. Notre intervention se rentabilise en quelques semaines.",
+      desc: isEn ? "1 to 2 scheduled visits for optimised year-round yield. According to IEA PVPS, natural soiling reduces output by 3 to 5% per year. During Saharan sand episodes, the loss climbs to 30%. Our intervention pays for itself within weeks." : "1 à 2 passages programmés pour un rendement optimisé toute l'année. Selon l'AIE PVPS, un encrassement naturel réduit la production de 3 à 5 % par an. Lors des épisodes de sables sahariens, la perte grimpe jusqu'à 30%. Notre intervention se rentabilise en quelques semaines.",
     },
   ];
 
@@ -124,8 +124,8 @@ export default async function SolaireSecteurPage() {
               </h2>
               <p className="text-slate-600 leading-relaxed mb-6">
                 {isEn
-                  ? <>According to IEA PVPS, natural <strong>soiling</strong> reduces output by <strong>4 to 7%</strong> per year. During Saharan sand episodes, the loss climbs to <strong>30%</strong>. On a 1 MWp array, this represents thousands of euros in lost revenue every month. Our intervention pays for itself within weeks.</>
-                  : <>Selon l&apos;AIE PVPS, un <strong>encrassement</strong> naturel réduit la production de <strong>4 à 7%</strong> par an. Lors des épisodes de sables sahariens, la perte grimpe jusqu&apos;à <strong>30%</strong>. Sur un parc de 1 MWc, cela représente des milliers d&apos;euros de revenus perdus chaque mois. Notre intervention se rentabilise en quelques semaines.</>}
+                  ? <>According to IEA PVPS, natural <strong>soiling</strong> reduces output by <strong>3 to 5%</strong> per year. During Saharan sand episodes, the loss climbs to <strong>30%</strong>. On a 1 MWp array, this represents thousands of euros in lost revenue every month. Our intervention pays for itself within weeks.</>
+                  : <>Selon l&apos;AIE PVPS, un <strong>encrassement</strong> naturel réduit la production de <strong>3 à 5 %</strong> par an. Lors des épisodes de sables sahariens, la perte grimpe jusqu&apos;à <strong>30%</strong>. Sur un parc de 1 MWc, cela représente des milliers d&apos;euros de revenus perdus chaque mois. Notre intervention se rentabilise en quelques semaines.</>}
               </p>
               <div className="bg-[#0e2f52]/5 border border-[#0e2f52]/20 rounded-2xl p-5 flex items-start gap-4">
                 <span className="text-amber-500 text-4xl font-bold leading-none -mt-1 select-none shrink-0">&ldquo;</span>

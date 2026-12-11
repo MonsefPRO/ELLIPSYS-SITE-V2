@@ -1218,7 +1218,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Ce que cela signifie pour la rentabilité d'une centrale</h2>
 <p>Ces prix concernent les nouveaux projets lauréats : les centrales déjà en service conservent leur contrat. Mais ils dessinent la trajectoire du marché. Un MWh qui rapporte moins laisse moins de marge pour absorber les pertes de production.</p>
-<p>Or une partie de ces pertes est évitable. L'encrassement des modules (poussières, pollen, fientes, sable saharien) coûte en moyenne 4 à 7 % de production selon l'AIE PVPS, et davantage à proximité de cultures, d'axes routiers ou du littoral.</p>
+<p>Or une partie de ces pertes est évitable. L'encrassement des modules (poussières, pollen, fientes, sable saharien) coûte 3 à 5 % de la production photovoltaïque annuelle mondiale selon l'AIE PVPS, et davantage à proximité de cultures, d'axes routiers ou du littoral.</p>
 
 <h2>Un ordre de grandeur</h2>
 <p>Prenons une centrale de 10 MWc dans le Sud de la France, qui produit environ 14 000 MWh par an. Avec 5 % de pertes dues à l'encrassement :</p>
@@ -1241,7 +1241,7 @@ export const blogPosts: BlogPost[] = [
 <h3>Le prix de 61 €/MWh s'applique-t-il aux centrales existantes ?</h3>
 <p>Non. Il correspond au prix moyen des projets lauréats de la dernière période d'appel d'offres. Les centrales en service restent rémunérées selon leur propre contrat. Ce chiffre indique en revanche la direction du marché pour les nouveaux projets.</p>
 <h3>Combien de production l'encrassement fait-il perdre ?</h3>
-<p>En moyenne 4 à 7 % selon l'AIE PVPS, avec de fortes variations selon l'environnement : un site entouré de cultures, proche d'une route très fréquentée ou du littoral s'encrasse plus vite qu'un site isolé.</p>
+<p>3 à 5 % de la production photovoltaïque annuelle mondiale selon l'AIE PVPS, avec de fortes variations selon l'environnement : un site entouré de cultures, proche d'une route très fréquentée ou du littoral s'encrasse plus vite qu'un site isolé.</p>
 <h3>Comment savoir si un nettoyage est rentable ?</h3>
 <p>En comparant le coût de l'intervention à l'énergie récupérée. Les données de supervision permettent de mesurer l'écart de production avant et après nettoyage, à ensoleillement comparable, et donc de chiffrer le gain réel.</p>
 
@@ -1406,7 +1406,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <h2>Un été sec, une perte de rendement qui s'accumule en silence</h2>
 <p>Contrairement à un panneau cassé ou un onduleur en panne, un panneau solaire encrassé continue de produire. C'est précisément ce qui rend le problème invisible : la centrale fonctionne, la production tombe simplement, un peu chaque semaine, sans alarme ni signal.</p>
-<p>Après un été comme celui que nous venons de traverser en Occitanie, la combinaison est presque toujours la même : plusieurs mois sans grosse pluie, des épisodes de sable saharien, du pollen au printemps, et la poussière ambiante qui se dépose progressivement sur les modules. La perte moyenne mondiale se situe entre <strong>4 et 7 %</strong> (source AIE PVPS), mais elle peut atteindre <strong>20 à 30 %</strong> dans les environnements les plus contraignants : zones littorales (sel), agricoles (poussières de récolte) ou à proximité d'axes routiers et de plateformes industrielles.</p>
+<p>Après un été comme celui que nous venons de traverser en Occitanie, la combinaison est presque toujours la même : plusieurs mois sans grosse pluie, des épisodes de sable saharien, du pollen au printemps, et la poussière ambiante qui se dépose progressivement sur les modules. La perte moyenne mondiale se situe entre <strong>3 et 5 %</strong> (source AIE PVPS), mais elle peut atteindre <strong>20 à 30 %</strong> dans les environnements les plus contraignants : zones littorales (sel), agricoles (poussières de récolte) ou à proximité d'axes routiers et de plateformes industrielles.</p>
 
 <h2>Pourquoi la pluie ne résout pas le problème</h2>
 <p>Beaucoup de propriétaires et d'exploitants comptent sur les pluies d'automne pour « nettoyer » naturellement leurs panneaux. En réalité, la pluie rince superficiellement mais laisse des dépôts minéraux, et n'enlève ni les fientes d'oiseaux, ni les résidus de pollen collés, ni les dépôts sahariens les plus tenaces. Sur une installation en légère pente ou peu inclinée, l'eau de pluie stagne même parfois et aggrave localement l'encrassement.</p>
@@ -1503,7 +1503,7 @@ export const blogPosts: BlogPost[] = [
 <p>Le nettoyage par drone permet de traiter des <strong>grandes hauteurs et de longues linéaires de façade sans échafaudage ni nacelle</strong>, donc sans immobiliser une partie du site ni bloquer les accès poids lourds.</p>
 
 <h2>Les panneaux solaires en toiture : un rendement qui s'érode en silence</h2>
-<p>Sur un site industriel, les panneaux photovoltaïques sont exposés à un cocktail particulièrement salissant : poussières de process, films gras liés aux gaz d'échappement et à la circulation, poussières agricoles en périphérie, et sable saharien plusieurs fois par an en Occitanie. Là où la perte moyenne mondiale se situe entre 4 et 7 % (AIE PVPS), elle peut atteindre <strong>20 à 30 % dans ces environnements contraignants</strong>.</p>
+<p>Sur un site industriel, les panneaux photovoltaïques sont exposés à un cocktail particulièrement salissant : poussières de process, films gras liés aux gaz d'échappement et à la circulation, poussières agricoles en périphérie, et sable saharien plusieurs fois par an en Occitanie. Là où la perte moyenne mondiale se situe entre 3 et 5 % (AIE PVPS), elle peut atteindre <strong>20 à 30 % dans ces environnements contraignants</strong>.</p>
 <p>Le problème, c'est que cette perte est <strong>invisible</strong> : la centrale continue de produire, simplement moins bien. Sur une grande toiture, quelques pourcents de rendement représentent un manque à gagner réel, chaque mois, sur toute l'année.</p>
 <p>Notre robot de nettoyage traite les grandes surfaces de panneaux à un rythme de <strong>1 200 m²/h</strong>, à l'eau filtrée et sans détergent, sans rayer les cellules et sans annuler les garanties constructeur.</p>
 
