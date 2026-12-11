@@ -22,7 +22,7 @@
   "/nettoyage-facade-drone": "2026-12-07",
   "/prestations": "2026-12-09",
   "/prestations/nettoyage-solaire": "2026-12-11",
-  "/prestations/traitement-toiture": "2026-12-07",
+  "/prestations/traitement-toiture": "2026-12-11",
   "/prestations/nettoyage-facade": "2026-11-02",
   "/prestations/thermographie": "2026-11-04",
   "/prestations/nuisibles": "2026-12-11",
@@ -73,5 +73,6 @@
   "/intervention/carcassonne": "2026-12-11",
   "/intervention/agde": "2026-12-11",
   "/intervention/verneuil-sur-avre": "2026-12-11",
+  "/intervention/herault-34": "2026-12-11",
   "/blog": "2026-12-09"
 }
