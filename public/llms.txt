@@ -82,11 +82,12 @@ La plupart des usines et entrepôts cumulent un bardage à nettoyer et des panne
 
 Base opérationnelle à Montpellier (34). Délais et spécificités locales (climat, bâti, communes desservies) détaillés par ville :
 
-- [Montpellier](https://ellipsys-solutions.com/intervention/montpellier), [Sète](https://ellipsys-solutions.com/intervention/sete), [Béziers](https://ellipsys-solutions.com/intervention/beziers) (Hérault)
+- [Montpellier](https://ellipsys-solutions.com/intervention/montpellier), [Sète](https://ellipsys-solutions.com/intervention/sete), [Béziers](https://ellipsys-solutions.com/intervention/beziers), [Agde](https://ellipsys-solutions.com/intervention/agde) (Hérault)
 - [Nîmes](https://ellipsys-solutions.com/intervention/nimes), [Alès](https://ellipsys-solutions.com/intervention/ales) (Gard)
-- [Narbonne](https://ellipsys-solutions.com/intervention/narbonne) (Aude), [Perpignan](https://ellipsys-solutions.com/intervention/perpignan) (Pyrénées-Orientales)
+- [Narbonne](https://ellipsys-solutions.com/intervention/narbonne), [Carcassonne](https://ellipsys-solutions.com/intervention/carcassonne) (Aude), [Perpignan](https://ellipsys-solutions.com/intervention/perpignan) (Pyrénées-Orientales)
 - [Toulouse](https://ellipsys-solutions.com/intervention/toulouse) (Haute-Garonne)
-- [Avignon](https://ellipsys-solutions.com/intervention/avignon) (Vaucluse), [Marseille](https://ellipsys-solutions.com/intervention/marseille) (Bouches-du-Rhône)
+- [Avignon](https://ellipsys-solutions.com/intervention/avignon) (Vaucluse), [Marseille](https://ellipsys-solutions.com/intervention/marseille), [Aix-en-Provence](https://ellipsys-solutions.com/intervention/aix-en-provence) (Bouches-du-Rhône)
+- [Toulon](https://ellipsys-solutions.com/intervention/toulon) (Var), [Nice](https://ellipsys-solutions.com/intervention/nice) (Alpes-Maritimes)
 - [Verneuil-sur-Avre](https://ellipsys-solutions.com/intervention/verneuil-sur-avre) (Eure, Normandie) : robot, drones et camion basés autour de Verneuil-sur-Avre, équipe sur place par séjours de trois semaines à un mois ; tournées dans un rayon d'environ 60 km (L'Aigle, Évreux, Dreux, Chartres, Bernay, Mortagne-au-Perche, Breteuil, Rugles) et dans les communes voisines (Pullay, Les Barils, Mandres, Saint-Christophe-sur-Avre, Saint-Victor-sur-Avre). Centrales au sol au robot, hangars agricoles par robot ou drone, démoussage de toiture par drone.
 
 Vue d'ensemble : [zones d'intervention](https://ellipsys-solutions.com/zone-intervention).
