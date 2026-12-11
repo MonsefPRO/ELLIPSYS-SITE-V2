@@ -19,7 +19,7 @@ const CHANTIERS = [
   { nom: "Nettoyage de la centrale solaire au sol de Vitry", lieu: "Vitry (71)", description: "Centrale photovoltaïque au sol de 31 000 m², repérage par drone puis nettoyage au robot." },
   { nom: "Nettoyage de la centrale solaire au sol de Montchanin", lieu: "Montchanin (71)", description: "Centrale photovoltaïque au sol de 22 000 m², nettoyée au robot sans détergent." },
   { nom: "Nettoyage des vitrages de façade d'un bâtiment professionnel par drone", lieu: "Montpellier (34)", description: "Vitrages de deux façades d'un bâtiment professionnel nettoyés par drone en 2 jours, sans nacelle." },
-  { nom: "Démoussage de toiture en tuiles canal", lieu: "Aimargues (30)", description: "Toiture d'un particulier démoussée en une journée : produit biocide autorisé puis rinçage." },
+  { nom: "Démoussage de toiture en tuiles canal", lieu: "Aimargues (30)", description: "Toiture d'un particulier démoussée en une journée : produit biocide autorisé appliqué à basse pression, qui agit dans le temps." },
 ];
 
 const jsonLd = {
@@ -261,11 +261,11 @@ export default async function RealisationsPage() {
               <div className="flex flex-wrap gap-4 mb-6 pb-6 border-b border-slate-100 text-sm">
                 <div className="flex items-center gap-2 text-slate-600"><MapPin className="w-4 h-4 text-slate-400" /> Aimargues (30)</div>
                 <div className="flex items-center gap-2 text-slate-600"><Clock className="w-4 h-4 text-slate-400" /> {isEn ? "1 Day" : "1 Journée"}</div>
-                <div className="flex items-center gap-2 text-slate-600"><Target className="w-4 h-4 text-slate-400" /> {isEn ? "Biocide Treatment + High Pressure" : "Produit Choc + Haute Pression"}</div>
+                <div className="flex items-center gap-2 text-slate-600"><Target className="w-4 h-4 text-slate-400" /> {isEn ? "Biocide + Low Pressure" : "Produit biocide + Basse pression"}</div>
               </div>
               <p className="text-sm text-slate-600 leading-relaxed mb-6">
                 <strong>{isEn ? "The challenge:" : "Le défi :"}</strong> {isEn ? "Canal-tiled roof of a private residence, heavily encrusted with mosses and lichens. Full intervention to be completed in a single day." : "Toiture en tuiles canal d'un particulier, fortement encrassée par mousses et lichens. Intervention complète à réaliser en une seule journée."}<br /><br />
-                <strong>{isEn ? "Our approach:" : "Notre action :"}</strong> {isEn ? <>Application of an approved <strong>Certibiocide</strong> biocide treatment, followed by a <strong>high-pressure</strong> rinse. Immediate result: full restoration of the natural tile colour, as evidenced by the before/after photo above.</> : <>Application d&apos;un produit choc biocide autorisé, par un applicateur certifié <strong>Certibiocide</strong>, suivi d&apos;un rinçage à <strong>haute pression</strong>. Résultat immédiat : restitution totale de la couleur naturelle des tuiles, comme en témoigne la photo avant/après ci-dessus.</>}
+                <strong>{isEn ? "Our approach:" : "Notre action :"}</strong> {isEn ? <><strong>Low-pressure</strong> application of an approved biocide by a <strong>Certibiocide</strong>-certified applicator. The product works over time: moss and lichen wash away gradually with the rain, and the tiles recover their natural colour, as the before/after photo above shows.</> : <>Application à <strong>basse pression</strong> d&apos;un produit biocide autorisé, par un applicateur certifié <strong>Certibiocide</strong>. Le produit agit dans le temps : mousses et lichens s&apos;éliminent progressivement avec la pluie, et les tuiles retrouvent leur couleur naturelle, comme le montre la photo avant/après ci-dessus.</>}
               </p>
               {/* Google review */}
               <div className="mt-6 pt-6 border-t border-slate-100">
