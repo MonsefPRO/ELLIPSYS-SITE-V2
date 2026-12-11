@@ -20,29 +20,28 @@ export function generateStaticParams() {
 }
 export const dynamicParams = false;
 
+// Photos de nos propres interventions uniquement (11/12/2026 : les photos Unsplash montraient
+// Auckland, la Thaïlande, la Grèce, un portrait, la tour Eiffel… retirées).
 const cityImages: Record<string, string> = {
   "montpellier": "/images/montpellier.webp",
   "nimes": "/images/nimes.webp",
   "marseille": "/images/marseille.webp",
   "paris": "/images/paris.webp",
   "lyon": "/images/lyon.webp",
-  "bordeaux": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=1920&q=80",
   "toulouse": "/images/toulouse.webp",
-  "nice": "https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?auto=format&fit=crop&w=1920&q=80",
+  "nice": "/images/drone-toiture-intervention.webp",
   // Photos locales : les anciennes URL Unsplash d'Avignon, Aix, Perpignan,
   // Montauban et Béziers renvoyaient 404, celle de Narbonne pesait 1,5 Mo.
   "avignon": "/images/secteur-syndic.webp",
   "aix-en-provence": "/images/drone-toiture-intervention.webp",
-  "toulon": "https://images.unsplash.com/photo-1593529467220-9d721ceb9a78?auto=format&fit=crop&w=1920&q=80",
+  "toulon": "/images/drone-toiture-intervention.webp",
   "perpignan": "/images/thermographie-solaire.webp",
   "montauban": "/images/Toiture.webp",
-  "sete": "https://images.unsplash.com/photo-1507699622108-4be3abd695ad?auto=format&fit=crop&w=1920&q=80",
+  "sete": "/images/drone-toiture-intervention.webp",
   "beziers": "/images/accueil.webp",
   "narbonne": "/images/Bannerindustrie.webp",
-  "ales": "https://images.unsplash.com/photo-1504214208698-ea1916a2195a?auto=format&fit=crop&w=1920&q=80",
-  "arles": "https://images.unsplash.com/photo-1549144511-f099e773c147?auto=format&fit=crop&w=1920&q=80",
-  "lunel": "https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?auto=format&fit=crop&w=1920&q=80",
-  "agde": "https://images.unsplash.com/photo-1507699622108-4be3abd695ad?auto=format&fit=crop&w=1920&q=80",
+  "agde": "/images/drone-toiture-intervention.webp",
+  "lunel": "/images/demoussage-toiture-eimargues.webp",
 };
 
 const DEFAULT_IMAGE = "/images/Toiture.webp";
@@ -50,7 +49,7 @@ const DEFAULT_IMAGE = "/images/Toiture.webp";
 // Maillage entre pages ville : uniquement des villes enrichies (indexables).
 const VILLES_VOISINES: Record<string, string[]> = {
   "montpellier": ["castelnau-le-lez", "sete", "nimes", "beziers", "agde"],
-  "nimes": ["avignon", "ales", "montpellier", "marseille"],
+  "nimes": ["avignon", "ales", "montpellier", "lunel", "marseille"],
   "beziers": ["narbonne", "agde", "sete", "montpellier", "carcassonne"],
   "sete": ["montpellier", "agde", "beziers", "nimes"],
   "perpignan": ["narbonne", "carcassonne", "beziers", "toulouse"],
@@ -64,7 +63,8 @@ const VILLES_VOISINES: Record<string, string[]> = {
   "nice": ["toulon", "aix-en-provence", "marseille"],
   "carcassonne": ["narbonne", "toulouse", "perpignan", "beziers"],
   "agde": ["beziers", "sete", "montpellier", "narbonne"],
-  "castelnau-le-lez": ["montpellier", "sete", "agde", "beziers"],
+  "castelnau-le-lez": ["montpellier", "lunel", "sete", "agde", "beziers"],
+  "lunel": ["montpellier", "castelnau-le-lez", "nimes", "sete"],
   // Normandie : aucune ville enrichie voisine, le bloc ne s'affiche pas.
   "verneuil-sur-avre": [],
 };

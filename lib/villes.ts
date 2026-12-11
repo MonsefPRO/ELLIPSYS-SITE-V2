@@ -1197,6 +1197,75 @@ export const VILLES: Record<string, VilleData> = {
     ],
   },
 
+  lunel: {
+    slug: "lunel",
+    nom: "Lunel",
+    departement: "Hérault",
+    codeDept: "34",
+    region: "Occitanie",
+    delai: "Sous 48 h",
+    accroche: "Entre Vidourle et vignes du muscat : toitures, façades et panneaux solaires nettoyés par drone et robot, sans échafaudage ni nacelle.",
+    titreSeo: "Démoussage toiture et façade par drone à Lunel",
+    descriptionSeo:
+      "Lunel (34) : démoussage de toiture, nettoyage de façades et de panneaux solaires par drone et robot, du centre ancien aux villas. Devis sous 24 h.",
+    intro: [
+      "Lunel est à une trentaine de kilomètres à l'est de Montpellier, par la RN 113 ou par l'A9 (sortie 27). La commune touche le Gard : Aimargues est sa voisine, de l'autre côté du Vidourle. C'est à Aimargues que nous avons démoussé en une journée la toiture en tuiles canal d'une maison de particulier, avec un produit biocide autorisé appliqué à basse pression, qui agit dans le temps.",
+      "Lunel compte 26 623 habitants au recensement de 2023, et plus de la moitié des logements sont des maisons, selon l'INSEE. Un tiers des résidences principales date des années 1971 à 1990 : ce sont les villas et les lotissements autour du centre, dont les toitures ont aujourd'hui plus de trente-cinq ans. Le centre ancien est plus vieux encore. Le canal, achevé au XVIIIe siècle, a fait la prospérité de la ville et laissé des hôtels particuliers ; la tour des Prisons et la maison dite de Philippe le Bel sont inscrites aux monuments historiques, et les halles en brique et métal datent du début du XXe siècle.",
+      "Ici, c'est l'eau qui fait l'encrassement. Les épisodes méditerranéens d'automne et les crues du Vidourle, comme celle de septembre 2002, détrempent les toitures ; sur les versants nord, qui sèchent mal, mousses et lichens s'installent. Autour de la ville, le vignoble du muscat de Lunel et les zones d'activités de la Barthelasse, de Camp Miaulaire et des Fournels comptent des hangars et des bâtiments dont certains portent des panneaux solaires, que la poussière et le sable saharien encrassent. Nous les nettoyons au robot jusqu'à 25° de pente, au drone au-delà, à l'eau filtrée et sans détergent.",
+      "Nous mobilisons une équipe sous 48 h en règle générale (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant). Le devis est gratuit et établi sous 24 h.",
+    ],
+    facteurs: [
+      {
+        titre: "Crues et épisodes méditerranéens",
+        texte: "Lunel a fait l'objet de dix-neuf arrêtés de catastrophe naturelle, dont les inondations de 2002, 2014 et 2021, selon Géorisques. Après ces pluies, une couverture qui sèche mal se colonise vite de mousses.",
+      },
+      {
+        titre: "Villas des années 1970 et 1980",
+        texte: "Un tiers des résidences principales date de 1971 à 1990. Leurs tuiles ont vieilli : un nettoyeur haute pression arracherait leur surface, alors que le traitement par drone ne demande à personne de marcher dessus.",
+      },
+      {
+        titre: "Centre ancien et monuments inscrits",
+        texte: "Dans les abords de la tour des Prisons et de la maison dite de Philippe le Bel, un ravalement ou un changement de teinte passe par l'avis de l'Architecte des Bâtiments de France. Le nettoyage se fait à basse pression, sans abraser les façades.",
+      },
+      {
+        titre: "Sécheresses et sols qui bougent",
+        texte: "Des arrêtés de catastrophe naturelle pour sécheresse ont été pris en 2017, 2019 et 2022. Les mouvements du sol peuvent fissurer les façades : une inspection par drone les repère avant un nettoyage, sans échafaudage.",
+      },
+    ],
+    typologies: [
+      "Villas et lotissements des années 1970 à 1990",
+      "Hôtels particuliers du centre ancien",
+      "Maisons de ville autour des halles",
+      "Copropriétés et résidences",
+      "Hangars agricoles du vignoble du muscat de Lunel",
+      "Bâtiments d'activité de la Barthelasse, de Camp Miaulaire et des Fournels",
+    ],
+    quartiers: ["Centre ancien", "Pont de Lunel", "La Barthelasse", "Camp Miaulaire", "Les Fournels", "Luneland"],
+    communes: ["Lunel-Viel", "Marsillargues", "Saint-Just", "Saturargues", "Saint-Nazaire-de-Pézan", "Villetelle", "Entre-Vignes", "Boisseron", "Saint-Sériès", "Saussines", "Aimargues", "Gallargues-le-Montueux"],
+    faq: [
+      {
+        q: "Qui fait le démoussage de toiture par drone à Lunel ?",
+        r: "Ellipsys Solutions, basée au 159 rue de Thor à Montpellier. Le drone pulvérise un produit biocide autorisé, appliqué par des applicateurs certifiés Certibiocide, sans que personne ne marche sur les tuiles. Les mousses meurent puis se détachent avec les pluies, au fil des semaines. Tout près, à Aimargues, nous avons traité ainsi une toiture en tuiles canal en une journée.",
+      },
+      {
+        q: "Faut-il l'avis de l'Architecte des Bâtiments de France dans le centre de Lunel ?",
+        r: "Deux ensembles sont inscrits aux monuments historiques : celui du château des Gaucelm, avec la tour des Prisons et l'ancienne halle aux poissons, et la maison dite de Philippe le Bel. Dans leurs abords, en règle générale dans un rayon de 500 m, les travaux qui modifient l'aspect extérieur d'un bâtiment sont soumis à l'avis de l'Architecte des Bâtiments de France. Un simple nettoyage ne change en principe pas l'aspect ; un ravalement ou un changement de teinte, si. Renseignez-vous auprès du service urbanisme de la mairie avant l'intervention.",
+      },
+      {
+        q: "Nettoyez-vous les panneaux solaires des hangars viticoles et agricoles ?",
+        r: "Oui. Le robot nettoie les toitures photovoltaïques jusqu'à 25° de pente, le drone au-delà, à l'eau filtrée, sans détergent ni haute pression. Toutes les centrales au sol sont nettoyées au robot. Un à deux passages par an suffisent en général, selon l'encrassement.",
+      },
+      {
+        q: "Que faire de sa toiture après une crue ou de fortes pluies ?",
+        r: "La laisser sécher. Une inspection par drone permet ensuite de repérer les tuiles déplacées ou cassées et les gouttières encombrées, sans monter sur le toit. Le démoussage se fait par temps sec et sans vent fort ; l'hydrofuge, en option, s'applique sur une toiture propre et sèche et la protège 5 à 8 ans selon l'exposition.",
+      },
+      {
+        q: "Quel délai pour une intervention à Lunel ?",
+        r: "Lunel est à une trentaine de kilomètres de notre base de Montpellier. Nous mobilisons une équipe sous 48 h en règle générale (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant), avec un devis gratuit établi sous 24 h.",
+      },
+    ],
+  },
+
   // ────────────────────────────────────────────────────────────────────────
   "verneuil-sur-avre": {
     slug: "verneuil-sur-avre",
@@ -1297,7 +1366,7 @@ export const VILLES_ENRICHIES = Object.keys(VILLES);
  * les URLs existantes et le maillage, mais volontairement non listées ailleurs.
  */
 export const VILLES_LEGACY = [
-  "paris", "lyon", "bordeaux", "montauban", "arles", "lunel",
+  "paris", "lyon", "bordeaux", "montauban", "arles",
 ];
 
 /**

@@ -202,7 +202,7 @@ export default function Herault34Page() {
                 protocole: "Produit choisi pour les supports exposés au sel ; aucune dérive du produit vers les étangs ; contrôle des zingueries et faîtages sur les photos.",
               },
               {
-                secteur: <>Métropole : <Link href="/intervention/montpellier" className={lien}>Montpellier</Link>, <Link href="/intervention/castelnau-le-lez" className={lien}>Castelnau-le-Lez</Link>, Lunel, Mauguio</>,
+                secteur: <>Métropole : <Link href="/intervention/montpellier" className={lien}>Montpellier</Link>, <Link href="/intervention/castelnau-le-lez" className={lien}>Castelnau-le-Lez</Link>, <Link href="/intervention/lunel" className={lien}>Lunel</Link>, Mauguio</>,
                 agression: "Sable saharien, pollution urbaine, ombre des pins et des platanes, versants nord des villas des années 1970 à 1990.",
                 protocole: "Démoussage puis hydrofuge sur les tuiles poreuses ; méthode adaptée aux secteurs protégés (ABF) de l'Écusson et des abords des monuments historiques.",
               },
@@ -310,6 +310,7 @@ export default function Herault34Page() {
             Pages détaillées :{" "}
             <Link href="/intervention/montpellier" className={lien}>Montpellier</Link>,{" "}
             <Link href="/intervention/castelnau-le-lez" className={lien}>Castelnau-le-Lez</Link>,{" "}
+            <Link href="/intervention/lunel" className={lien}>Lunel</Link>,{" "}
             <Link href="/intervention/beziers" className={lien}>Béziers</Link>,{" "}
             <Link href="/intervention/sete" className={lien}>Sète</Link>,{" "}
             <Link href="/intervention/agde" className={lien}>Agde</Link>. À Montpellier :{" "}
