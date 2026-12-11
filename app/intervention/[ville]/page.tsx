@@ -49,7 +49,7 @@ const DEFAULT_IMAGE = "/images/Toiture.webp";
 
 // Maillage entre pages ville : uniquement des villes enrichies (indexables).
 const VILLES_VOISINES: Record<string, string[]> = {
-  "montpellier": ["sete", "nimes", "beziers", "agde", "ales"],
+  "montpellier": ["castelnau-le-lez", "sete", "nimes", "beziers", "agde"],
   "nimes": ["avignon", "ales", "montpellier", "marseille"],
   "beziers": ["narbonne", "agde", "sete", "montpellier", "carcassonne"],
   "sete": ["montpellier", "agde", "beziers", "nimes"],
@@ -64,6 +64,7 @@ const VILLES_VOISINES: Record<string, string[]> = {
   "nice": ["toulon", "aix-en-provence", "marseille"],
   "carcassonne": ["narbonne", "toulouse", "perpignan", "beziers"],
   "agde": ["beziers", "sete", "montpellier", "narbonne"],
+  "castelnau-le-lez": ["montpellier", "sete", "agde", "beziers"],
   // Normandie : aucune ville enrichie voisine, le bloc ne s'affiche pas.
   "verneuil-sur-avre": [],
 };

@@ -99,6 +99,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/zone-intervention", priority: 0.7, changeFrequency: "monthly" },
     // Villes à contenu local enrichi (climat, bâti, communes, FAQ propres)
     { path: "/intervention/montpellier", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/intervention/castelnau-le-lez", priority: 0.7, changeFrequency: "monthly" },
     { path: "/intervention/nimes", priority: 0.7, changeFrequency: "monthly" },
     { path: "/intervention/beziers", priority: 0.7, changeFrequency: "monthly" },
     { path: "/intervention/sete", priority: 0.7, changeFrequency: "monthly" },

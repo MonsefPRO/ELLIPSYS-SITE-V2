@@ -1124,6 +1124,79 @@ export const VILLES: Record<string, VilleData> = {
     ],
   },
 
+  "castelnau-le-lez": {
+    slug: "castelnau-le-lez",
+    nom: "Castelnau-le-Lez",
+    departement: "Hérault",
+    codeDept: "34",
+    region: "Occitanie",
+    delai: "Sous 48 h",
+    accroche: "Pins, berges du Lez et copropriétés récentes : toitures, façades et panneaux solaires nettoyés par drone et robot, sans échafaudage.",
+    titreSeo: "Démoussage toiture par drone à Castelnau-le-Lez",
+    descriptionSeo:
+      "Castelnau-le-Lez (34) : démoussage de toiture, façades de copropriété et panneaux solaires nettoyés par drone et robot, sans échafaudage. Devis sous 24 h.",
+    intro: [
+      "Castelnau-le-Lez touche Montpellier au nord-est : le Lez marque sa limite ouest, et la ligne 2 du tramway la traverse par l'avenue de l'Europe, avec huit stations, de Charles de Gaulle à Georges Pompidou. La zone d'activités Castelnau 2000 jouxte le quartier du Millénaire, où se trouve notre base du 159 rue de Thor : c'est l'une des communes les plus proches de notre équipe.",
+      "La commune a beaucoup grandi : 26 058 habitants au recensement de 2023, et la moitié des résidences principales construites entre 2006 et 2020, selon l'INSEE. Près de deux logements sur trois sont des appartements. Les écoquartiers du Mas de Rochet et du domaine de Caylus et le quartier Eurêka côtoient les maisons du Devois, aménagé à partir de la fin des années 1980, et le centre historique groupé autour de l'église Saint-Jean-Baptiste, classée monument historique en 1911. Pour un syndic, le drone nettoie une façade enduite ou une toiture sans échafaudage ni nacelle à installer devant la résidence.",
+      "Le cadre végétal fait une bonne part de l'encrassement : les allées de pins des grands domaines comme Verchant, le bois de Caylus au nord, la ripisylve des berges du Lez. Aiguilles, pollens et ombre entretiennent l'humidité sur les tuiles des versants nord, où mousses et lichens s'installent. Sur un panneau solaire, ces dépôts forment un film que la pluie, rare l'été, ne retire pas. Nous démoussons par drone avec un produit biocide autorisé, appliqué par des applicateurs certifiés Certibiocide, et nous nettoyons les panneaux solaires au robot jusqu'à 25° de pente, au drone au-delà, à l'eau filtrée et sans détergent.",
+      "Comme à Montpellier, nous mobilisons rapidement une équipe (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant). Le devis est gratuit et établi sous 24 h.",
+    ],
+    facteurs: [
+      {
+        titre: "Pins et ripisylve du Lez",
+        texte: "Aiguilles de pin et feuilles s'accumulent dans les gouttières et entre les tuiles, où elles retiennent l'eau. Sur les versants à l'ombre, la mousse s'y installe et gagne toute la couverture si on la laisse faire.",
+      },
+      {
+        titre: "Épisodes méditerranéens",
+        texte: "Les pluies intenses d'automne, que cite le document communal sur les risques majeurs (DICRIM), détrempent les toitures en quelques heures. Une couverture qui sèche mal, à l'ombre ou orientée au nord, se colonise plus vite.",
+      },
+      {
+        titre: "Retrait-gonflement des argiles",
+        texte: "Le même document signale le retrait-gonflement des argiles, qui peut fissurer les façades. Avant un nettoyage, une inspection par drone repère fissures et décollements d'enduit, sans échafaudage.",
+      },
+      {
+        titre: "Sable saharien",
+        texte: "Les épisodes de poussière saharienne déposent une pellicule ocre sur les panneaux solaires et les façades claires. Nous la retirons à basse pression, sans abraser l'enduit.",
+      },
+    ],
+    typologies: [
+      "Copropriétés récentes aux façades enduites",
+      "Maisons individuelles du Devois",
+      "Centre historique autour de l'église Saint-Jean-Baptiste",
+      "Écoquartiers du Mas de Rochet et du domaine de Caylus",
+      "Bâtiments d'activité de Castelnau 2000, de La Garrigue et de l'Aube Rouge",
+      "Toitures photovoltaïques de maisons et de bâtiments d'activité",
+    ],
+    quartiers: ["Centre historique", "Le Devois", "Caylus", "Mas de Rochet", "Sablassou", "Eurêka"],
+    communes: ["Montpellier", "Clapiers", "Jacou", "Le Crès", "Saint-Aunès", "Montferrier-sur-Lez", "Prades-le-Lez", "Teyran", "Vendargues", "Assas", "Saint-Clément-de-Rivière"],
+    faq: [
+      {
+        q: "Qui fait le démoussage de toiture par drone à Castelnau-le-Lez ?",
+        r: "Ellipsys Solutions, basée au 159 rue de Thor à Montpellier, tout près de Castelnau. Le drone pulvérise un produit biocide autorisé, appliqué par des applicateurs certifiés Certibiocide, sans que personne ne marche sur les tuiles. Les mousses meurent puis se détachent avec les pluies, au fil des semaines. L'hydrofuge, en option, s'applique sur une toiture propre et sèche et la protège 5 à 8 ans selon l'exposition.",
+      },
+      {
+        q: "Faut-il l'avis de l'Architecte des Bâtiments de France près de l'église Saint-Jean-Baptiste ?",
+        r: "L'église est classée monument historique depuis 1911. Dans ses abords, en règle générale dans un rayon de 500 m, les travaux qui modifient l'aspect extérieur d'un bâtiment sont soumis à l'avis de l'Architecte des Bâtiments de France. Un simple nettoyage ne change en principe pas l'aspect ; un ravalement ou un changement de teinte, si. Renseignez-vous auprès du service urbanisme de la mairie avant l'intervention.",
+      },
+      {
+        q: "Pouvez-vous intervenir près des berges du Lez ?",
+        r: "Oui. Le Lez est un site Natura 2000. Près de l'eau, nous appliquons le produit selon les conditions d'emploi de son étiquette, par temps sec et sans vent fort, en évitant tout ruissellement vers le cours d'eau. Les panneaux solaires sont nettoyés à l'eau filtrée, sans détergent.",
+      },
+      {
+        q: "Nettoyez-vous les façades des copropriétés à Castelnau-le-Lez ?",
+        r: "Oui. Près de deux logements sur trois sont des appartements à Castelnau-le-Lez, selon l'INSEE. Le drone nettoie les façades enduites, les bardages et les vitrages en hauteur sans nacelle ni échafaudage. Nous calons l'intervention avec le syndic, qui reçoit un rapport photographique avant et après.",
+      },
+      {
+        q: "Qui nettoie les panneaux solaires à Castelnau-le-Lez ?",
+        r: "Ellipsys Solutions, pour les particuliers comme pour les bâtiments d'activité de Castelnau 2000, de La Garrigue ou de l'Aube Rouge. Sur toiture, le robot travaille jusqu'à 25° de pente, le drone au-delà, à l'eau filtrée, sans détergent ni haute pression. Un à deux passages par an suffisent en général, selon l'encrassement. Nos centrales documentées, 143 000 m² au sol, se trouvent en Haute-Garonne et en Saône-et-Loire.",
+      },
+      {
+        q: "Quel délai pour une intervention à Castelnau-le-Lez ?",
+        r: "Castelnau-le-Lez touche Montpellier, où se trouve notre base. Nous mobilisons une équipe sous 48 h en règle générale (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant), avec un devis gratuit établi sous 24 h.",
+      },
+    ],
+  },
+
   // ────────────────────────────────────────────────────────────────────────
   "verneuil-sur-avre": {
     slug: "verneuil-sur-avre",
