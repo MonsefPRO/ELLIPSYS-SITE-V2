@@ -239,6 +239,8 @@ const jsonLd = {
       },
       // Profils officiels : permettent à Google de relier explicitement le site
       // à l'entité. À compléter au fur et à mesure des citations obtenues.
+      // Fiche Google Business Profile (lien direct par identifiant cid, vérifié le 12/12/2026).
+      "hasMap": "https://www.google.com/maps?cid=1566841947507814679",
       "sameAs": [
         "https://www.linkedin.com/company/ellipsys-solutions-drones",
         "https://www.instagram.com/ellipsysolutionsdrone/",
@@ -246,7 +248,8 @@ const jsonLd = {
         "https://www.facebook.com/profile.php?id=61588550468356",
         "https://annuaire-entreprises.data.gouv.fr/entreprise/ellipsys-solutions-999957533",
         "https://www.pagesjaunes.fr/pros/65377841",
-        "https://www.youtube.com/@ellipsyssolutions"
+        "https://www.youtube.com/@ellipsyssolutions",
+        "https://www.google.com/maps?cid=1566841947507814679"
       ],
     },
     {
