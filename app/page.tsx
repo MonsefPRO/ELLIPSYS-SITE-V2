@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   // Title absolu : le nom complet de la marque doit figurer sur l'accueil
   // (requêtes « ellipsys » et « ellipsys-solutions.com » mal classées en GSC).
   // Montpellier ajouté le 11/12/2026 : l'accueil est la page reliée à la fiche Google, la ville y renforce la pertinence locale.
-  title: { absolute: "Nettoyage solaire et toiture par drone Montpellier | Ellipsys Solutions" },
-  description: "Ellipsys Solutions nettoie panneaux solaires, toitures et façades par drone et robot, sans échafaudage. Pilotes DGAC, base à Montpellier. Devis 24 h.",
+  title: { absolute: "Nettoyage centrales et ombrières solaires Montpellier | Ellipsys" },
+  description: "Ellipsys Solutions nettoie centrales au sol et ombrières photovoltaïques par robot et drone, à l'eau filtrée. Pilotes DGAC, base à Montpellier. Devis 24 h.",
   alternates: {
     canonical: "https://ellipsys-solutions.com",
   },
@@ -49,7 +49,7 @@ export default async function HomePage() {
 
   /* ── PILLARS ─────────────────────────────────────────────── */
   const pillars = [
-    { href: "/prestations/nettoyage-solaire", icon: Sun, image: "/images/solairebanner.webp",
+    { href: "/nettoyage-centrale-solaire", icon: Sun, image: "/images/solairebanner.webp",
       title: isEn ? "Solar Farm Cleaning" : "Nettoyage de Parc Photovoltaïque",
       desc: isEn
         ? <span>Restoring the output of your photovoltaic farms using ground-based and aerial robotics.</span>
@@ -114,6 +114,8 @@ export default async function HomePage() {
                 <li><strong>Prevent material failures:</strong> Debris accumulation creates local overheating that damages the installation. Regular maintenance also frequently satisfies insurance contract requirements.</li>
               </ol>
               <Link href="/prestations/nettoyage-solaire" className="inline-flex items-center gap-1 text-brand-orange-500 font-semibold hover:underline">➔ View our solar cleaning solutions</Link>
+              <Link href="/nettoyage-centrale-solaire" className="flex w-fit items-center gap-1 text-brand-orange-500 font-semibold hover:underline">➔ Solar farm cleaning</Link>
+              <Link href="/nettoyage-ombrieres-photovoltaiques" className="flex w-fit items-center gap-1 text-brand-orange-500 font-semibold hover:underline">➔ Solar carport cleaning</Link>
             </div>
           ),
         },
@@ -196,6 +198,8 @@ export default async function HomePage() {
                 <li><strong>Prévenir les avaries matérielles :</strong> L&apos;accumulation de débris crée des surchauffes locales qui endommagent l&apos;installation. Un entretien régulier répond d&apos;ailleurs souvent aux exigences de votre contrat d&apos;assurance.</li>
               </ol>
               <Link href="/prestations/nettoyage-solaire" className="inline-flex items-center gap-1 text-brand-orange-500 font-semibold hover:underline">➔ Voir nos solutions de nettoyage solaire</Link>
+              <Link href="/nettoyage-centrale-solaire" className="flex w-fit items-center gap-1 text-brand-orange-500 font-semibold hover:underline">➔ Nettoyage de centrale et parc solaire</Link>
+              <Link href="/nettoyage-ombrieres-photovoltaiques" className="flex w-fit items-center gap-1 text-brand-orange-500 font-semibold hover:underline">➔ Nettoyage d&apos;ombrières photovoltaïques</Link>
             </div>
           ),
         },
