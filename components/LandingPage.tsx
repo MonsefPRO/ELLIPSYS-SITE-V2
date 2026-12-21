@@ -104,7 +104,7 @@ export default function LandingPage(p: LandingPageProps) {
       {/* ─── HERO : titre + formulaire visible sans défilement ─────────── */}
       <section className="relative pt-24 pb-14 lg:pt-28 lg:pb-20 overflow-hidden">
         <div className="absolute inset-0">
-          <Image src={p.heroImage} alt={p.heroAlt} fill priority sizes="100vw" className="object-cover" />
+          <Image src={p.heroImage} alt={p.heroAlt} fill priority fetchPriority="high" sizes="100vw" className="object-cover" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#0e2f52]/95 via-[#0e2f52]/85 to-[#0e2f52]/60" />
         </div>
 

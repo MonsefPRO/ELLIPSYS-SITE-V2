@@ -238,12 +238,8 @@ const jsonLd = {
           },
         ],
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "reviewCount": "5",
-        "bestRating": "5",
-      },
+      // aggregateRating retiré le 21/12/2026 : Google ignore les avis qu'une entreprise
+      // déclare sur son propre site, et le balisage doit refléter des avis visibles.
       // Profils officiels : permettent à Google de relier explicitement le site
       // à l'entité. À compléter au fur et à mesure des citations obtenues.
       // Fiche Google Business Profile (lien direct par identifiant cid, vérifié le 11/12/2026).
@@ -270,7 +266,7 @@ const jsonLd = {
       "description":
         "Nettoyage, Inspection et Maintenance par Drone et Robot en Europe",
       "publisher": { "@id": "https://ellipsys-solutions.com/#business" },
-      "inLanguage": ["fr-FR", "en-GB"],
+      "inLanguage": "fr-FR",
     },
   ],
 };

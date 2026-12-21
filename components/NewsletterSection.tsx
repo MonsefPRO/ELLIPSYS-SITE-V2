@@ -117,7 +117,7 @@ export default function NewsletterSection() {
             </p>
 
             {/* Headline */}
-            <h2 className="text-4xl lg:text-5xl font-black text-white leading-tight mb-5">
+            <p className="text-4xl lg:text-5xl font-black text-white leading-tight mb-5 [word-break:break-word]">
               {c.title}{" "}
               <span className="relative inline-block">
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange-400 via-amber-400 to-brand-orange-300">
@@ -126,7 +126,7 @@ export default function NewsletterSection() {
                 {/* Underline accent */}
                 <span className="absolute -bottom-1 left-0 right-0 h-0.5 bg-gradient-to-r from-brand-orange-500 to-amber-400 rounded-full opacity-60" />
               </span>
-            </h2>
+            </p>
 
             <p className="text-slate-400 text-base leading-relaxed mb-8 max-w-lg">
               {c.subtitle}

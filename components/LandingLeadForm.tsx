@@ -119,7 +119,7 @@ export default function LandingLeadForm({ service, serviceLabel, titre, soustitr
 
   return (
     <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-xl border border-slate-200">
-      <h3 className="text-xl sm:text-2xl font-black text-slate-900 mb-1">{titre}</h3>
+      <p className="text-xl sm:text-2xl font-black text-slate-900 mb-1 [word-break:break-word]">{titre}</p>
       <p className="text-sm text-slate-500 mb-6">{soustitre}</p>
 
       <form onSubmit={onSubmit} className="space-y-3">

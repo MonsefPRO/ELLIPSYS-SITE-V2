@@ -98,7 +98,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // SEO local
     { path: "/zone-intervention", priority: 0.7, changeFrequency: "monthly" },
     // Villes à contenu local enrichi (climat, bâti, communes, FAQ propres)
-    { path: "/intervention/montpellier", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/intervention/montpellier", priority: 0.8, changeFrequency: "monthly" },
     { path: "/intervention/castelnau-le-lez", priority: 0.7, changeFrequency: "monthly" },
     { path: "/intervention/lunel", priority: 0.7, changeFrequency: "monthly" },
     { path: "/intervention/nimes", priority: 0.7, changeFrequency: "monthly" },
@@ -139,6 +139,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/nettoyage-facade-vitree-drone": ["/images/SCUTUMFACADE.webp"],
     "/demoussage-toiture-montpellier": ["/images/demoussage-toiture-eimargues.webp"],
     "/demoussage-toiture-nimes": ["/images/demoussage-toiture-eimargues.webp"],
+    "/nettoyage-panneaux-solaires-montpellier": ["/images/robot-centrale-sol.jpg", "/images/avant-apres-panneaux.jpg"],
+    "/nettoyage-facade-montpellier": ["/images/apres facade.webp"],
+    "/hydrofuge-toiture-montpellier": ["/images/hydrofuge.jpg"],
+    "/inspection-toiture-drone-montpellier": ["/images/Drone.webp", "/images/toitsale.webp"],
+    "/intervention/montpellier": ["/images/montpellier.webp"],
   };
   const imagesOf = (path: string) =>
     IMAGES[path]?.map((src) => `${BASE}${encodeURI(src)}`);
