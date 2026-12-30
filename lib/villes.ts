@@ -19,7 +19,8 @@ export type VilleData = {
   departement: string;
   codeDept: string;
   region: string;
-  /** Délai de mobilisation réaliste depuis la base de Montpellier */
+  /** Délai de mobilisation depuis Montpellier. Pages avec « axe » : délai du photovoltaïque
+   *  au robot uniquement (Monsef, 30/12/2026), jamais une promesse pour le drone. */
   delai: string;
   /** Accroche courte pour la meta description (150 car. max une fois assemblée) */
   accroche: string;
@@ -59,13 +60,13 @@ export const VILLES: Record<string, VilleData> = {
     departement: "Hérault",
     codeDept: "34",
     region: "Occitanie",
-    delai: "Sous 48 h",
+    delai: "Sous 24 h",
     accroche: "Base opérationnelle Ellipsys. Devis sous 24 h sur Montpellier et les 31 communes de la Métropole.",
     titreSeo: "Nettoyage toiture, façade, solaire à Montpellier",
     descriptionSeo:
       "Montpellier (34), notre base : démoussage de toiture, nettoyage de façade et de panneaux solaires par drone, sans échafaudage. Devis sous 24 h.",
     intro: [
-      "Montpellier est notre base opérationnelle : nos drones et notre robot de nettoyage partent du 159 rue de Thor, ce qui nous permet d'intervenir sur toute la Métropole sans frais de déplacement et de mobiliser rapidement une équipe (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant). C'est aussi la ville où nous connaissons le mieux le bâti, et ses points faibles.",
+      "Montpellier est notre base opérationnelle : nos drones et notre robot de nettoyage partent du 159 rue de Thor, ce qui nous permet d'intervenir sur toute la Métropole sans frais de déplacement. Pour nettoyer des panneaux solaires au robot, nous mobilisons une équipe sous 24 h. Pour une toiture ou une façade traitée au drone, la date est fixée avec vous, une fois le vol déclaré en préfecture (au moins 10 jours ouvrés avant en zone habitée) et selon la météo. Montpellier est aussi la ville où nous connaissons le mieux le bâti, et ses points faibles.",
       "Le parc immobilier montpelliérain pose trois problèmes très concrets. Les toitures en tuile canal des villas des années 1970-1990, majoritaires de Grabels à Vendargues, sont fragiles : elles ne supportent ni la circulation d'un couvreur ni le nettoyage haute pression. Les façades en béton architectonique d'Antigone et les résidences récentes de Port Marianne s'encrassent vite sous l'effet combiné de la pollution urbaine et des vents de sud-est. Enfin, l'Occitanie est la première région photovoltaïque de France : la densité d'installations résidentielles et de centrales au sol autour de Montpellier est telle que la perte de rendement liée à l'encrassement représente un manque à gagner mesurable dès la première année.",
     ],
     facteurs: [
@@ -124,7 +125,7 @@ export const VILLES: Record<string, VilleData> = {
     departement: "Gard",
     codeDept: "30",
     region: "Occitanie",
-    delai: "Sous 72 h",
+    delai: "Sous 24 h",
     accroche: "Pierre calcaire, secteur sauvegardé, épisodes cévenols : un nettoyage doux, sans échafaudage.",
     titreSeo: "Nettoyage par drone à Nîmes, façades et toitures",
     descriptionSeo:
@@ -1172,7 +1173,7 @@ export const VILLES: Record<string, VilleData> = {
     departement: "Hérault",
     codeDept: "34",
     region: "Occitanie",
-    delai: "Sous 48 h",
+    delai: "Sous 24 h",
     accroche: "Pins, berges du Lez et copropriétés récentes : toitures, façades et panneaux solaires nettoyés par drone et robot, sans échafaudage.",
     titreSeo: "Démoussage toiture par drone à Castelnau-le-Lez",
     descriptionSeo:
@@ -1181,7 +1182,7 @@ export const VILLES: Record<string, VilleData> = {
       "Castelnau-le-Lez touche Montpellier au nord-est : le Lez marque sa limite ouest, et la ligne 2 du tramway la traverse par l'avenue de l'Europe, avec huit stations, de Charles de Gaulle à Georges Pompidou. La zone d'activités Castelnau 2000 jouxte le quartier du Millénaire, où se trouve notre base du 159 rue de Thor : c'est l'une des communes les plus proches de notre équipe.",
       "La commune a beaucoup grandi : 26 058 habitants au recensement de 2023, et la moitié des résidences principales construites entre 2006 et 2020, selon l'INSEE. Près de deux logements sur trois sont des appartements. Les écoquartiers du Mas de Rochet et du domaine de Caylus et le quartier Eurêka côtoient les maisons du Devois, aménagé à partir de la fin des années 1980, et le centre historique groupé autour de l'église Saint-Jean-Baptiste, classée monument historique en 1911. Pour un syndic, le drone nettoie une façade enduite ou une toiture sans échafaudage ni nacelle à installer devant la résidence.",
       "Le cadre végétal fait une bonne part de l'encrassement : les allées de pins des grands domaines comme Verchant, le bois de Caylus au nord, la ripisylve des berges du Lez. Aiguilles, pollens et ombre entretiennent l'humidité sur les tuiles des versants nord, où mousses et lichens s'installent. Sur un panneau solaire, ces dépôts forment un film que la pluie, rare l'été, ne retire pas. Nous démoussons par drone avec un produit biocide autorisé, appliqué par des applicateurs certifiés Certibiocide, et nous nettoyons les panneaux solaires au robot jusqu'à 25° de pente, au drone au-delà, à l'eau filtrée et sans détergent.",
-      "Comme à Montpellier, nous mobilisons rapidement une équipe (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant). Le devis est gratuit et établi sous 24 h.",
+      "Comme à Montpellier, notre équipe est tout près. Pour nettoyer des panneaux solaires au robot, nous mobilisons une équipe sous 24 h. Pour une toiture ou une façade traitée au drone, la date est fixée avec vous, une fois le vol déclaré en préfecture (au moins 10 jours ouvrés avant en zone habitée) et selon la météo. Le devis est gratuit et établi sous 24 h.",
     ],
     facteurs: [
       {
@@ -1234,7 +1235,7 @@ export const VILLES: Record<string, VilleData> = {
       },
       {
         q: "Quel délai pour une intervention à Castelnau-le-Lez ?",
-        r: "Castelnau-le-Lez touche Montpellier, où se trouve notre base. Nous mobilisons une équipe sous 48 h en règle générale (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant), avec un devis gratuit établi sous 24 h.",
+        r: "Castelnau-le-Lez touche Montpellier, où se trouve notre base. Pour nettoyer des panneaux solaires au robot, nous mobilisons une équipe sous 24 h. Pour une toiture ou une façade traitée au drone, la date est fixée avec vous, une fois le vol déclaré en préfecture (au moins 10 jours ouvrés avant en zone habitée) et selon la météo. Le devis est gratuit et établi sous 24 h.",
       },
     ],
   },
@@ -1246,7 +1247,7 @@ export const VILLES: Record<string, VilleData> = {
     departement: "Hérault",
     codeDept: "34",
     region: "Occitanie",
-    delai: "Sous 48 h",
+    delai: "Sous 24 h",
     accroche: "Entre Vidourle et vignes du muscat : toitures, façades et panneaux solaires nettoyés par drone et robot, sans échafaudage ni nacelle.",
     titreSeo: "Démoussage toiture et façade par drone à Lunel",
     descriptionSeo:
@@ -1255,7 +1256,7 @@ export const VILLES: Record<string, VilleData> = {
       "Lunel est à une trentaine de kilomètres à l'est de Montpellier, par la RN 113 ou par l'A9 (sortie 27). La commune touche le Gard : Aimargues est sa voisine, de l'autre côté du Vidourle. C'est à Aimargues que nous avons démoussé en une journée la toiture en tuiles canal d'une maison de particulier, avec un produit biocide autorisé appliqué à basse pression, qui agit dans le temps.",
       "Lunel compte 26 623 habitants au recensement de 2023, et plus de la moitié des logements sont des maisons, selon l'INSEE. Un tiers des résidences principales date des années 1971 à 1990 : ce sont les villas et les lotissements autour du centre, dont les toitures ont aujourd'hui plus de trente-cinq ans. Le centre ancien est plus vieux encore. Le canal, achevé au XVIIIe siècle, a fait la prospérité de la ville et laissé des hôtels particuliers ; la tour des Prisons et la maison dite de Philippe le Bel sont inscrites aux monuments historiques, et les halles en brique et métal datent du début du XXe siècle.",
       "Ici, c'est l'eau qui fait l'encrassement. Les épisodes méditerranéens d'automne et les crues du Vidourle, comme celle de septembre 2002, détrempent les toitures ; sur les versants nord, qui sèchent mal, mousses et lichens s'installent. Autour de la ville, le vignoble du muscat de Lunel et les zones d'activités de la Barthelasse, de Camp Miaulaire et des Fournels comptent des hangars et des bâtiments dont certains portent des panneaux solaires, que la poussière et le sable saharien encrassent. Nous les nettoyons au robot jusqu'à 25° de pente, au drone au-delà, à l'eau filtrée et sans détergent.",
-      "Nous mobilisons une équipe sous 48 h en règle générale (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant). Le devis est gratuit et établi sous 24 h.",
+      "Pour nettoyer des panneaux solaires au robot, nous mobilisons une équipe sous 24 h. Pour une toiture ou une façade traitée au drone, la date est fixée avec vous, une fois le vol déclaré en préfecture (au moins 10 jours ouvrés avant en zone habitée) et selon la météo. Le devis est gratuit et établi sous 24 h.",
     ],
     facteurs: [
       {
@@ -1304,7 +1305,7 @@ export const VILLES: Record<string, VilleData> = {
       },
       {
         q: "Quel délai pour une intervention à Lunel ?",
-        r: "Lunel est à une trentaine de kilomètres de notre base de Montpellier. Nous mobilisons une équipe sous 48 h en règle générale (pour un vol de drone en zone habitée, ajoutez la déclaration en préfecture, au moins 10 jours ouvrés avant), avec un devis gratuit établi sous 24 h.",
+        r: "Lunel est à une trentaine de kilomètres de notre base de Montpellier. Pour nettoyer des panneaux solaires au robot, nous mobilisons une équipe sous 24 h. Pour une toiture ou une façade traitée au drone, la date est fixée avec vous, une fois le vol déclaré en préfecture (au moins 10 jours ouvrés avant en zone habitée) et selon la météo. Le devis est gratuit et établi sous 24 h.",
       },
     ],
   },

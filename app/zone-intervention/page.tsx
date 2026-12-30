@@ -38,14 +38,14 @@ export default async function ZoneInterventionPage() {
 
   const engagements = isEn
     ? [
-        <><strong>Intervention within 48h</strong> for emergencies (hornets)</>,
-        "Planned deployment within 1 to 2 weeks for projects",
+        <><strong>Solar panel cleaning by robot</strong>: a team within 24h around Montpellier and Nîmes</>,
+        "Drone work: date set once the flight is declared (10 working days in populated areas)",
         "Self-sufficient mobile units, no local logistic dependency",
         "Same quality protocol regardless of location",
       ]
     : [
-        <><strong>Intervention dans les 48h</strong> pour les urgences</>,
-        "Déploiement planifié sous 1 à 2 semaines pour les chantiers",
+        <><strong>Panneaux solaires au robot</strong> : une équipe sous 24 h, de Montpellier à Nîmes</>,
+        "Drone : date fixée après la déclaration de vol (10 jours ouvrés en zone habitée)",
         "Unités mobiles équipées, sans dépendance logistique locale",
         "Même protocole qualité quel que soit l'emplacement",
       ];

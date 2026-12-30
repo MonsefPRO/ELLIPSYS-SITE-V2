@@ -49,7 +49,9 @@ export function GET() {
     if (!v || slug === "paris") continue;
     const bloc = [
       `## ${v.nom} (${v.departement}, ${v.codeDept}) — ${BASE}/intervention/${v.slug}`,
-      `Délai d'intervention : ${v.delai}.`,
+      v.axe
+        ? "Délais : équipe sous 24 h pour le nettoyage de panneaux solaires au robot ; toiture et façade au drone sur date convenue, après déclaration de vol (au moins 10 jours ouvrés en zone habitée)."
+        : `Délai d'intervention : ${v.delai}.`,
       ...v.intro,
       v.facteurs.length ? "Facteurs d'encrassement locaux :\n" + v.facteurs.map((f) => `- ${f.titre} : ${f.texte}`).join("\n") : "",
       v.typologies.length ? "Bâtiments et installations traités :\n" + v.typologies.map((t) => `- ${t}`).join("\n") : "",

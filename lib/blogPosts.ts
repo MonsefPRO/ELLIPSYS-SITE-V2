@@ -368,7 +368,7 @@ export const blogPosts: BlogPost[] = [
 <p>Le détail des erreurs courantes figure dans notre guide <a href="/blog/nettoyer-panneaux-solaires-karcher-eau-osmosee-methode">Kärcher, eau osmosée, savon : ce qui marche et ce qui abîme</a>.</p>
 
 <h2>Qui nettoie les panneaux solaires sur le littoral, de Perpignan à Nice ?</h2>
-<p>Ellipsys Solutions, basée au 159 rue de Thor à Montpellier, nettoie les panneaux solaires des professionnels sur tout l'arc méditerranéen : sous 48 h autour de Montpellier, Sète et Agde, sous 72 h vers Perpignan et Narbonne, sous 5 jours ouvrés vers Marseille et Toulon, sous 10 jours ouvrés vers Nice, en regroupant les sites d'une même côte dans une seule tournée. Toutes nos centrales sont nettoyées au robot, avec une brosse rotative souple et de l'eau filtrée, sans détergent ni haute pression. Nos intervenants sont habilités B0-H0-H0V pour les travaux au voisinage d'installations électriques, et chaque intervention suit un plan de prévention établi avec l'exploitant.</p>
+<p>Ellipsys Solutions, basée au 159 rue de Thor à Montpellier, nettoie les panneaux solaires des professionnels sur tout l'arc méditerranéen : au robot, sous 24 h autour de Montpellier et sous 48 h vers Sète et Agde, sous 72 h vers Perpignan et Narbonne, sous 5 jours ouvrés vers Marseille et Toulon, sous 10 jours ouvrés vers Nice, en regroupant les sites d'une même côte dans une seule tournée. Toutes nos centrales sont nettoyées au robot, avec une brosse rotative souple et de l'eau filtrée, sans détergent ni haute pression. Nos intervenants sont habilités B0-H0-H0V pour les travaux au voisinage d'installations électriques, et chaque intervention suit un plan de prévention établi avec l'exploitant.</p>
 <p>Nos chantiers documentés, 143 000 m² de centrales au sol, se trouvent en Haute-Garonne (Miremont, Lapeyrouse-Fossat) et en Saône-et-Loire (Vitry, Montchanin) : voir nos <a href="/realisations">réalisations</a>. Sur le littoral, nous appliquons la même méthode, avec les mêmes pilotes.</p>
 
 <h2>Questions fréquentes</h2>
@@ -2470,7 +2470,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Tarifs</h2>
 <p>Chaque intervention est chiffrée sur <a href="/devis">devis gratuit</a>, selon la hauteur et l'accès au nid.</p>
-<p>Intervention disponible en Occitanie (Hérault, Gard, Aveyron, Pyrénées-Orientales...) et PACA. <strong>Délai d'intervention : moins de 48h en saison.</strong></p>
+<p>Intervention disponible en Occitanie (Hérault, Gard, Aveyron, Pyrénées-Orientales...) et PACA. Le délai dépend du lieu et des règles de vol : nous vous le confirmons au téléphone.</p>
 
 <h2>Ne pas attendre : les nids grossissent exponentiellement</h2>
 <p>Un nid de frelon asiatique peut contenir jusqu'à <strong>15 000 individus</strong> en fin de saison. Au printemps, un jeune nid ne compte que quelques dizaines d'ouvrières, l'intervention est alors rapide et peu coûteuse. En septembre, la situation est radicalement différente. Contactez-nous dès que vous repérez un nid ou une activité suspecte.</p>

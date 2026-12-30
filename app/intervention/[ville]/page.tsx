@@ -219,7 +219,7 @@ export default async function VillePage({ params }: Props) {
             <div className="container mx-auto px-4 max-w-5xl grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
               {[
                 { k: data.departement, v: `Département ${data.codeDept}` },
-                { k: data.delai, v: "Mobilisation (hors déclaration de vol)" },
+                { k: data.delai, v: axe ? "Équipe pour panneaux solaires (robot)" : "Mobilisation (hors déclaration de vol)" },
                 { k: "24 h", v: "Devis gratuit" },
                 { k: `${data.communes.length + 1}`, v: "Communes desservies" },
               ].map((s) => (
@@ -413,12 +413,12 @@ export default async function VillePage({ params }: Props) {
               </div>
               <div>
                 <h3 className="text-lg font-bold text-slate-900 mb-2">
-                  {isEn ? `Rapid response in ${villeName}` : `Intervention rapide à ${villeName}`}
+                  {isEn ? `Rapid response in ${villeName}` : axe ? `Nos délais à ${villeName}` : `Intervention rapide à ${villeName}`}
                 </h3>
                 <p className="text-slate-600 text-sm leading-relaxed">
                   {isEn
-                    ? <>Our teams are mobilisable <strong>{(data?.delai ?? "within 48h").toLowerCase()}</strong> in {villeName} and the surrounding area. Response and free quote within <strong>24h</strong>, guaranteed. A drone flight over a populated area must be declared to the prefecture at least <strong>10 working days</strong> in advance.</>
-                    : <>Nos équipes sont mobilisables <strong>{(data?.delai ?? "sous 48 h").toLowerCase()}</strong> sur {villeName} et son agglomération. Réponse et devis gratuit sous <strong>24 h</strong> garantis. Un vol de drone en zone habitée se déclare en préfecture au moins <strong>10 jours ouvrés</strong> avant.</>}
+                    ? axe ? <>For <strong>solar panel cleaning by robot</strong>, a team is mobilised within <strong>24h</strong>. For drone work on roofs and facades, the date is set with you: a flight over a populated area must be declared to the prefecture at least <strong>10 working days</strong> in advance. Free quote within <strong>24h</strong>.</> : <>Our teams are mobilisable <strong>{(data?.delai ?? "within 48h").toLowerCase()}</strong> in {villeName} and the surrounding area. Response and free quote within <strong>24h</strong>, guaranteed. A drone flight over a populated area must be declared to the prefecture at least <strong>10 working days</strong> in advance.</>
+                    : axe ? <><strong>Panneaux solaires, au robot :</strong> une équipe mobilisée sous <strong>24 h</strong>. <strong>Toiture et façade, au drone :</strong> date fixée avec vous, car un vol en zone habitée se déclare en préfecture au moins <strong>10 jours ouvrés</strong> avant. Devis gratuit sous <strong>24 h</strong>.</> : <>Nos équipes sont mobilisables <strong>{(data?.delai ?? "sous 48 h").toLowerCase()}</strong> sur {villeName} et son agglomération. Réponse et devis gratuit sous <strong>24 h</strong> garantis. Un vol de drone en zone habitée se déclare en préfecture au moins <strong>10 jours ouvrés</strong> avant.</>}
                 </p>
               </div>
             </div>

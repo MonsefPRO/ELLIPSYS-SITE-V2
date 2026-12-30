@@ -20,7 +20,7 @@ export const VILLES_MONTPELLIER_NIMES: Record<string, VilleData> = {
     departement: "Hérault",
     codeDept: "34",
     region: "Occitanie",
-    delai: "Sous 48 h",
+    delai: "Sous 24 h",
     accroche: "Village rond, Carnon et étang de l'Or : toitures et façades nettoyées par drone.",
     titreSeo: "Démoussage toiture et façade à Mauguio-Carnon",
     descriptionSeo:
@@ -45,7 +45,7 @@ export const VILLES_MONTPELLIER_NIMES: Record<string, VilleData> = {
       { q: "Peut-on démousser une toiture par drone à Mauguio, si près de l'aéroport ?", r: "Souvent oui, mais jamais sans vérification. L'aéroport Montpellier-Méditerranée est sur la commune : la hauteur de vol peut être réduite et l'accord du contrôle aérien nécessaire. Nous contrôlons votre adresse avant le devis définitif. Si le vol n'est pas possible, nous vous le disons." },
       { q: "L'air marin de Carnon abîme-t-il les toitures et les façades ?", r: "Il les encrasse plus vite. Le sel retient l'humidité, ce qui favorise les lichens sur les tuiles et les voiles blancs sur les enduits. Un rinçage à basse pression et un démoussage régulier suffisent le plus souvent ; l'hydrofuge est utile sur les tuiles devenues poreuses." },
       { q: "Faut-il une autorisation près de la motte de Mauguio ?", r: "La motte et son jardin sont protégés au titre des monuments historiques. Un simple nettoyage ne change en principe pas l'aspect du bâtiment. Un ravalement ou un hydrofuge coloré, si : dans ce cas, renseignez-vous auprès du service urbanisme de la mairie avant les travaux." },
-      { q: "Quel délai pour une intervention à Mauguio ou à Carnon ?", r: `Notre base est à Montpellier, à une dizaine de kilomètres. Nous mobilisons une équipe sous 48 h en règle générale (${DECLARATION}). Le devis est gratuit et établi sous 24 h.` },
+      { q: "Quel délai pour une intervention à Mauguio ou à Carnon ?", r: `Notre base est à Montpellier, à une dizaine de kilomètres. Pour une toiture ou une façade traitée au drone, la date est fixée avec vous, une fois le vol déclaré en préfecture (au moins 10 jours ouvrés avant en zone habitée) et selon la météo. Pour nettoyer des panneaux solaires au robot, nous mobilisons une équipe sous 24 h. Le devis est gratuit et établi sous 24 h.` },
     ],
   },
 
@@ -55,7 +55,7 @@ export const VILLES_MONTPELLIER_NIMES: Record<string, VilleData> = {
     departement: "Hérault",
     codeDept: "34",
     region: "Occitanie",
-    delai: "Sous 48 h",
+    delai: "Sous 24 h",
     accroche: "Entre le Lez et l'étang du Méjean : toitures et façades nettoyées par drone.",
     titreSeo: "Démoussage toiture et façade par drone à Lattes",
     descriptionSeo:
@@ -90,7 +90,7 @@ export const VILLES_MONTPELLIER_NIMES: Record<string, VilleData> = {
     departement: "Hérault",
     codeDept: "34",
     region: "Occitanie",
-    delai: "Sous 48 h",
+    delai: "Sous 24 h",
     accroche: "Vieux village de pierre et quartiers neufs : toitures et façades nettoyées par drone.",
     titreSeo: "Démoussage toiture, façade : St-Jean-de-Védas",
     descriptionSeo:
@@ -125,7 +125,7 @@ export const VILLES_MONTPELLIER_NIMES: Record<string, VilleData> = {
     departement: "Hérault",
     codeDept: "34",
     region: "Occitanie",
-    delai: "Sous 48 h",
+    delai: "Sous 24 h",
     accroche: "Villas sous les pins, au nord de Montpellier : démoussage de toiture par drone.",
     titreSeo: "Démoussage toiture par drone : St-Gély-du-Fesc",
     descriptionSeo:
@@ -150,7 +150,7 @@ export const VILLES_MONTPELLIER_NIMES: Record<string, VilleData> = {
       { q: "Ma maison est entourée de pins, le drone peut-il passer ?", r: "Dans la plupart des cas, oui. Le drone approche par le côté dégagé et travaille à distance de la couverture. Si des branches touchent le toit, une partie peut demander un élagage avant ou une autre méthode. Quelques photos de la maison suffisent pour vous répondre." },
       { q: "Tous les combien faut-il démousser une toiture sous les arbres ?", r: "Plutôt tous les 3 ans que tous les 5. L'ombre et les aiguilles accélèrent le retour des mousses. Un hydrofuge sur une toiture propre et sèche espace ces passages : il protège 5 à 8 ans selon l'exposition." },
       { q: "Le produit est-il dangereux pour le jardin ou les animaux ?", r: "Nous utilisons un produit biocide autorisé, à la dose de son étiquette, appliqué par des personnes certifiées Certibiocide. Par précaution, rentrez les animaux pendant l'intervention et jusqu'au séchage, et signalez-nous avant la date un bassin à poissons, un potager ou une cuve d'eau de pluie. La fiche du produit vous est remise avant l'intervention." },
-      { q: "Intervenez-vous dans les villages du Pic Saint-Loup ?", r: `Oui : Les Matelles, Le Triadou, Combaillaux, Assas, Guzargues, Saint-Mathieu-de-Tréviers et les communes voisines. Nous mobilisons une équipe sous 48 h en règle générale (${DECLARATION}).` },
+      { q: "Intervenez-vous dans les villages du Pic Saint-Loup ?", r: `Oui : Les Matelles, Le Triadou, Combaillaux, Assas, Guzargues, Saint-Mathieu-de-Tréviers et les communes voisines. Pour une toiture ou une façade traitée au drone, la date est fixée avec vous, une fois le vol déclaré en préfecture (au moins 10 jours ouvrés avant en zone habitée) et selon la météo. Pour nettoyer des panneaux solaires au robot, nous mobilisons une équipe sous 24 h.` },
     ],
   },
 
@@ -160,7 +160,7 @@ export const VILLES_MONTPELLIER_NIMES: Record<string, VilleData> = {
     departement: "Hérault",
     codeDept: "34",
     region: "Occitanie",
-    delai: "Sous 48 h",
+    delai: "Sous 24 h",
     accroche: "De Vendargues à Castries : maisons, copropriétés et entrepôts nettoyés par drone.",
     titreSeo: "Démoussage toiture, façade : Vendargues, Castries",
     descriptionSeo:
@@ -195,7 +195,7 @@ export const VILLES_MONTPELLIER_NIMES: Record<string, VilleData> = {
     departement: "Gard",
     codeDept: "30",
     region: "Occitanie",
-    delai: "Sous 48 h",
+    delai: "Sous 24 h",
     accroche: "Notre siège, et un chantier de toiture réel : démoussage par drone en Petite Camargue.",
     titreSeo: "Démoussage toiture par drone à Aimargues, Vauvert",
     descriptionSeo:
@@ -220,7 +220,7 @@ export const VILLES_MONTPELLIER_NIMES: Record<string, VilleData> = {
       { q: "Avez-vous déjà démoussé une toiture à Aimargues ?", r: "Oui, celle d'une maison de particulier en tuiles canal, traitée en une journée par drone, à basse pression et sans que personne ne monte sur le toit. Le avant/après est visible sur notre page réalisations." },
       { q: "Le mistral empêche-t-il de voler ?", r: "Certains jours, oui. Au-delà des limites du constructeur, nous reportons sans frais. Nous choisissons la date avec la météo et vous prévenons dès que le créneau est confirmé." },
       { q: "Intervenez-vous sur les mas et les bâtiments agricoles ?", r: "Oui : mas, caves, hangars et stabulations. Sur des plaques en fibres-ciment, personne ne doit marcher, et un repérage de l'amiante est demandé avant travaux si le permis de construire date d'avant le 1er juillet 1997." },
-      { q: "Couvrez-vous Vergèze, Vauvert et Aigues-Mortes ?", r: `Oui, ainsi que tous les villages entre Lunel et Nîmes. Nous mobilisons une équipe sous 48 h en règle générale (${DECLARATION}). À Aigues-Mortes, près des remparts, toute modification d'aspect passe par la mairie.` },
+      { q: "Couvrez-vous Vergèze, Vauvert et Aigues-Mortes ?", r: `Oui, ainsi que tous les villages entre Lunel et Nîmes. Pour une toiture ou une façade traitée au drone, la date est fixée avec vous, une fois le vol déclaré en préfecture (au moins 10 jours ouvrés avant en zone habitée) et selon la météo. Pour nettoyer des panneaux solaires au robot, nous mobilisons une équipe sous 24 h. À Aigues-Mortes, près des remparts, toute modification d'aspect passe par la mairie.` },
     ],
   },
 
@@ -230,7 +230,7 @@ export const VILLES_MONTPELLIER_NIMES: Record<string, VilleData> = {
     departement: "Gard",
     codeDept: "30",
     region: "Occitanie",
-    delai: "Sous 72 h",
+    delai: "Sous 24 h",
     accroche: "Cité médiévale au bord du Vidourle : toitures et façades nettoyées en douceur, par drone.",
     titreSeo: "Démoussage toiture et façade par drone, Sommières",
     descriptionSeo:

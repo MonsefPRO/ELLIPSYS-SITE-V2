@@ -26,7 +26,7 @@ export default function Page() {
           <span className="text-brand-orange-400">le rendement, mesuré</span>
         </>
       }
-      accroche="Sable saharien, pollens, sel marin : en Occitanie, le dépôt ne part pas à la pluie. Nous nettoyons par robot et par drone, sans arrêt de production, et nous mesurons la production avant et après pour objectiver le gain."
+      accroche="Sable saharien, pollens, sel marin : en Occitanie, le dépôt ne part pas à la pluie. Nous nettoyons par robot et par drone, sans arrêt de production, et nous mesurons la production avant et après pour objectiver le gain. Au robot, une équipe est mobilisée sous 24 h."
       heroImage="/images/robot-centrale-sol.jpg"
       heroAlt="Robot de nettoyage de panneaux solaires sur une centrale photovoltaïque en Occitanie"
       formTitre="Votre devis gratuit sous 24 h"

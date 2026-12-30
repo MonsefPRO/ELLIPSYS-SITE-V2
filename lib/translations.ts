@@ -255,7 +255,7 @@ export const translations = {
       },
       q4: {
         question: 'Quels sont vos délais d\'intervention ?',
-        answer: 'Nous proposons des interventions rapides, généralement sous 7 à 10 jours après validation du devis. En cas d\'urgence (nid de frelons, dégâts importants), nous pouvons intervenir sous 24 à 48 heures.'
+        answer: 'Pour des panneaux solaires au robot, une équipe est mobilisée sous 24 h autour de Montpellier. Au drone, la date est fixée après la déclaration de vol en préfecture, au moins 10 jours ouvrés avant en zone habitée.'
       },
       q5: {
         question: 'Le nettoyage par drone est-il sans risque pour mon bâtiment ?',
@@ -1101,7 +1101,7 @@ export const translations = {
       },
       q4: {
         question: 'What are your lead times for intervention?',
-        answer: 'We offer fast interventions, generally within 7 to 10 days after quote approval. In case of emergency (hornet nest, significant damage), we can intervene within 24 to 48 hours.'
+        answer: 'For solar panels cleaned by robot, a team is mobilised within 24h around Montpellier. For drone work, the date is set once the flight is declared to the prefecture, at least 10 working days ahead in populated areas.'
       },
       q5: {
         question: 'Is drone cleaning safe for my building?',
