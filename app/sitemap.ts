@@ -45,7 +45,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/nettoyage-panneaux-solaires-hangar-agricole", priority: 0.9, changeFrequency: "monthly" },
     { path: "/nettoyage-toiture-agricole", priority: 0.7, changeFrequency: "monthly" },
     { path: "/thermographie-panneaux-photovoltaiques-drone", priority: 0.9, changeFrequency: "monthly" },
-    // Guides publics démoussage et façade par drone (prix de marché, réglementation)
+    // Guides publics démoussage et façade par drone (facteurs de prix, réglementation)
     { path: "/prix-demoussage-toiture-drone", priority: 0.9, changeFrequency: "monthly" },
     { path: "/reglementation-demoussage-drone", priority: 0.9, changeFrequency: "monthly" },
     { path: "/nettoyage-facade-drone", priority: 0.9, changeFrequency: "monthly" },
@@ -73,8 +73,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Landing pages transactionnelles locales (aussi utilisées en Google Ads).
     // Contenu local + FAQ propres : elles servent en SEO même hors campagne.
     { path: "/demoussage-toiture-montpellier", priority: 0.9, changeFrequency: "monthly" },
-    { path: "/hydrofuge-toiture-montpellier", priority: 0.7, changeFrequency: "monthly" },
-    { path: "/demoussage-toiture-nimes", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/nettoyage-facade-nimes", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/hydrofuge-toiture-nimes", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/hydrofuge-toiture-montpellier", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/demoussage-toiture-nimes", priority: 0.9, changeFrequency: "monthly" },
     { path: "/demoussage-toiture-beziers", priority: 0.7, changeFrequency: "monthly" },
     { path: "/demoussage-toiture-toulouse", priority: 0.7, changeFrequency: "monthly" },
     { path: "/demoussage-toiture-marseille", priority: 0.7, changeFrequency: "monthly" },
@@ -99,6 +101,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/zone-intervention", priority: 0.7, changeFrequency: "monthly" },
     // Villes à contenu local enrichi (climat, bâti, communes, FAQ propres)
     { path: "/intervention/montpellier", priority: 0.8, changeFrequency: "monthly" },
+    // Axe Montpellier → Nîmes (30/12/2026)
+    { path: "/intervention/mauguio", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/intervention/lattes", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/intervention/saint-jean-de-vedas", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/intervention/saint-gely-du-fesc", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/intervention/vendargues", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/intervention/aimargues", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/intervention/sommieres", priority: 0.8, changeFrequency: "monthly" },
     { path: "/intervention/castelnau-le-lez", priority: 0.7, changeFrequency: "monthly" },
     { path: "/intervention/lunel", priority: 0.7, changeFrequency: "monthly" },
     { path: "/intervention/nimes", priority: 0.7, changeFrequency: "monthly" },

@@ -488,7 +488,7 @@ export const blogPosts: BlogPost[] = [
   <li>les <strong>contraintes d'exploitation</strong> : horaires, plan de prévention, coordination avec la maintenance ;</li>
   <li>le <strong>compte rendu</strong> attendu : photos avant/après, anomalies relevées.</li>
 </ul>
-<p>Quelques repères publics de marché, qui ne sont pas nos tarifs. La FD Cuma 81 affiche pour ses adhérents 0,72 € par m², plus 100 € de mise en place par chantier (juillet 2026). Selectra situe le nettoyage professionnel d'une installation résidentielle autour de 8 à 12 € par m². En Belgique, le comparateur Bobex donne 2 à 4 € par m². L'écart tient surtout à la surface traitée et au type de prestataire. Pour un site professionnel, seul un devis sur la surface, l'accès et l'encrassement réels donne un prix fiable.</p>
+<p>Pour un site professionnel, seul un devis sur la surface, l'accès et l'encrassement réels est fiable. Le nôtre est gratuit, établi sous 24 h : <a href="/devis">demandez-le ici</a>.</p>
 
 <h2>À quelle fréquence nettoyer ?</h2>
 <p>Il n'existe pas de fréquence universelle. L'AIE PVPS évalue les pertes dues à l'encrassement à 3 à 5 % de la production photovoltaïque annuelle mondiale, de l'ordre de 3 à 5 milliards d'euros (AIE PVPS, programme Task 13 sur l'encrassement), et recommande de comparer le coût d'un nettoyage à la valeur de l'énergie perdue. Photovoltaique.info, le centre de ressources animé par l'association HESPUL, conseille d'observer l'encrassement pendant les deux premières années avant de fixer une périodicité. En pratique, on compare la production d'une période à l'autre, à ensoleillement comparable, et on programme le passage avant la saison de forte production.</p>
@@ -533,14 +533,14 @@ export const blogPosts: BlogPost[] = [
 <h3>Robot ou drone : lequel choisir ?</h3>
 <p>Le robot pour les grandes surfaces continues jusqu'à 25° environ : centrales au sol, toitures industrielles, ombrières. Le drone pour les toitures hautes, les fortes pentes et les zones où le robot ne peut pas être posé. Les deux se combinent souvent sur un même site.</p>
 <h3>Combien coûte un nettoyage de panneaux solaires par robot ?</h3>
-<p>Le prix dépend de la surface, de l'accès, de la pente, de l'encrassement, de l'eau disponible et de la distance. À titre de repère public, la FD Cuma 81 affiche 0,72 € par m² plus 100 € de mise en place pour ses adhérents. Ce n'est pas notre tarif : nous établissons un devis sous 24 h.</p>
+<p>Le prix dépend de la surface, de l'accès, de la pente, de l'encrassement, de l'eau disponible et de la distance. Nous établissons un devis gratuit sous 24 h.</p>
 <h3>Qui nettoie les panneaux solaires par robot en France ?</h3>
 <p>Des prestataires spécialisés, des sociétés de maintenance photovoltaïque et, en milieu agricole, certaines Cuma. Ellipsys Solutions, basée à Montpellier, nettoie toutes ses centrales au robot et intervient partout en France sur projet, avec 143 000 m² de centrales au sol documentés.</p>
 
 <h2>Notre approche</h2>
 <p>Basés à Montpellier, nous nettoyons les panneaux solaires des professionnels par robot et par drone, à l'eau filtrée, sans détergent ni haute pression, et sans arrêt de production : centrales au sol, toitures industrielles et agricoles, ombrières, serres et centrales agrivoltaïques. Chaque chantier est préparé par un repérage, réalisé par nos pilotes certifiés DGAC. Découvrez notre offre de <a href="/prestations/nettoyage-solaire">nettoyage de panneaux solaires</a> et, pour les exploitants, de <a href="/nettoyage-robotise-centrale-photovoltaique">nettoyage robotisé de centrale photovoltaïque</a>.</p>
 <p><strong>Un site à nettoyer ? <a href="/devis">Demandez un devis</a>, établi sous 24 h selon la surface, l'accès et l'encrassement.</strong></p>
-<p><em>Sources : FD Cuma 81, document de présentation du service de nettoyage de panneaux photovoltaïques par robot (juillet 2026) ; AIE PVPS Task 13, rapport T13-21:2022 « Soiling Losses: Impact on the Performance of Photovoltaic Power Plants » (janvier 2023) ; BARPI, ministère de la Transition écologique, Flash ARIA « Photovoltaïque en toiture des installations industrielles et agricoles » (septembre 2025) ; code du travail, articles R.4512-2 à R.4512-7 ; photovoltaique.info (HESPUL), opérations de maintenance préventive ; Selectra, nettoyage de panneaux solaires ; Bobex, coût d'entretien des panneaux solaires (Belgique, 2026) ; fiches techniques de fabricants de robots de nettoyage ; AIE PVPS, page de synthèse du rapport T13-21:2022 (janvier 2023) ; SDES, tableau de bord solaire photovoltaïque, quatrième trimestre 2025 ; code du travail, article R.4544-9, et norme NF C 18-510.</em></p>
+<p><em>Sources : FD Cuma 81, document de présentation du service de nettoyage de panneaux photovoltaïques par robot (juillet 2026) ; AIE PVPS Task 13, rapport T13-21:2022 « Soiling Losses: Impact on the Performance of Photovoltaic Power Plants » (janvier 2023) ; BARPI, ministère de la Transition écologique, Flash ARIA « Photovoltaïque en toiture des installations industrielles et agricoles » (septembre 2025) ; code du travail, articles R.4512-2 à R.4512-7 ; photovoltaique.info (HESPUL), opérations de maintenance préventive ; fiches techniques de fabricants de robots de nettoyage ; AIE PVPS, page de synthèse du rapport T13-21:2022 (janvier 2023) ; SDES, tableau de bord solaire photovoltaïque, quatrième trimestre 2025 ; code du travail, article R.4544-9, et norme NF C 18-510.</em></p>
 `,
   },
   {
@@ -1540,7 +1540,7 @@ export const blogPosts: BlogPost[] = [
   <li><strong>Une caméra embarquée</strong> permet de contrôler le résultat en direct, y compris sur les parties hautes qu'on ne voit pas depuis le sol.</li>
   <li><strong>Aucun appui sur la surface</strong> : pas de tuile cassée, pas de vitrage rayé par une plateforme, pas de bardage enfoncé.</li>
 </ul>
-<p>Pour comparer les budgets et les délais façade par façade, voyez notre article <a href="/blog/nettoyage-facade-drone-vs-echafaudage">drone ou échafaudage pour une façade industrielle</a>.</p>
+<p>Pour comparer les méthodes et les délais façade par façade, voyez notre article <a href="/blog/nettoyage-facade-drone-vs-echafaudage">drone ou échafaudage pour une façade industrielle</a>.</p>
 
 <h2>Les limites du drone, à connaître avant de choisir</h2>
 <ul>
@@ -2128,7 +2128,7 @@ export const blogPosts: BlogPost[] = [
 <p>Lors de notre intervention sur une toiture en tuiles canal à Aimargues, le propriétaire avait une surface fortement encrassée depuis plusieurs années. En une seule journée d'intervention, sans aucune haute pression, le résultat était spectaculaire. Notre cliente Nathalie Gombart témoigne : <em>"Démoussage de ma toiture, elle est comme neuve !! Un personnel de qualité, compétent et agréable."</em></p>
 
 <h2>Combien coûte un démoussage de toiture professionnel en 2026 ?</h2>
-<p>Le prix dépend de la surface, de la pente, de l'état de la toiture et du choix démoussage seul ou avec hydrofuge. Nous ne publions pas de grille : chaque toiture est chiffrée sur <a href="/devis">devis gratuit</a>, sous 24 h. Pour vous faire une idée des prix pratiqués sur le marché, voyez notre page <a href="/prix-demoussage-toiture-drone">prix du démoussage par drone</a>. À mettre en perspective avec le coût d'une tuile fissurée ou d'une infiltration : facilement 2 000 à 10 000 €.</p>
+<p>Le prix dépend de la surface, de la pente, de l'état de la toiture et du choix démoussage seul ou avec hydrofuge. Nous ne publions pas de grille : chaque toiture est chiffrée sur <a href="/devis">devis gratuit</a>, sous 24 h. Pour comprendre ce qui fait varier un devis, voyez notre page <a href="/prix-demoussage-toiture-drone">prix du démoussage par drone</a>.</p>
 
 <h2>Questions fréquentes</h2>
 <h3>Peut-on démousser une toiture au nettoyeur haute pression ?</h3>
@@ -2268,9 +2268,8 @@ export const blogPosts: BlogPost[] = [
 <h3>1. L'échafaudage tubulaire</h3>
 <ul>
   <li><strong>Avantages</strong> : Stable, adaptable, permet de nombreuses interventions simultanées</li>
-  <li><strong>Inconvénients</strong> : Installation 2 à 5 jours, démontage 1 à 2 jours, emprise au sol totale (trottoir, parking bloqués), coût de location élevé (200-500 €/j pour un immeuble 4 étages), obligations réglementaires (arrêté de voirie, balisage, gardiennage)</li>
+  <li><strong>Inconvénients</strong> : Installation 2 à 5 jours, démontage 1 à 2 jours, emprise au sol totale (trottoir, parking bloqués), location à payer pendant toute la durée du chantier, obligations réglementaires (arrêté de voirie, balisage, gardiennage)</li>
   <li><strong>Délai total pour 2 façades de 500 m²</strong> : 8 à 15 jours</li>
-  <li><strong>Budget indicatif</strong> : 8 000 à 20 000 €</li>
 </ul>
 
 <h3>2. La nacelle élévatrice (PEMP)</h3>
@@ -2278,7 +2277,6 @@ export const blogPosts: BlogPost[] = [
   <li><strong>Avantages</strong> : Flexible, ne nécessite pas d'installation fixe</li>
   <li><strong>Inconvénients</strong> : Emprise au sol indispensable (5 à 10 m), inadaptée aux sites encombrés, coût de location et transport, risque de chute opérateur, instabilité en cas de vent &gt; 45 km/h</li>
   <li><strong>Délai total pour 2 façades de 500 m²</strong> : 4 à 7 jours</li>
-  <li><strong>Budget indicatif</strong> : 4 000 à 12 000 €</li>
 </ul>
 
 <h3>3. L'alpinisme industriel (cordistes)</h3>
@@ -2286,7 +2284,6 @@ export const blogPosts: BlogPost[] = [
   <li><strong>Avantages</strong> : Aucune emprise au sol, adaptable aux façades complexes</li>
   <li><strong>Inconvénients</strong> : Risque humain maximal, formations et certifications obligatoires, impossible par vent &gt; 72 km/h, coût élevé de la main-d'œuvre spécialisée, impossible sur certaines façades (toiture inaccessible, matériaux fragiles)</li>
   <li><strong>Délai total pour 2 façades de 500 m²</strong> : 3 à 6 jours</li>
-  <li><strong>Budget indicatif</strong> : 5 000 à 15 000 €</li>
 </ul>
 
 <h3>4. Le drone Chronos, méthode Ellipsys</h3>
@@ -2334,7 +2331,7 @@ export const blogPosts: BlogPost[] = [
 <p>Les bardages métalliques, les vitrages et les façades de bâtiments professionnels ou industriels. Le drone est moins adapté aux façades en fort surplomb, où un cordiste reste parfois la meilleure option.</p>
 
 <h2>Conclusion</h2>
-<p>En 2026, le drone n'est plus une curiosité technologique pour le nettoyage de façade : c'est une solution mature, réglementée, assurée, et économiquement compétitive. Sur la plupart des chantiers de façade en accès difficile, il divise le budget par 2 à 4 et les délais par 3 à 7.</p>
+<p>En 2026, le drone n'est plus une curiosité technologique pour le nettoyage de façade : c'est une solution mature, réglementée, assurée, et économiquement compétitive. Sur la plupart des chantiers de façade en accès difficile, il supprime l'échafaudage et raccourcit nettement les délais.</p>
 <p>Ellipsys est pilote de drone certifié DGAC, assuré en responsabilité civile professionnelle, et intervient partout en France. Demandez votre devis, réponse sous 24h.</p>
     `,
   },

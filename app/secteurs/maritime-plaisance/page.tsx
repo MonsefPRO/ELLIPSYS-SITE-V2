@@ -36,7 +36,7 @@ export default async function MaritimePage() {
     {
       icon: Shield, color: "text-brand-orange-500", bg: "bg-brand-orange-50",
       title: isEn ? "Pontoons and metal structures" : "Pontons et structures métalliques",
-      desc: isEn ? "Regular desalination to prevent accelerated corrosion. A regular preventive intervention costs ten times less than a structural restoration." : "Dessalage régulier pour prévenir la corrosion accélérée. Une intervention préventive régulière coûte dix fois moins qu'une restauration structurelle.",
+      desc: isEn ? "Regular desalination to prevent accelerated corrosion. Regular preventive care avoids a heavy structural restoration." : "Dessalage régulier pour prévenir la corrosion accélérée. Une intervention préventive régulière coûte dix fois moins qu'une restauration structurelle.",
     },
     {
       icon: CheckCircle2, color: "text-amber-500", bg: "bg-amber-50",
@@ -94,7 +94,7 @@ export default async function MaritimePage() {
         </div>
       </section>
 
-      <ExpertQuoteSide quote={isEn ? "Sea salt does not wait. A regular preventive intervention costs ten times less than a structural restoration. We protect your infrastructure before corrosion becomes irreversible." : "Le sel marin n'attend pas. Une intervention préventive régulière coûte dix fois moins cher qu'une restauration structurelle. Nous protégeons vos infrastructures avant que la corrosion ne devienne irréversible."} />
+      <ExpertQuoteSide quote={isEn ? "Sea salt does not wait. Regular preventive care avoids a heavy structural restoration. We protect your infrastructure before corrosion becomes irreversible." : "Le sel marin n'attend pas. Un entretien préventif régulier évite une lourde restauration structurelle. Nous protégeons vos infrastructures avant que la corrosion ne devienne irréversible."} />
 
       {/* SECTION 1 : INTRO IMAGE SPLIT */}
       <section className="py-20 bg-white">
@@ -130,7 +130,7 @@ export default async function MaritimePage() {
                 <span className="text-blue-500 text-4xl font-bold leading-none -mt-1 select-none shrink-0">&ldquo;</span>
                 <div>
                   <p className="text-xs font-black text-blue-500 uppercase tracking-widest mb-2">{isEn ? "Expert Opinion" : "Avis Expert"}</p>
-                  <p className="text-slate-700 text-sm leading-relaxed italic">{isEn ? "Sea salt does not wait. A regular preventive intervention costs ten times less than a structural restoration. We protect your infrastructure before corrosion becomes irreversible." : "Le sel marin n'attend pas. Une intervention préventive régulière coûte dix fois moins cher qu'une restauration structurelle. Nous protégeons vos infrastructures avant que la corrosion ne devienne irréversible."}</p>
+                  <p className="text-slate-700 text-sm leading-relaxed italic">{isEn ? "Sea salt does not wait. Regular preventive care avoids a heavy structural restoration. We protect your infrastructure before corrosion becomes irreversible." : "Le sel marin n'attend pas. Un entretien préventif régulier évite une lourde restauration structurelle. Nous protégeons vos infrastructures avant que la corrosion ne devienne irréversible."}</p>
                 </div>
               </div>
             </div>

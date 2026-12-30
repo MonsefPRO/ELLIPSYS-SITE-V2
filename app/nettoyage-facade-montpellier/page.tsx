@@ -25,7 +25,7 @@ export default function Page() {
           <span className="text-brand-orange-400">sans échafaudage ni nacelle</span>
         </>
       }
-      accroche="Enduit, pierre, crépi, bardage : nous ravalons votre façade par drone, sans monter d'échafaudage, sans immobiliser la rue et sans autorisation de voirie. Une à deux journées au lieu de plusieurs semaines."
+      accroche="Enduit, pierre, crépi, bardage : nous nettoyons votre façade par drone, à Montpellier et dans les villages alentour, sans monter d'échafaudage. Une à deux journées le plus souvent, au lieu de plusieurs semaines."
       heroImage="/images/apres facade.webp"
       heroAlt="Nettoyage de façade par drone à Montpellier, sans échafaudage"
       formTitre="Votre devis gratuit sous 24 h"
@@ -98,23 +98,42 @@ export default function Page() {
         "Montpellier",
         "Castelnau-le-Lez",
         "Lattes",
-        "Saint-Jean-de-Védas",
         "Pérols",
-        "Grabels",
+        "Mauguio",
+        "Saint-Jean-de-Védas",
         "Juvignac",
+        "Grabels",
+        "Saint-Gély-du-Fesc",
+        "Saint-Clément-de-Rivière",
+        "Montferrier-sur-Lez",
+        "Prades-le-Lez",
         "Clapiers",
         "Jacou",
         "Le Crès",
-        "Nîmes",
-        "Sète",
-        "Béziers",
-        "Lunel",
         "Vendargues",
+        "Castries",
+        "Baillargues",
+        "Saint-Aunès",
+        "Teyran",
+        "Assas",
+        "Fabrègues",
+        "Pignan",
+        "Villeneuve-lès-Maguelone",
+        "Palavas-les-Flots",
+        "Lunel",
+        "Sommières",
+        "Aimargues",
       ]}
       pageDetail={{
         href: "/prestations/nettoyage-facade",
         label: "Voir le détail de notre méthode de nettoyage de façade",
       }}
+      liensConnexes={[
+        { href: "/demoussage-toiture-montpellier", label: "Démoussage de toiture à Montpellier" },
+        { href: "/hydrofuge-toiture-montpellier", label: "Hydrofuge de toiture à Montpellier" },
+        { href: "/nettoyage-facade-nimes", label: "Nettoyage de façade à Nîmes" },
+        { href: "/nettoyage-facade-vitree-drone", label: "Nettoyage de façade vitrée" },
+      ]}
     />
   );
 }

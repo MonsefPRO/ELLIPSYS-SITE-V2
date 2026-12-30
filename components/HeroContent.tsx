@@ -23,7 +23,7 @@ export function HeroContent({ isEn }: Props) {
           <span className="w-2 h-2 rounded-full bg-brand-orange-400 shrink-0 animate-pulse" />
           {isEn
             ? "Drone & robot cleaning · DGAC/EASA certified · Nationwide"
-            : "Nettoyage par drone & robot · Certifiés DGAC/EASA · France entière"}
+            : "Expert européen : nettoyage, inspection, maintenance · Certifiés DGAC/EASA"}
         </motion.div>
 
         <motion.h1
@@ -32,13 +32,18 @@ export function HeroContent({ isEn }: Props) {
           transition={{ duration: 0.75, delay: 0.22, ease }}
           className="text-2xl md:text-4xl lg:text-5xl font-black text-white mb-4 tracking-tight max-w-5xl leading-tight drop-shadow-xl"
         >
-          {isEn ? "European" : "Expert"}{" "}
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange-400 to-red-400">
-            {isEn ? "Expert" : "Européen"}
-          </span>
-          {isEn
-            ? " : Cleaning, Inspection, Maintenance"
-            : " : Nettoyage, Inspection, Maintenance"}
+          {isEn ? (
+            <>
+              European{" "}
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange-400 to-red-400">Expert</span>
+              {" "}: Cleaning, Inspection, Maintenance
+            </>
+          ) : (
+            <>
+              Démoussage de toiture, hydrofuge et nettoyage de façade{" "}
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange-400 to-red-400">à Montpellier, par drone</span>
+            </>
+          )}
         </motion.h1>
 
         <motion.p
@@ -49,7 +54,7 @@ export function HeroContent({ isEn }: Props) {
         >
           {isEn
             ? "Roof moss removal and water-repellent treatment, façade and solar panel cleaning by drone and robot, no scaffolding, no work platforms, for homeowners, condominium managers, local authorities and businesses. Up to +30% output on your panels. Free quote within 24h."
-            : "Démoussage et hydrofuge de toitures, nettoyage de façades et de panneaux solaires par drone et robot, sans échafaudage ni nacelle, pour les particuliers, les syndics, les collectivités et les entreprises. Jusqu'à +30 % de rendement sur vos panneaux. Devis gratuit sous 24h."}
+            : "De Montpellier à Nîmes et dans tous les villages alentour, nous traitons toitures et façades sans échafaudage et sans marcher sur vos tuiles. Partout en France, nous nettoyons aussi vos panneaux solaires, par robot et par drone. Particuliers, syndics, collectivités et entreprises. Jusqu'à +30 % de rendement sur vos panneaux. Devis gratuit sous 24h."}
         </motion.p>
 
         <motion.div

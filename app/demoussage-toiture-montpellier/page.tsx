@@ -75,7 +75,7 @@ export default function Page() {
           note: "Tarif dégressif selon la surface. Rapport photo fourni pour l'AG.",
         },
       ]}
-      prixNote="Ces fourchettes sont indicatives : le prix réel dépend de la surface, de la pente, de l'accessibilité et de l'état de la couverture. Sur Montpellier et la Métropole, aucun frais de déplacement, nous partons de notre base."
+      prixNote="Le prix dépend de la surface, de la pente, de l'accessibilité et de l'état de la couverture. Sur Montpellier et la Métropole, aucun frais de déplacement, nous partons de notre base."
       faq={[
         {
           q: "Quand faut-il démousser sa toiture dans l'Hérault ?",
@@ -97,25 +97,39 @@ export default function Page() {
       communes={[
         "Montpellier",
         "Castelnau-le-Lez",
+        "Lattes",
+        "Pérols",
+        "Mauguio",
+        "Saint-Jean-de-Védas",
+        "Juvignac",
+        "Grabels",
         "Saint-Gély-du-Fesc",
         "Saint-Clément-de-Rivière",
         "Montferrier-sur-Lez",
+        "Prades-le-Lez",
         "Clapiers",
         "Jacou",
-        "Lattes",
-        "Pérols",
-        "Grabels",
-        "Juvignac",
-        "Saint-Jean-de-Védas",
+        "Le Crès",
         "Vendargues",
-        "Prades-le-Lez",
+        "Castries",
+        "Baillargues",
+        "Saint-Aunès",
+        "Teyran",
         "Assas",
+        "Fabrègues",
+        "Pignan",
+        "Villeneuve-lès-Maguelone",
+        "Palavas-les-Flots",
+        "Lunel",
+        "Sommières",
+        "Aimargues",
       ]}
       pageDetail={{
         href: "/prestations/traitement-toiture",
         label: "Voir le détail de notre méthode de démoussage",
       }}
       liensConnexes={[
+        { href: "/nettoyage-facade-montpellier", label: "Nettoyage de façade à Montpellier" },
         { href: "/hydrofuge-toiture-montpellier", label: "Hydrofuge de toiture à Montpellier" },
         { href: "/inspection-toiture-drone-montpellier", label: "Inspection de toiture par drone à Montpellier" },
         { href: "/demoussage-toiture-nimes", label: "Démoussage de toiture à Nîmes" },

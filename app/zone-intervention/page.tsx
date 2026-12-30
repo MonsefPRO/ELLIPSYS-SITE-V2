@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { MapPin, Globe, ChevronRight, CheckCircle2 } from "lucide-react";
 import { getLang } from "@/lib/getLang";
+import { SecteursMontpellierNimes } from "@/components/SecteursMontpellierNimes";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://ellipsys-solutions.com/zone-intervention" },
   title: "Zone d'intervention : nettoyage par drone",
-  description: "Nos équipes couvrent toute la France, avec une priorité sur l'Occitanie et l'arc méditerranéen. Mêmes standards de qualité partout. Devis gratuit sous 24 h.",
+  description: "Toiture et façade de Montpellier à Nîmes, villages compris, et panneaux solaires partout en France. Trouvez votre commune. Devis gratuit sous 24 h.",
 };
 
 export default async function ZoneInterventionPage() {
@@ -145,6 +146,8 @@ export default async function ZoneInterventionPage() {
           </div>
         </div>
       </section>
+
+      {!isEn && <SecteursMontpellierNimes titre="De Montpellier à Nîmes, village par village" />}
 
       {/* Villes couvertes, liens vers les pages locales.
           Ces liens sont indispensables : sans eux, les pages villes sont

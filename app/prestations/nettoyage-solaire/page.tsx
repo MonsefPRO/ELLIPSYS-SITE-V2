@@ -424,7 +424,7 @@ export default async function PanneauxPhotovoltaiquesPage() {
           liens={[
             { href: "/nettoyage-panneaux-solaires-montpellier", label: "Nettoyage de panneaux solaires à Montpellier", sub: "Résidentiel & professionnel, devis sous 24 h" },
             { href: "/nettoyage-panneaux-photovoltaiques", label: "Centrales photovoltaïques (B2B)", sub: "Parcs au sol, ombrières, contrats O&M" },
-            { href: "/tarifs", label: "Tarifs & prix", sub: "Fourchettes de prix par prestation" },
+            { href: "/tarifs", label: "Tarifs & prix", sub: "Les critères qui font un devis" },
           ]}
         />
       )}

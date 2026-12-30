@@ -66,7 +66,7 @@ export function GET() {
       [
         `## ${post.title}`,
         `URL : ${BASE}/blog/${post.slug}`,
-        `Publié le ${post.date}${post.updated ? `, mis à jour le ${post.updated}` : ""}. Auteur : Msf, Ellipsys Solutions.`,
+        `Publié le ${post.date}${post.updated ? `, mis à jour le ${post.updated}` : ""}. Auteur : Monsef, Ellipsys Solutions.`,
         post.excerpt,
         texte(post.content),
       ].join("\n\n"),

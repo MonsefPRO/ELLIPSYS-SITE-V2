@@ -9,6 +9,7 @@ import {
 import { getLang } from "@/lib/getLang";
 import { getVille, SEO_LEGACY, VILLES_AUTORISEES, VILLES_ENRICHIES, VILLES_NOINDEX } from "@/lib/villes";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
+import { LiensUtiles } from "@/components/LiensUtiles";
 
 type Props = { params: Promise<{ ville: string }> };
 
@@ -48,8 +49,8 @@ const DEFAULT_IMAGE = "/images/Toiture.webp";
 
 // Maillage entre pages ville : uniquement des villes enrichies (indexables).
 const VILLES_VOISINES: Record<string, string[]> = {
-  "montpellier": ["castelnau-le-lez", "sete", "nimes", "beziers", "agde"],
-  "nimes": ["avignon", "ales", "montpellier", "lunel", "marseille"],
+  "montpellier": ["castelnau-le-lez", "lattes", "mauguio", "saint-jean-de-vedas", "saint-gely-du-fesc", "vendargues", "lunel", "nimes"],
+  "nimes": ["aimargues", "sommieres", "lunel", "montpellier", "ales", "avignon"],
   "beziers": ["narbonne", "agde", "sete", "montpellier", "carcassonne"],
   "sete": ["montpellier", "agde", "beziers", "nimes"],
   "perpignan": ["narbonne", "carcassonne", "beziers", "toulouse"],
@@ -63,8 +64,15 @@ const VILLES_VOISINES: Record<string, string[]> = {
   "nice": ["toulon", "aix-en-provence", "marseille"],
   "carcassonne": ["narbonne", "toulouse", "perpignan", "beziers"],
   "agde": ["beziers", "sete", "montpellier", "narbonne"],
-  "castelnau-le-lez": ["montpellier", "lunel", "sete", "agde", "beziers"],
-  "lunel": ["montpellier", "castelnau-le-lez", "nimes", "sete"],
+  "castelnau-le-lez": ["montpellier", "vendargues", "mauguio", "saint-gely-du-fesc", "lattes"],
+  "lunel": ["aimargues", "sommieres", "mauguio", "vendargues", "montpellier", "nimes"],
+  "mauguio": ["lattes", "vendargues", "castelnau-le-lez", "lunel", "montpellier"],
+  "lattes": ["mauguio", "saint-jean-de-vedas", "montpellier", "castelnau-le-lez", "sete"],
+  "saint-jean-de-vedas": ["montpellier", "lattes", "saint-gely-du-fesc", "sete"],
+  "saint-gely-du-fesc": ["montpellier", "castelnau-le-lez", "saint-jean-de-vedas", "vendargues"],
+  "vendargues": ["castelnau-le-lez", "mauguio", "lunel", "sommieres", "montpellier"],
+  "aimargues": ["lunel", "sommieres", "nimes", "mauguio", "montpellier"],
+  "sommieres": ["aimargues", "lunel", "nimes", "vendargues", "montpellier"],
   // Normandie : aucune ville enrichie voisine, le bloc ne s'affiche pas.
   "verneuil-sur-avre": [],
 };
@@ -107,19 +115,22 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function VillePage({ params }: Props) {
   const resolvedParams = await params;
   const citySlug = resolvedParams.ville.toLowerCase();
-  const cityImage = cityImages[citySlug] ?? DEFAULT_IMAGE;
+  const cityImage = getVille(citySlug)?.image ?? cityImages[citySlug] ?? DEFAULT_IMAGE;
   const lang = await getLang();
   const isEn = lang === "en";
 
   if (!VILLES_AUTORISEES.includes(citySlug)) notFound();
 
-  // Montpellier : les liens métier pointent vers les pages locales dédiées (validé par Monsef le 11/12/2026).
+  const data = getVille(citySlug);
+  // Axe Montpellier → Nîmes : les liens métier pointent vers les pages locales dédiées
+  // (Montpellier validé par Monsef le 11/12/2026, villages jusqu'à Nîmes le 30/12/2026).
+  const axe = data?.axe;
   const lienSolaire = citySlug === "montpellier" ? "/nettoyage-panneaux-solaires-montpellier" : "/prestations/nettoyage-solaire";
-  const lienDemoussage = citySlug === "montpellier" ? "/demoussage-toiture-montpellier" : "/prestations/traitement-toiture";
-  const lienFacade = citySlug === "montpellier" ? "/nettoyage-facade-montpellier" : "/prestations/nettoyage-facade";
+  const lienDemoussage = axe ? `/demoussage-toiture-${axe}` : "/prestations/traitement-toiture";
+  const lienHydrofuge = axe ? `/hydrofuge-toiture-${axe}` : null;
+  const lienFacade = axe ? `/nettoyage-facade-${axe}` : "/prestations/nettoyage-facade";
   const lienThermo = citySlug === "montpellier" ? "/inspection-toiture-drone-montpellier" : "/prestations/thermographie";
 
-  const data = getVille(citySlug);
   const villeName = data?.nom ?? formatVilleName(resolvedParams.ville);
   // Le contenu local enrichi est rédigé en français et cible des requêtes
   // françaises : on ne le rend pas en version EN plutôt que d'afficher une
@@ -136,7 +147,7 @@ export default async function VillePage({ params }: Props) {
           {
             "@type": "Service",
             "name": `Nettoyage par drone et robot à ${data.nom}`,
-            "serviceType": "Nettoyage de panneaux solaires et de centrales photovoltaïques par robot et drone, démoussage de toiture et nettoyage de façade par drone",
+            "serviceType": axe ? "Démoussage de toiture, traitement hydrofuge et nettoyage de façade par drone" : "Nettoyage de panneaux solaires et de centrales photovoltaïques par robot et drone, démoussage de toiture et nettoyage de façade par drone",
             // Renvoie à l'entité LocalBusiness déclarée une seule fois dans le layout.
             "provider": { "@id": "https://ellipsys-solutions.com/#business" },
             "areaServed": [
@@ -183,12 +194,16 @@ export default async function VillePage({ params }: Props) {
           <h1 className="text-4xl lg:text-5xl font-black mb-6 leading-tight">
             {isEn
               ? <>Drone Cleaning, Facades, Rooftops &amp; Solar Panels in <span className="text-brand-orange-500">{villeName}</span></>
-              : <>Nettoyage façades, toitures &amp; panneaux solaires à <span className="text-brand-orange-500">{villeName}</span> par drone</>}
+              : axe
+                ? <>Démoussage de toiture et nettoyage de façade à <span className="text-brand-orange-500">{villeName}</span>, par drone</>
+                : <>Nettoyage façades, toitures &amp; panneaux solaires à <span className="text-brand-orange-500">{villeName}</span> par drone</>}
           </h1>
           <p className="text-xl text-slate-200 mb-10 leading-relaxed max-w-2xl mx-auto">
             {isEn
               ? <>Ellipsys operates in <strong>{villeName}</strong>, no scaffolding, no cherry picker. Roof demossing, <strong>solar panel cleaning</strong>, <strong>building thermal imaging</strong> and facade maintenance, free quote within 24h.</>
-              : <>Ellipsys intervient à <strong>{villeName}</strong> sans échafaudage, sans nacelle. Démoussage, <strong>nettoyage de panneaux solaires</strong>, <strong>thermographie bâtiment</strong> et entretien de façades, devis gratuit sous 24 h.</>}
+              : axe
+                ? <>Mousses, lichens, façades ternies : Ellipsys traite votre toiture et vos murs à <strong>{villeName}</strong> et dans les villages voisins, sans échafaudage et sans marcher sur vos tuiles. <strong>Hydrofuge</strong> en option, devis gratuit sous 24 h.</>
+                : <>Ellipsys intervient à <strong>{villeName}</strong> sans échafaudage, sans nacelle. Démoussage, <strong>nettoyage de panneaux solaires</strong>, <strong>thermographie bâtiment</strong> et entretien de façades, devis gratuit sous 24 h.</>}
           </p>
           <Link href="/devis" className="inline-flex items-center gap-2 px-8 py-4 bg-brand-orange-500 text-white rounded-xl font-bold hover:bg-brand-orange-600 transition-colors shadow-lg text-lg">
             {isEn ? `Get a free quote in ${villeName}` : `Obtenir un devis gratuit à ${villeName}`} <ChevronRight className="w-5 h-5" />
@@ -274,6 +289,18 @@ export default async function VillePage({ params }: Props) {
             </div>
           </section>
         </>
+      )}
+
+      {/* TROIS MÉTIERS LOCAUX (axe Montpellier → Nîmes) */}
+      {showLocal && axe && lienHydrofuge && (
+        <LiensUtiles
+          titre={`Toiture et façade à ${villeName} : nos trois interventions`}
+          liens={[
+            { href: lienDemoussage, label: axe === "nimes" ? "Démoussage de toiture autour de Nîmes" : "Démoussage de toiture autour de Montpellier", sub: "Mousses et lichens traités sans marcher sur les tuiles." },
+            { href: lienHydrofuge, label: axe === "nimes" ? "Hydrofuge de toiture autour de Nîmes" : "Hydrofuge de toiture autour de Montpellier", sub: "Après le démoussage, pour espacer les entretiens." },
+            { href: lienFacade, label: axe === "nimes" ? "Nettoyage de façade autour de Nîmes" : "Nettoyage de façade autour de Montpellier", sub: "Enduit, pierre, crépi, sans échafaudage." },
+          ]}
+        />
       )}
 
       {/* EXPERT QUOTE */}
@@ -573,9 +600,9 @@ export default async function VillePage({ params }: Props) {
             {isEn ? `Get a free quote in ${villeName}` : `Obtenir un devis gratuit à ${villeName}`} <ChevronRight className="w-5 h-5" />
           </Link>
           <p className="text-slate-400 text-sm mt-6">
-            {isEn ? "Want a first idea of the budget? " : "Besoin d'un premier ordre de prix ? "}
+            {isEn ? "Want a first idea of the budget? " : "Ce qui fait le prix d'une intervention : "}
             <Link href="/tarifs" className="text-brand-orange-500 font-semibold hover:underline">
-              {isEn ? "See our indicative prices" : "Consultez nos tarifs indicatifs"}
+              {isEn ? "See what drives the price" : "voir les critères du devis"}
             </Link>.
           </p>
         </div>

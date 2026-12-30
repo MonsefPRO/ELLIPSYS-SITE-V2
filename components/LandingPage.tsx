@@ -4,6 +4,7 @@ import Image from "next/image";
 import { CheckCircle2, ShieldCheck, Clock, MapPin, Phone, HelpCircle } from "lucide-react";
 import LandingLeadForm from "./LandingLeadForm";
 import DATES from "@/lib/sitemap-dates.json";
+import { PAGE_PAR_COMMUNE } from "@/lib/secteursMontpellierNimes";
 
 /**
  * Gabarit commun aux landing pages Google Ads.
@@ -312,7 +313,14 @@ export default function LandingPage(p: LandingPageProps) {
               {p.zonesTitre ?? "Nous intervenons notamment à"}
             </p>
             <p className="text-slate-300 text-sm leading-relaxed max-w-3xl mx-auto">
-              {p.communes.join(" · ")}
+              {p.communes.map((c, i) => (
+                <span key={c}>
+                  {i > 0 && " · "}
+                  {PAGE_PAR_COMMUNE[c] ? (
+                    <Link href={PAGE_PAR_COMMUNE[c]} className="underline underline-offset-4 hover:text-brand-orange-300 transition-colors">{c}</Link>
+                  ) : c}
+                </span>
+              ))}
             </p>
             <Link
               href={p.pageDetail.href}

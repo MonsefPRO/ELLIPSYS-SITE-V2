@@ -41,12 +41,20 @@ export type VilleData = {
   communes: string[];
   /** 3 questions locales, alimentent aussi le JSON-LD FAQPage */
   faq: FaqLocale[];
+  /** Photo d'en-tête (sinon : table cityImages du gabarit) */
+  image?: string;
+  /** Axe Montpellier → Nîmes : titre et liens centrés sur toiture, hydrofuge et façade */
+  axe?: "montpellier" | "nimes";
 };
 
+import { VILLES_MONTPELLIER_NIMES } from "./villesMontpellierNimes";
+
 export const VILLES: Record<string, VilleData> = {
+  ...VILLES_MONTPELLIER_NIMES,
   // ────────────────────────────────────────────────────────────────────────
   montpellier: {
     slug: "montpellier",
+    axe: "montpellier",
     nom: "Montpellier",
     departement: "Hérault",
     codeDept: "34",
@@ -111,6 +119,7 @@ export const VILLES: Record<string, VilleData> = {
   // ────────────────────────────────────────────────────────────────────────
   nimes: {
     slug: "nimes",
+    axe: "nimes",
     nom: "Nîmes",
     departement: "Gard",
     codeDept: "30",
@@ -1158,6 +1167,7 @@ export const VILLES: Record<string, VilleData> = {
 
   "castelnau-le-lez": {
     slug: "castelnau-le-lez",
+    axe: "montpellier",
     nom: "Castelnau-le-Lez",
     departement: "Hérault",
     codeDept: "34",
@@ -1231,6 +1241,7 @@ export const VILLES: Record<string, VilleData> = {
 
   lunel: {
     slug: "lunel",
+    axe: "montpellier",
     nom: "Lunel",
     departement: "Hérault",
     codeDept: "34",

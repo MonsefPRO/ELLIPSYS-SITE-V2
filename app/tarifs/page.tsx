@@ -90,7 +90,7 @@ const ranges = [
 const faqs = [
   {
     q: "Pourquoi vous ne publiez pas une grille tarifaire fixe au m² ?",
-    a: "Un \"prix au m²\" affiché publiquement est trompeur dans 80% des cas. Un démoussage de toiture pentue avec cheminées coûte 3x plus qu'une toiture plate dégagée, pour les mêmes m². Nous préférons un devis honnête, basé sur des photos et une analyse réelle, plutôt qu'un prix d'appel qui devient un \"+150% à l'arrivée du technicien\".",
+    a: "Parce qu'un \"prix au m²\" ne dit rien de votre bâtiment. À surface égale, une toiture pentue avec cheminées demande bien plus de travail qu'une toiture simple et dégagée. Nous préférons un devis ferme, établi sur photos, plutôt qu'un prix d'appel qui change à l'arrivée du technicien.",
   },
   {
     q: "Comment obtenir un devis rapidement ?",
@@ -220,7 +220,7 @@ export default function TarifsPage() {
           </div>
 
           <p className="max-w-4xl mx-auto mt-6 text-sm text-slate-600 text-center leading-relaxed">
-            Pour situer un devis, consultez les prix constatés sur le marché :{" "}
+            Pour comprendre un devis, voyez ce qui fait le prix :{" "}
             <Link href="/prix-demoussage-toiture-drone" className="text-brand-orange-600 hover:text-brand-orange-700 font-bold underline underline-offset-4">démoussage de toiture par drone</Link>
             {" "}et{" "}
             <Link href="/nettoyage-facade-drone" className="text-brand-orange-600 hover:text-brand-orange-700 font-bold underline underline-offset-4">nettoyage de façade par drone</Link>

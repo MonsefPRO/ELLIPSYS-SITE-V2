@@ -450,8 +450,8 @@ export default async function TraitementToiturePage() {
               </div>
               {!isEn && (
                 <p className="text-sm text-slate-600 mt-6 leading-relaxed">
-                  Pour situer un devis, consultez les{" "}
-                  <Link href="/prix-demoussage-toiture-drone" className="text-brand-orange-600 hover:text-brand-orange-700 font-bold underline underline-offset-4">prix constatés sur le marché</Link>
+                  Pour préparer votre projet, voyez {" "}
+                  <Link href="/prix-demoussage-toiture-drone" className="text-brand-orange-600 hover:text-brand-orange-700 font-bold underline underline-offset-4">ce qui fait le prix d&apos;un démoussage</Link>
                   {" "}et la{" "}
                   <Link href="/reglementation-demoussage-drone" className="text-brand-orange-600 hover:text-brand-orange-700 font-bold underline underline-offset-4">réglementation du démoussage par drone</Link>.
                 </p>
@@ -535,9 +535,9 @@ export default async function TraitementToiturePage() {
           liens={[
             { href: "/intervention/herault-34", label: "Démoussage de toiture dans l'Hérault (34)", sub: "Montpellier, Béziers, Sète, Agde, Lunel" },
             { href: "/demoussage-toiture-montpellier", label: "Démoussage de toiture à Montpellier", sub: "Notre offre locale, devis gratuit sous 24 h" },
-            { href: "/prix-demoussage-toiture-drone", label: "Prix d'un démoussage par drone", sub: "Prix constatés sur le marché, budgets indicatifs et TVA" },
+            { href: "/prix-demoussage-toiture-drone", label: "Prix d'un démoussage par drone", sub: "Ce qui fait varier un devis, et la TVA" },
             { href: "/reglementation-demoussage-drone", label: "Réglementation du démoussage par drone", sub: "Vol, produit biocide, Certibiocide, documents à demander" },
-            { href: "/tarifs", label: "Tarifs & prix", sub: "Fourchettes de prix par prestation" },
+            { href: "/tarifs", label: "Tarifs & prix", sub: "Les critères qui font un devis" },
             { href: "/zone-intervention", label: "Zones d'intervention", sub: "Montpellier, Hérault, Gard, Occitanie" },
             { href: "/blog/demoussage-toiture-automne-bon-moment", label: "Pourquoi démousser en automne", sub: "À lire sur le blog : le bon moment pour agir" },
             { href: "/blog/demoussage-toiture-karcher-erreur", label: "Démoussage au karcher : l'erreur à éviter", sub: "À lire sur le blog : ce que la haute pression abîme" },

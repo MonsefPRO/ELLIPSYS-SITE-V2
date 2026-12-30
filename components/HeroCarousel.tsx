@@ -3,12 +3,14 @@ import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 
 const IMAGES: { src: string; alt: string }[] = [
+  // Toiture puis façade d'abord : priorité locale Montpellier → Nîmes (30/12/2026).
+  { src: "/images/drone-toiture-intervention.webp", alt: "Drone Ellipsys en démoussage d'une toiture en tuiles, sans échafaudage" },
+  { src: "/chronos.jpg", alt: "Drone Ellipsys nettoyant une façade par pulvérisation d'eau filtrée" },
   { src: "/images/robot-centrale-sol.jpg", alt: "Robot Ellipsys nettoyant des panneaux solaires sur une centrale photovoltaïque" },
   { src: "/ares.png", alt: "Drone Ellipsys en intervention de nettoyage sans échafaudage" },
   { src: "/images/robot-vue-aerienne.webp", alt: "Vue aérienne d'une centrale solaire entretenue par Ellipsys Solutions" },
   { src: "/images/avant-apres-montchanin.jpg", alt: "Avant après nettoyage de panneaux solaires, chantier Ellipsys à Vitry" },
   { src: "/images/robot-produit.jpg", alt: "Robot de nettoyage de panneaux solaires Ellipsys en action" },
-  { src: "/chronos.jpg", alt: "Drone Ellipsys nettoyant une façade par pulvérisation d'eau filtrée" },
   { src: "/images/robot-brosse-action.jpg", alt: "Brosse rotative du robot Ellipsys évacuant la saleté des panneaux solaires" },
   { src: "/chronos2.jpg", alt: "Drone Ellipsys en démoussage de toiture sans nacelle" },
 ];

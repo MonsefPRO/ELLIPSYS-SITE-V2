@@ -479,7 +479,7 @@ export default async function FacadesPage() {
         <LiensUtiles
           liens={[
             { href: "/nettoyage-facade-montpellier", label: "Nettoyage de façade à Montpellier", sub: "Sans échafaudage, devis gratuit sous 24 h" },
-            { href: "/tarifs", label: "Tarifs & prix", sub: "Fourchettes de prix par prestation" },
+            { href: "/tarifs", label: "Tarifs & prix", sub: "Les critères qui font un devis" },
             { href: "/zone-intervention", label: "Zones d'intervention", sub: "Montpellier, Hérault, Gard, Occitanie" },
           ]}
         />

@@ -107,7 +107,7 @@ export default async function BlogPostPage({ params }: Props) {
     image: `${BASE}${post.image}`,
     ...(datePublished && { datePublished, dateModified: dateModified ?? datePublished }),
     // Auteur rattaché à l'entité du layout par son @id : Google relie les articles à la marque.
-    author: { "@type": "Person", name: "Msf", worksFor: { "@id": `${BASE}/#business` } },
+    author: { "@type": "Person", name: "Monsef", worksFor: { "@id": `${BASE}/#business` } },
     publisher: {
       "@type": "Organization",
       "@id": `${BASE}/#business`,
@@ -155,7 +155,7 @@ export default async function BlogPostPage({ params }: Props) {
             {post.title}
           </h1>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-1 mt-4 text-sm text-slate-300">
-            <span>Par Msf, Ellipsys Solutions</span>
+            <span>Par Monsef, Ellipsys Solutions</span>
             <span className="flex items-center gap-1.5"><Calendar className="w-4 h-4" /> {post.date}</span>
             {post.updated && <span>Mis à jour le {post.updated.toLowerCase()}</span>}
             <span className="flex items-center gap-1.5"><Clock className="w-4 h-4" /> {post.readTime} de lecture</span>

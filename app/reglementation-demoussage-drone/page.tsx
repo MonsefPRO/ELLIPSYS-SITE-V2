@@ -309,7 +309,7 @@ export default function ReglementationDemoussageDronePage() {
         <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-3 gap-6">
             {[
-              { href: "/prix-demoussage-toiture-drone", title: "Prix d'un démoussage par drone", desc: "Prix constatés sur le marché, budgets indicatifs et TVA." },
+              { href: "/prix-demoussage-toiture-drone", title: "Prix d'un démoussage par drone", desc: "Ce qui fait varier un devis, et la TVA." },
               { href: "/prestations/traitement-toiture", title: "Notre méthode de démoussage", desc: "Les étapes, les toitures concernées et les limites du drone." },
               { href: "/nettoyage-facade-drone", title: "Nettoyage de façade par drone", desc: "Enduit, pierre, bardage, vitrage : la même logique, sur les murs." },
             ].map((l) => (

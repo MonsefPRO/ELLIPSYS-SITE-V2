@@ -12,7 +12,7 @@ const paths = [...sitemap.matchAll(/\{ path: "([^"]*)"/g)].map((m) => m[1]);
 function fichiers(path) {
   if (path === "") return ["app/page.tsx"];
   // Pages ville générées depuis lib/villes.ts
-  if (path.startsWith("/intervention/")) return ["lib/villes.ts", "app/intervention/[ville]/page.tsx"];
+  if (path.startsWith("/intervention/")) return ["lib/villes.ts", "lib/villesMontpellierNimes.ts", "app/intervention/[ville]/page.tsx"];
   return [`app${path}/page.tsx`];
 }
 

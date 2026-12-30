@@ -86,7 +86,7 @@ export default function Page() {
           note: "Immeubles mitoyens, toitures difficiles d'accès.",
         },
       ]}
-      prixNote="Envoyez une photo de votre toiture avec la demande : nous chiffrons plus vite et plus juste. Pour situer un devis, consultez les prix constatés sur le marché."
+      prixNote="Envoyez une photo de votre toiture avec la demande : nous chiffrons plus vite et plus juste. Le devis est gratuit et ferme."
       faq={[
         {
           q: "Quand démousser sa toiture à Marseille ?",

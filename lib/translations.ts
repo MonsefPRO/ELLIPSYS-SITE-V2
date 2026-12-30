@@ -251,7 +251,7 @@ export const translations = {
       },
       q3: {
         question: 'Combien coûte une intervention ?',
-        answer: 'Le prix dépend de plusieurs facteurs : la surface à traiter, l\'état de la surface, l\'accessibilité et le type de prestation. Nous proposons un devis gratuit et personnalisé sous 24h. Nos tarifs sont généralement 30 à 40% inférieurs aux méthodes traditionnelles nécessitant des échafaudages.'
+        answer: 'Le prix dépend de plusieurs facteurs : la surface à traiter, l\'état de la surface, l\'accessibilité et le type de prestation. Nous proposons un devis gratuit et personnalisé sous 24h. Le drone évite la location d\'un échafaudage ou d\'une nacelle.'
       },
       q4: {
         question: 'Quels sont vos délais d\'intervention ?',
@@ -460,7 +460,7 @@ export const translations = {
           },
           cost: {
             title: 'Coût total',
-            traditional: 'TRÈS CHER : Location échelle/échafaudage 2-4000€, nacelle 500€+/jour',
+            traditional: 'LOURD : échafaudage ou nacelle à louer, monter et démonter',
             drone: 'ÉCONOMIQUE : Tarif forfaitaire réduit, pas de location de matériel lourd'
           },
           speed: {
@@ -515,7 +515,7 @@ export const translations = {
         quoteTitle: 'Devis sous 24h',
         quoteSubtitle: 'Intervention rapide dans toute la France',
         quoteButton: 'Demander un devis',
-        pricingTitle: 'Tarifs indicatifs',
+        pricingTitle: 'Devis gratuit',
         pricing1: {
           label: 'Toiture < 100m²',
           price: 'Sur devis'
@@ -1097,7 +1097,7 @@ export const translations = {
       },
       q3: {
         question: 'How much does an intervention cost?',
-        answer: 'The price depends on several factors: surface area, surface condition, accessibility, and type of service. We offer a free personalized quote within 24h. Our prices are generally 30 to 40% lower than traditional methods requiring scaffolding.'
+        answer: 'The price depends on several factors: surface area, surface condition, accessibility, and type of service. We offer a free personalized quote within 24h. The drone removes the need to rent scaffolding or a lift.'
       },
       q4: {
         question: 'What are your lead times for intervention?',
@@ -1306,7 +1306,7 @@ export const translations = {
           },
           cost: {
             title: 'Total Cost',
-            traditional: 'VERY EXPENSIVE: Ladder/scaffolding rental €2-4,000, lift €500+/day',
+            traditional: 'HEAVY: scaffolding or lift to rent, set up and dismantle',
             drone: 'ECONOMICAL: Reduced fixed price, no heavy equipment rental'
           },
           speed: {
@@ -1361,7 +1361,7 @@ export const translations = {
         quoteTitle: 'Quote within 24h',
         quoteSubtitle: 'Fast intervention across France',
         quoteButton: 'Request a quote',
-        pricingTitle: 'Indicative Rates',
+        pricingTitle: 'Free quote',
         pricing1: {
           label: 'Roof < 100m²',
           price: 'On quote'

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CheckCircle2, ArrowRight, Phone, Info, ShieldCheck } from "lucide-react";
+import { CheckCircle2, ArrowRight, Phone, ShieldCheck } from "lucide-react";
 
 /**
  * Page publique, pilier national « nettoyage façade drone » : enduit, pierre,
@@ -12,7 +12,7 @@ import { CheckCircle2, ArrowRight, Phone, Info, ShieldCheck } from "lucide-react
 const URL = "https://ellipsys-solutions.com/nettoyage-facade-drone";
 const TITRE = "Nettoyage de façade par drone : méthode et prix";
 const DESCRIPTION =
-  "Nettoyage de façade et de bardage par drone : enduit, pierre, métal, vitrage. Déroulé, prix constatés sur le marché, comparatif avec nacelle et échafaudage.";
+  "Nettoyage de façade et de bardage par drone : enduit, pierre, métal, vitrage. Déroulé, ce qui fait le prix, comparatif avec nacelle et échafaudage. Devis 24 h.";
 
 export const metadata: Metadata = {
   title: TITRE,
@@ -73,11 +73,11 @@ const etapes = [
   },
 ];
 
-const prixMarche = [
-  { label: "Nettoyage de façade, hors échafaudage", prix: "10 à 45 €/m²", sub: "Fourchette générale relevée sur prix-pose.com, selon la technique (haute pression, produit, nébulisation, gommage…)." },
-  { label: "Nettoyage de façade selon la technique", prix: "10 à 50 €/m²", sub: "Fourchette relevée sur abctravaux.org, hors échafaudage, de la haute pression à l'hydrogommage." },
-  { label: "Échafaudage pour 100 m² de façade", prix: "500 à 1 200 €", sub: "Location et montage, selon abctravaux.org. À ajouter au prix du nettoyage." },
-  { label: "Nacelle élévatrice avec opérateur", prix: "250 à 450 €/jour", sub: "Selon abctravaux.org. À ajouter au prix du nettoyage." },
+const facteursPrix = [
+  { label: "La surface et la hauteur", sub: "On compte la surface réellement traitée, ouvertures déduites. La hauteur joue peu avec un drone, beaucoup avec un échafaudage." },
+  { label: "Le support", sub: "Enduit, pierre tendre, crépi, béton, bardage ou vitrage : la pression, le produit et le nombre de passes changent." },
+  { label: "L'encrassement", sub: "Un voile d'algues part en une passe. Des coulures noires anciennes en demandent plusieurs, après un essai localisé." },
+  { label: "L'accès et l'environnement", sub: "Rue passante à baliser, zone peuplée, voisinage, point d'eau : tout ce qui ajoute de la préparation." },
 ];
 
 const comparatif = [
@@ -97,7 +97,7 @@ const limites = [
 const faqs = [
   {
     q: "Combien coûte un nettoyage de façade par drone ?",
-    r: "Nous n'avons pas trouvé de prix publics fiables propres au drone pour une façade. Pour un nettoyage de façade en général, les sites spécialisés relèvent 10 à 45 ou 50 € le m² hors échafaudage, selon la technique. Le drone supprime le coût de l'accès : échafaudage ou nacelle. Le prix exact se fixe sur devis.",
+    r: "Le prix dépend de la surface, du support, du degré d'encrassement et de l'accès. Le drone supprime le poste de l'accès : ni échafaudage ni nacelle à louer. Nous établissons un devis ferme et gratuit sous 24 h, à partir de quelques photos.",
   },
   {
     q: "Le drone nettoie-t-il aussi bien qu'un nettoyage depuis une nacelle ?",
@@ -208,39 +208,23 @@ export default function NettoyageFacadeDronePage() {
         </div>
       </section>
 
-      {/* PRIX DE MARCHÉ */}
+      {/* CE QUI FAIT LE PRIX (aucun montant : règle du 21/12/2026) */}
       <section className="py-20 px-4 bg-slate-50">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
-            <p className="text-sm font-bold uppercase tracking-widest text-brand-orange-500 mb-3">— Prix constatés sur le marché —</p>
+            <p className="text-sm font-bold uppercase tracking-widest text-brand-orange-500 mb-3">— Ce qui fait le prix —</p>
             <h2 className="text-3xl md:text-5xl font-black text-slate-900 leading-tight">Combien coûte un nettoyage de façade ?</h2>
             <p className="text-lg text-slate-600 mt-6 max-w-3xl mx-auto">
-              Repères relevés sur des sites spécialisés. Ils montrent surtout le poids de l&apos;accès : échafaudage ou nacelle s&apos;ajoutent au nettoyage, le drone les remplace.
+              Quatre éléments font l&apos;essentiel du devis. Quelques photos nous suffisent pour les évaluer : le devis est gratuit et vous parvient sous 24 h.
             </p>
           </div>
-          <div className="space-y-3 max-w-4xl mx-auto">
-            {prixMarche.map((r) => (
-              <div key={r.label} className="bg-white border border-slate-200 rounded-2xl p-6 flex flex-col md:flex-row md:items-center justify-between gap-4 hover:border-brand-orange-500/40 transition-colors">
-                <div className="flex-1">
-                  <h3 className="text-lg font-black text-slate-900">{r.label}</h3>
-                  <p className="text-sm text-slate-600 mt-1">{r.sub}</p>
-                </div>
-                <div className="shrink-0 px-4 py-2 bg-white border-2 border-brand-orange-500 rounded-xl">
-                  <p className="text-brand-orange-600 font-black text-lg whitespace-nowrap">{r.prix}</p>
-                </div>
+          <div className="grid md:grid-cols-2 gap-4 max-w-4xl mx-auto">
+            {facteursPrix.map((r) => (
+              <div key={r.label} className="bg-white border border-slate-200 rounded-2xl p-6">
+                <h3 className="text-lg font-black text-slate-900">{r.label}</h3>
+                <p className="text-sm text-slate-600 mt-1">{r.sub}</p>
               </div>
             ))}
-          </div>
-          <div className="max-w-4xl mx-auto mt-8 bg-amber-50 border-2 border-amber-200 rounded-2xl p-6">
-            <div className="flex gap-4">
-              <Info className="w-6 h-6 text-amber-600 shrink-0 mt-0.5" />
-              <div>
-                <p className="font-bold text-amber-900 mb-2">Ce ne sont pas nos tarifs.</p>
-                <p className="text-amber-800 text-sm leading-relaxed">
-                  Ce sont des prix constatés sur le marché, cités avec leur source. Nous n&apos;avons pas trouvé de prix publics fiables propres au nettoyage de façade par drone. Chez Ellipsys, le prix est établi sur devis, gratuit, sous 24 h.
-                </p>
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -311,7 +295,7 @@ export default function NettoyageFacadeDronePage() {
             {[
               { href: "/prestations/nettoyage-facade", title: "Façades et bardages", desc: "Notre prestation en détail : supports, méthode, secteurs." },
               { href: "/nettoyage-facade-montpellier", title: "Nettoyage de façade à Montpellier", desc: "Notre offre locale dans l'Hérault, devis sous 24 h." },
-              { href: "/prix-demoussage-toiture-drone", title: "Prix du démoussage par drone", desc: "Pour la toiture : prix de marché, budgets et TVA." },
+              { href: "/prix-demoussage-toiture-drone", title: "Prix du démoussage par drone", desc: "Pour la toiture : ce qui fait varier le devis, et la TVA." },
             ].map((l) => (
               <Link key={l.href} href={l.href} className="bg-white border border-slate-200 rounded-2xl p-6 hover:shadow-lg transition-shadow block">
                 <h3 className="text-lg font-black text-slate-900 mb-2">{l.title}</h3>

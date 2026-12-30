@@ -11,13 +11,16 @@ import {
   ThermometerSun, Video, ChevronDown
 } from "lucide-react";
 import { getLang } from "../lib/getLang";
+import { SecteursMontpellierNimes } from "../components/SecteursMontpellierNimes";
 
 export const metadata: Metadata = {
   // Title absolu : le nom complet de la marque doit figurer sur l'accueil
   // (requêtes « ellipsys » et « ellipsys-solutions.com » mal classées en GSC).
+  // 30/12/2026 (demande de Monsef) : toiture et façade à Montpellier passent en premier,
+  // le solaire garde ses pages dédiées (/nettoyage-centrale-solaire, ombrières…).
   // Montpellier ajouté le 11/12/2026 : l'accueil est la page reliée à la fiche Google, la ville y renforce la pertinence locale.
-  title: { absolute: "Nettoyage centrales et ombrières solaires Montpellier | Ellipsys" },
-  description: "Ellipsys Solutions nettoie centrales au sol et ombrières photovoltaïques par robot et drone, à l'eau filtrée. Pilotes DGAC, base à Montpellier. Devis 24 h.",
+  title: { absolute: "Démoussage toiture, façade, solaire à Montpellier | Ellipsys" },
+  description: "Démoussage de toiture, hydrofuge et nettoyage de façade par drone à Montpellier et jusqu'à Nîmes. Panneaux solaires au robot. Sans échafaudage. Devis 24 h.",
   alternates: {
     canonical: "https://ellipsys-solutions.com",
   },
@@ -49,11 +52,6 @@ export default async function HomePage() {
 
   /* ── PILLARS ─────────────────────────────────────────────── */
   const pillars = [
-    { href: "/nettoyage-centrale-solaire", icon: Sun, image: "/images/solairebanner.webp",
-      title: isEn ? "Solar Farm Cleaning" : "Nettoyage de Parc Photovoltaïque",
-      desc: isEn
-        ? <span>Restoring the output of your photovoltaic farms using ground-based and aerial robotics.</span>
-        : <span>Restauration du rendement de vos parcs photovoltaïques par robotique terrestre et aérienne.</span> },
     { href: "/prestations/traitement-toiture", icon: Home, image: "/images/drone-toiture-intervention.webp",
       title: isEn ? "Roof Demossing & Waterproofing" : "Démoussage et Hydrofuge Toitures",
       desc: isEn
@@ -64,6 +62,11 @@ export default async function HomePage() {
       desc: isEn
         ? <span>Aesthetic restoration of commercial and industrial buildings <strong>without work platforms</strong>.</span>
         : <span>Restauration esthétique de vos bâtiments commerciaux et industriels <strong>sans nacelle</strong>.</span> },
+    { href: "/nettoyage-centrale-solaire", icon: Sun, image: "/images/solairebanner.webp",
+      title: isEn ? "Solar Farm Cleaning" : "Nettoyage de Parc Photovoltaïque",
+      desc: isEn
+        ? <span>Restoring the output of your photovoltaic farms using ground-based and aerial robotics.</span>
+        : <span>Restauration du rendement de vos parcs photovoltaïques par robotique terrestre et aérienne.</span> },
     { href: "/prestations/thermographie", icon: ThermometerSun, image: "/images/thermographie-banner.webp",
       title: isEn ? "Thermal Imaging & Technical Inspection" : "Thermographie et Inspection Technique",
       desc: isEn
@@ -308,7 +311,7 @@ export default async function HomePage() {
         <div className="absolute inset-0 z-0">
           <HeroCarousel />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-b from-[#0e2f52]/40 via-[#0e2f52]/20 to-[#0e2f52]/65 z-10" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0e2f52]/60 via-[#0e2f52]/55 to-[#0e2f52]/75 z-10" />
         <HeroContent isEn={isEn} />
         <NewsTickerBanner />
       </section>
@@ -359,6 +362,8 @@ export default async function HomePage() {
 
         </div>
       </section>
+
+      {!isEn && <SecteursMontpellierNimes titre="Toiture et façade, de Montpellier à Nîmes" />}
 
       {/* ══════════════════════════════════════════
           PROCESSUS, stagger gauche à droite

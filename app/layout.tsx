@@ -157,6 +157,15 @@ const jsonLd = {
         { "@type": "State", "name": "Provence-Alpes-Côte d'Azur" },
         { "@type": "City", "name": "Montpellier" },
         { "@type": "City", "name": "Nîmes" },
+        { "@type": "City", "name": "Castelnau-le-Lez" },
+        { "@type": "City", "name": "Lattes" },
+        { "@type": "City", "name": "Mauguio" },
+        { "@type": "City", "name": "Saint-Jean-de-Védas" },
+        { "@type": "City", "name": "Saint-Gély-du-Fesc" },
+        { "@type": "City", "name": "Vendargues" },
+        { "@type": "City", "name": "Lunel" },
+        { "@type": "City", "name": "Aimargues" },
+        { "@type": "City", "name": "Sommières" },
         { "@type": "City", "name": "Béziers" },
         { "@type": "City", "name": "Sète" },
         { "@type": "City", "name": "Perpignan" },
@@ -212,7 +221,14 @@ const jsonLd = {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Démoussage et traitement de toiture",
+              "name": "Démoussage de toiture par drone",
+            },
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Hydrofuge de toiture par drone",
             },
           },
           {

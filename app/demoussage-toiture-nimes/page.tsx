@@ -123,6 +123,11 @@ export default function Page() {
         "Générac",
         "Aimargues",
         "Vauvert",
+        "Vergèze",
+        "Uchaud",
+        "Calvisson",
+        "Clarensac",
+        "Sommières",
       ]}
       pageDetail={{
         href: "/prestations/traitement-toiture",
@@ -132,7 +137,8 @@ export default function Page() {
         { href: "/demoussage-toiture-beziers", label: "Démoussage de toiture à Béziers" },
         { href: "/demoussage-toiture-montpellier", label: "Démoussage de toiture à Montpellier" },
         { href: "/demoussage-toiture-marseille", label: "Démoussage de toiture à Marseille" },
-        { href: "/hydrofuge-toiture-montpellier", label: "Hydrofuge de toiture" },
+        { href: "/hydrofuge-toiture-nimes", label: "Hydrofuge de toiture à Nîmes" },
+        { href: "/nettoyage-facade-nimes", label: "Nettoyage de façade à Nîmes" },
       ]}
     />
   );
