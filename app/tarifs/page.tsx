@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 };
 
 // Lien interne : pas d’UTM (ils écraseraient la vraie source de la visite dans GA4), seulement « from ».
-const devisUrl = "/devis?from=tarifs";
+const devisUrl = "/devis#from=tarifs";
 
 const facteurs = [
   {

@@ -127,8 +127,10 @@ export function LeadEmailPopup() {
 
   return (
     <div className="fixed inset-0 z-[9998] flex items-end sm:items-center justify-center sm:justify-end sm:pr-8 sm:pb-0 pb-4 px-4 pointer-events-none">
+      {/* Sur ordinateur le voile est transparent : il laisse passer les clics, sinon il
+          avale sans prévenir le premier clic du visiteur (bouton de devis compris). */}
       <div
-        className="absolute inset-0 bg-black/20 sm:bg-transparent pointer-events-auto"
+        className="absolute inset-0 bg-black/20 sm:bg-transparent pointer-events-auto sm:pointer-events-none"
         onClick={close}
         aria-hidden
       />

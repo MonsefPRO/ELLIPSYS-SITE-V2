@@ -47,7 +47,7 @@ const jsonLdService = {
 };
 
 // Lien interne : pas d’UTM (ils écraseraient la vraie source de la visite dans GA4), seulement « from ».
-const devisUrl = "/devis?service=solaire&from=lp-pv-b2b";
+const devisUrl = "/devis#service=solaire&from=lp-pv-b2b";
 
 const faqs = [
   {

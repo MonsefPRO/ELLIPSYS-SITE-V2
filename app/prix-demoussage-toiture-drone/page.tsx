@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
 };
 
-const devisUrl = "/devis?from=prix-demoussage-drone";
+const devisUrl = "/devis#from=prix-demoussage-drone";
 
 // Fourchettes de marché (€/m²), recoupées sur les sources citées plus bas.
 const prixMarche = [

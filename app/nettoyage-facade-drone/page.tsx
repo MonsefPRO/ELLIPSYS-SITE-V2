@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
 };
 
-const devisUrl = "/devis?from=nettoyage-facade-drone";
+const devisUrl = "/devis#from=nettoyage-facade-drone";
 
 const supports = [
   {

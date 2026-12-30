@@ -32,6 +32,7 @@ export const blogPosts: BlogPost[] = [
   // ──────────────────────────────────────────────────────────────────────────
   {
     slug: "panneaux-solaires-normandie-pluie-nettoyage",
+    contenuModifie: "30 Décembre 2026",
     related: [
       "nettoyer-panneaux-solaires-karcher-eau-osmosee-methode",
       "demoussage-toiture-normandie-drone-ardoise-tuile",
@@ -124,7 +125,7 @@ export const blogPosts: BlogPost[] = [
   <li><strong>Méthode</strong> : brosse rotative souple, eau filtrée, sans détergent ni haute pression ; aucun produit ne retombe sur un bâtiment d'élevage ou un stockage de grain.</li>
   <li><strong>Sécurité</strong> : intervenants habilités B0-H0-H0V pour les travaux au voisinage d'installations électriques, plan de prévention avec l'exploitant, compte rendu photographié.</li>
 </ul>
-<p>Nos chantiers documentés, 143 000 m² de centrales au sol, se trouvent en Haute-Garonne (Miremont, 60 000 m² ; Lapeyrouse-Fossat, 30 000 m²) et en Saône-et-Loire (Vitry, 31 000 m² ; Montchanin, 22 000 m²) : voir nos <a href="/realisations">réalisations</a>. En Normandie, nous intervenons sur projet, avec la même méthode et les mêmes pilotes. Pendant le séjour, nous traitons aussi les toitures : voir notre article sur le <a href="/blog/demoussage-toiture-normandie-drone-ardoise-tuile">démoussage de toiture en Normandie</a>. Si vous nettoyez vous-même, lisez d'abord notre guide <a href="/blog/nettoyer-panneaux-solaires-karcher-eau-osmosee-methode">Kärcher, eau osmosée, savon : ce qui marche et ce qui abîme</a>.</p>
+<p>Nos chantiers documentés, 143 000 m² de centrales au sol, se trouvent en Haute-Garonne (Miremont, 60 000 m² ; Lapeyrouse-Fossat, 30 000 m²) et en Saône-et-Loire (Vitry, 31 000 m² ; Montchanin, 22 000 m²) : voir nos <a href="/realisations">réalisations</a>. Le <a href="/nettoyage-centrale-photovoltaique-normandie">nettoyage de centrale photovoltaïque en Normandie</a> se fait sur projet, avec la même méthode et les mêmes pilotes. Pendant le séjour, nous traitons aussi les toitures : voir notre article sur le <a href="/blog/demoussage-toiture-normandie-drone-ardoise-tuile">démoussage de toiture en Normandie</a>. Si vous nettoyez vous-même, lisez d'abord notre guide <a href="/blog/nettoyer-panneaux-solaires-karcher-eau-osmosee-methode">Kärcher, eau osmosée, savon : ce qui marche et ce qui abîme</a>.</p>
 
 <h2>Questions fréquentes</h2>
 <h3>La pluie nettoie-t-elle les panneaux solaires ?</h3>
@@ -157,6 +158,7 @@ export const blogPosts: BlogPost[] = [
   // ──────────────────────────────────────────────────────────────────────────
   {
     slug: "demoussage-toiture-normandie-drone-ardoise-tuile",
+    contenuModifie: "30 Décembre 2026",
     related: [
       "panneaux-solaires-normandie-pluie-nettoyage",
       "demoussage-toiture-karcher-erreur",
@@ -251,7 +253,7 @@ export const blogPosts: BlogPost[] = [
 <h3>Le démoussage par drone convient-il à une toiture en ardoise ?</h3>
 <p>Oui. L'ardoise casse sous le pas, et le drone évite tout contact avec la couverture. Le produit est choisi pour le support et appliqué sans haute pression.</p>
 <h3>Peut-on démousser un hangar agricole en fibres-ciment ?</h3>
-<p>Oui, par drone, sans monter sur les plaques, qui ne supportent pas le poids d'une personne. Si le permis de construire du bâtiment est antérieur au 1er juillet 1997, un repérage de l'amiante avant travaux est demandé au donneur d'ordres. La haute pression est exclue.</p>
+<p>Oui, par drone (voir le <a href="/nettoyage-toiture-agricole">nettoyage de toiture agricole</a>), sans monter sur les plaques, qui ne supportent pas le poids d'une personne. Si le permis de construire du bâtiment est antérieur au 1er juillet 1997, un repérage de l'amiante avant travaux est demandé au donneur d'ordres. La haute pression est exclue.</p>
 <h3>Faut-il un hydrofuge après le démoussage ?</h3>
 <p>Pas systématiquement. Il ralentit le retour des mousses sur les matériaux poreux comme la tuile en terre cuite. Nous le recommandons après avoir vu la toiture.</p>
 <h3>Intervenez-vous à Pullay et autour de Verneuil-sur-Avre ?</h3>
@@ -399,7 +401,7 @@ export const blogPosts: BlogPost[] = [
     image: "/images/robot-intervention-structure.jpg",
     category: "Énergie Solaire",
     date: "8 Décembre 2026",
-    contenuModifie: "9 Décembre 2026",
+    contenuModifie: "30 Décembre 2026",
     readTime: "9 min",
     badge: "bg-amber-50 text-amber-600",
     title: "Nettoyage de panneaux solaires par robot en France : méthode, cadences, eau et facteurs de prix",
@@ -536,7 +538,7 @@ export const blogPosts: BlogPost[] = [
 <p>Des prestataires spécialisés, des sociétés de maintenance photovoltaïque et, en milieu agricole, certaines Cuma. Ellipsys Solutions, basée à Montpellier, nettoie toutes ses centrales au robot et intervient partout en France sur projet, avec 143 000 m² de centrales au sol documentés.</p>
 
 <h2>Notre approche</h2>
-<p>Basés à Montpellier, nous nettoyons les panneaux solaires des professionnels par robot et par drone, à l'eau filtrée, sans détergent ni haute pression, et sans arrêt de production : centrales au sol, toitures industrielles et agricoles, ombrières, serres et centrales agrivoltaïques. Chaque chantier est préparé par un repérage, réalisé par nos pilotes certifiés DGAC. Découvrez notre offre de <a href="/prestations/nettoyage-solaire">nettoyage de panneaux solaires</a>.</p>
+<p>Basés à Montpellier, nous nettoyons les panneaux solaires des professionnels par robot et par drone, à l'eau filtrée, sans détergent ni haute pression, et sans arrêt de production : centrales au sol, toitures industrielles et agricoles, ombrières, serres et centrales agrivoltaïques. Chaque chantier est préparé par un repérage, réalisé par nos pilotes certifiés DGAC. Découvrez notre offre de <a href="/prestations/nettoyage-solaire">nettoyage de panneaux solaires</a> et, pour les exploitants, de <a href="/nettoyage-robotise-centrale-photovoltaique">nettoyage robotisé de centrale photovoltaïque</a>.</p>
 <p><strong>Un site à nettoyer ? <a href="/devis">Demandez un devis</a>, établi sous 24 h selon la surface, l'accès et l'encrassement.</strong></p>
 <p><em>Sources : FD Cuma 81, document de présentation du service de nettoyage de panneaux photovoltaïques par robot (juillet 2026) ; AIE PVPS Task 13, rapport T13-21:2022 « Soiling Losses: Impact on the Performance of Photovoltaic Power Plants » (janvier 2023) ; BARPI, ministère de la Transition écologique, Flash ARIA « Photovoltaïque en toiture des installations industrielles et agricoles » (septembre 2025) ; code du travail, articles R.4512-2 à R.4512-7 ; photovoltaique.info (HESPUL), opérations de maintenance préventive ; Selectra, nettoyage de panneaux solaires ; Bobex, coût d'entretien des panneaux solaires (Belgique, 2026) ; fiches techniques de fabricants de robots de nettoyage ; AIE PVPS, page de synthèse du rapport T13-21:2022 (janvier 2023) ; SDES, tableau de bord solaire photovoltaïque, quatrième trimestre 2025 ; code du travail, article R.4544-9, et norme NF C 18-510.</em></p>
 `,
@@ -551,7 +553,7 @@ export const blogPosts: BlogPost[] = [
     image: "/images/robot-vue-aerienne.jpg",
     category: "Énergie Solaire",
     date: "4 Novembre 2026",
-    contenuModifie: "9 Décembre 2026",
+    contenuModifie: "30 Décembre 2026",
     readTime: "9 min",
     badge: "bg-amber-50 text-amber-600",
     title: "Nettoyage robotisé d'une centrale solaire au sol : méthode, préparation du site et choix du prestataire",
@@ -668,7 +670,7 @@ export const blogPosts: BlogPost[] = [
 <p>Une eau filtrée, sans détergent, à une pression compatible avec la notice des modules. Une eau calcaire laisse des traces et un produit mal rincé retient la poussière. L'approvisionnement (point d'eau, borne ou citerne) se prévoit avant l'intervention.</p>
 
 <h2>Notre approche</h2>
-<p>Basés à Montpellier, nous nettoyons toutes nos centrales solaires au robot, avec une brosse rotative souple et de l'eau filtrée, sans détergent, jusqu'à 1 200 m² par heure. Chaque intervention est précédée d'un repérage par drone, réalisé par nos pilotes certifiés DGAC. Nous intervenons partout en France sur projet, en priorité en Occitanie et sur l'arc méditerranéen, et regroupons les sites d'un même portefeuille. Nos quatre chantiers de centrales au sol, 143 000 m² au total, sont présentés sur la page <a href="/realisations">réalisations</a>, et notre offre sur la page <a href="/prestations/nettoyage-solaire">nettoyage de panneaux solaires</a>.</p>
+<p>Basés à Montpellier, nous assurons le <a href="/nettoyage-robotise-centrale-photovoltaique">nettoyage robotisé de centrales photovoltaïques</a>, avec une brosse rotative souple et de l'eau filtrée, sans détergent, jusqu'à 1 200 m² par heure. Chaque intervention est précédée d'un repérage par drone, réalisé par nos pilotes certifiés DGAC. Nous intervenons partout en France sur projet, en priorité en Occitanie et sur l'arc méditerranéen, et regroupons les sites d'un même portefeuille. Nos quatre chantiers de centrales au sol, 143 000 m² au total, sont présentés sur la page <a href="/realisations">réalisations</a>, et notre offre sur la page <a href="/nettoyage-centrale-solaire">nettoyage de centrale solaire</a>.</p>
 <p><strong>Une centrale au sol à nettoyer ? <a href="/devis">Demandez un devis</a>, établi sous 24 h selon la surface, l'accès et l'encrassement.</strong></p>
 <p><em>Sources : AIE PVPS Task 13, rapport T13-21:2022 « Soiling Losses: Impact on the Performance of Photovoltaic Power Plants » (janvier 2023) ; norme IEC 62446-2:2020, maintenance des systèmes photovoltaïques raccordés au réseau ; BARPI, ministère de la Transition écologique, Flash ARIA « Photovoltaïque en toiture des installations industrielles et agricoles » (septembre 2025) ; code du travail, articles R.4512-2 à R.4512-7 ; photovoltaique.info (HESPUL), opérations de maintenance préventive (novembre 2024).</em></p>
 `,
@@ -902,6 +904,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "serre-photovoltaique-agricole-regles-lumiere-entretien",
+    contenuModifie: "30 Décembre 2026",
     related: [
       "agrivoltaisme-avantages-inconvenients",
       "agrivoltaisme-ovin-bovin-vigne-serres-entretien-panneaux",
@@ -989,7 +992,7 @@ export const blogPosts: BlogPost[] = [
 <p>C'est le contrat qui le fixe. L'exploitant des panneaux prend souvent en charge leur maintenance, mais le partage entre panneaux, parties transparentes et structure varie : il faut le vérifier avant de signer et avant de commander un nettoyage.</p>
 
 <h2>Notre approche</h2>
-<p>Basés à Montpellier, nous nettoyons les serres photovoltaïques : repérage par drone par nos pilotes certifiés DGAC, puis nettoyage par drone ou par robot à brosse rotative souple selon la structure, à l'eau filtrée et sans détergent. L'intervention se cale sur le calendrier de culture. Voir aussi notre page sur le <a href="/nettoyage-centrale-agrivoltaique">nettoyage de centrale agrivoltaïque</a> et nos chantiers de centrales au sol sur la page <a href="/realisations">réalisations</a>.</p>
+<p>Basés à Montpellier, nous assurons le <a href="/nettoyage-serres-photovoltaiques">nettoyage de serres photovoltaïques</a> : repérage par drone par nos pilotes certifiés DGAC, puis nettoyage par drone ou par robot à brosse rotative souple selon la structure, à l'eau filtrée et sans détergent. L'intervention se cale sur le calendrier de culture. Voir aussi notre page sur le <a href="/nettoyage-centrale-agrivoltaique">nettoyage de centrale agrivoltaïque</a> et nos chantiers de centrales au sol sur la page <a href="/realisations">réalisations</a>.</p>
 <p><strong>Des serres photovoltaïques à entretenir ? <a href="/devis">Demandez un devis</a>, établi sous 24 h selon la surface, l'accès et l'encrassement.</strong></p>
 <p><em>Sources : instruction technique DGPE/SDPE/2025-93 du 18 février 2025, « Application des dispositions réglementaires relatives aux installations agrivoltaïques et photovoltaïques au sol dans les espaces naturels, agricoles et forestiers » (ministère de l'Agriculture) ; code de l'énergie, articles L.314-36 et R.314-116 ; code de l'urbanisme, articles L.111-27, L.111-28, L.111-29, R.111-62 et R.111-63 ; décret n° 2024-318 du 8 avril 2024 ; « Serres photovoltaïques : entre l'ombre et la lumière », Réussir Fruits &amp; Légumes, repris par Pleinchamp (mai 2018), citant l'INRA, l'Aprel et le CTIFL ; AIE PVPS, rapport T13-21:2022 sur l'encrassement.</em></p>
 `,
@@ -1076,6 +1079,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "nettoyer-panneaux-solaires-karcher-eau-osmosee-methode",
+    contenuModifie: "30 Décembre 2026",
     related: [
       "nettoyage-centrale-solaire-saone-et-loire",
       "panneaux-solaires-rendement-perdu-apres-ete",
@@ -1088,7 +1092,7 @@ export const blogPosts: BlogPost[] = [
     badge: "bg-amber-50 text-amber-600",
     title: "Nettoyer des panneaux solaires : Kärcher, eau osmosée, savon… ce qui marche et ce qui abîme",
     excerpt: "Haute pression, eau du robinet, liquide vaisselle, brosse de voiture : les réflexes les plus courants sont souvent ceux qui abîment les panneaux ou laissent des traces. Ce qui fonctionne vraiment, à quel moment nettoyer, les règles de sécurité, et quand faire appel à un professionnel.",
-    metaTitle: "Nettoyer ses panneaux solaires : Kärcher, eau",
+    metaTitle: "Nettoyer ses panneaux solaires : Kärcher ou pas ?",
     metaDescription: "Peut-on nettoyer des panneaux solaires au Kärcher ? Eau osmosée, savon, brosse, bon moment, sécurité : ce qui marche, ce qui abîme, quand appeler un pro.",
     content: `
 <p><strong>Des panneaux solaires se nettoient à l'eau douce ou déminéralisée, avec une brosse souple, à basse pression et panneaux froids. Le nettoyeur haute pression utilisé de près, les détergents et les brosses dures sont à éviter : ils peuvent abîmer les joints et le traitement du verre, et compromettre la garantie du fabricant.</strong> Voici le détail, méthode par méthode, puis les cas où il vaut mieux confier le travail à un professionnel.</p>
@@ -1473,7 +1477,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "nettoyage-en-hauteur-drone",
-    contenuModifie: "4 Novembre 2026",
+    contenuModifie: "30 Décembre 2026",
     related: [
       "reglementation-drone-sts-01-sts-02",
       "nettoyage-facade-drone-vs-echafaudage",
@@ -1519,8 +1523,8 @@ export const blogPosts: BlogPost[] = [
 <p>C'est exactement ce que demande la logique du Code du travail : supprimer l'exposition plutôt que la protéger. La sécurité se gère au sol, avec une zone balisée pendant le vol pour tenir les passants à l'écart.</p>
 <p>Le drone convient à la plupart des surfaces en hauteur :</p>
 <ul>
-  <li><strong>Façades et vitrages</strong> de bâtiments tertiaires, hôtels, commerces ;</li>
-  <li><strong>Bardages</strong> d'usines et d'entrepôts, sans fermer les quais ;</li>
+  <li><strong>Façades et <a href="/nettoyage-facade-vitree-drone">vitrages</a></strong> de bâtiments tertiaires, hôtels, commerces ;</li>
+  <li><strong><a href="/nettoyage-bardage-industriel">Bardages</a></strong> d'usines et d'entrepôts, sans fermer les quais ;</li>
   <li><strong>Toitures</strong> : démoussage et hydrofuge sans marcher sur les tuiles ;</li>
   <li><strong>Panneaux solaires en toiture</strong>, difficiles d'accès ou sur couverture fragile.</li>
 </ul>
@@ -1623,6 +1627,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "apsad-d20-assurance-photovoltaique-ce-qui-change",
+    contenuModifie: "30 Décembre 2026",
     related: [
       "prix-negatifs-electricite-seuil-arret-centrale-photovoltaique",
       "nettoyage-centrale-solaire-saone-et-loire",
@@ -1638,6 +1643,8 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "APSAD D20 et Q20 : ce que l'assureur exige",
     metaDescription: "Le référentiel APSAD D20 s'applique depuis le 1er septembre 2026. Thermographie, contrôle Q20, documentation : ce que les assureurs regardent désormais.",
     content: `
+<p><strong>L'APSAD D20 est le référentiel de prévention des risques des installations photovoltaïques, édité par le CNPP et applicable dans sa nouvelle édition depuis le 1er septembre 2026. Ce n'est pas une loi, mais l'assureur peut s'y référer. Il s'appuie sur la thermographie, sur une documentation complète et sur le compte rendu de contrôle Q20, délivré par un opérateur certifié par le CNPP.</strong></p>
+
 <h2>Un référentiel de prévention entré en application le 1er septembre 2026</h2>
 <p>Le référentiel <strong>APSAD D20</strong> encadre la prévention des risques sur les installations photovoltaïques, et en premier lieu le risque d'incendie. Il est édité par le <strong>CNPP</strong>, l'organisme de référence en prévention et protection contre les risques, sous la marque APSAD reconnue par les assureurs.</p>
 <p>Une nouvelle édition, datée de septembre 2025, remplace la version de 2013. Elle est <strong>applicable depuis le 1<sup>er</sup> septembre 2026</strong>. Elle s'accompagne du <strong>compte rendu de contrôle Q20</strong>, le document qui formalise toute vérification, initiale ou périodique, d'une installation au regard du référentiel.</p>
@@ -1665,7 +1672,8 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Tout le monde ne peut pas délivrer un compte rendu Q20.</strong> Les contrôles doivent être réalisés par des opérateurs titulaires d'un certificat de compétence délivré par le CNPP. Avant de confier un contrôle, il est donc utile de vérifier cette qualification.</p>
 
 <h2>Encrassement et points chauds : un lien à connaître</h2>
-<p>Le référentiel D20 ne traite pas du nettoyage des modules. Un phénomène physique mérite toutefois d'être connu des exploitants : un dépôt localisé, comme une fiente d'oiseau, une feuille ou un amas de poussière, ombrage une partie de cellule et peut provoquer un échauffement local, appelé point chaud. C'est précisément le type d'anomalie qu'une thermographie des modules met en évidence.</p>
+<p>Le référentiel D20 ne traite pas du nettoyage des modules. Un phénomène physique mérite toutefois d'être connu des exploitants : un dépôt localisé, comme une fiente d'oiseau, une feuille ou un amas de poussière, ombrage une partie de cellule et peut provoquer un échauffement local, appelé point chaud. C'est précisément le type d'anomalie qu'une <a href="/thermographie-panneaux-photovoltaiques-drone">thermographie de panneaux photovoltaïques par drone</a> met en évidence.</p>
+<p>Le nettoyage retire ces dépôts. Un passage documenté, avec photos et compte rendu, complète aussi le carnet de maintenance : voir le <a href="/contrat-nettoyage-centrale-photovoltaique">contrat de nettoyage de centrale photovoltaïque</a>.</p>
 
 <h2>Ce qu'un exploitant peut préparer dès maintenant</h2>
 <ul>
@@ -1685,6 +1693,10 @@ export const blogPosts: BlogPost[] = [
 <p>Un opérateur titulaire d'un certificat de compétence délivré par le CNPP. C'est ce document qui constitue la preuve de contrôle au regard du référentiel.</p>
 <h3>La thermographie des modules est-elle obligatoire ?</h3>
 <p>Elle est facultative par défaut dans le D20, contrairement à celle des parties courant alternatif et courant continu. Le prescripteur, souvent l'assureur, peut toutefois l'exiger.</p>
+
+<h2>Ce que nous faisons, et ce que nous ne faisons pas</h2>
+<p>Ellipsys Solutions réalise par drone la thermographie des modules, facultative par défaut dans le D20 mais que l'assureur peut demander, et nettoie les panneaux au robot ou au drone. Le compte rendu Q20, lui, relève d'un opérateur certifié par le CNPP : nous ne le délivrons pas. Voir aussi notre page sur le <a href="/nettoyage-centrale-solaire">nettoyage de centrale solaire</a>.</p>
+<p><strong>Un contrôle d'assurance à préparer ? <a href="/devis">Demandez un devis</a> de thermographie ou de nettoyage, établi sous 24 h.</strong></p>
 
 <h2>Sources</h2>
 <ul>
@@ -1850,6 +1862,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "nettoyage-bardage-panneaux-solaires-usine-2-en-1",
+    contenuModifie: "30 Décembre 2026",
     image: "/images/bardagetoit.png",
     category: "Façades & Bardages",
     date: "12 Septembre 2026",
@@ -1870,12 +1883,12 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Le bardage encrassé : bien plus qu'une question d'image</h2>
 <p>Un bardage sale n'est pas qu'un problème esthétique, même si, pour un site qui reçoit des clients, des investisseurs ou des candidats, l'image compte. L'encrassement retient l'humidité et les polluants au contact du revêtement, ce qui accélère son vieillissement et peut, à terme, dégrader la protection anticorrosion. Un entretien régulier prolonge la durée de vie du bardage et évite un ravalement bien plus coûteux.</p>
-<p>Le nettoyage par drone permet de traiter des <strong>grandes hauteurs et de longues linéaires de façade sans échafaudage ni nacelle</strong>, donc sans immobiliser une partie du site ni bloquer les accès poids lourds.</p>
+<p>Le <a href="/nettoyage-bardage-industriel">nettoyage de bardage industriel par drone</a> permet de traiter des <strong>grandes hauteurs et de longues linéaires de façade sans échafaudage ni nacelle</strong>, donc sans immobiliser une partie du site ni bloquer les accès poids lourds.</p>
 
 <h2>Les panneaux solaires en toiture : un rendement qui s'érode en silence</h2>
 <p>Sur un site industriel, les panneaux photovoltaïques sont exposés à un cocktail particulièrement salissant : poussières de process, films gras liés aux gaz d'échappement et à la circulation, poussières agricoles en périphérie, et sable saharien plusieurs fois par an en Occitanie. Là où la perte moyenne mondiale se situe entre 3 et 5 % (AIE PVPS), elle peut atteindre <strong>20 à 30 % dans ces environnements contraignants</strong>.</p>
 <p>Le problème, c'est que cette perte est <strong>invisible</strong> : la centrale continue de produire, simplement moins bien. Sur une grande toiture, quelques pourcents de rendement représentent un manque à gagner réel, chaque mois, sur toute l'année.</p>
-<p>Notre robot de nettoyage traite les grandes surfaces de panneaux à un rythme de <strong>1 200 m²/h</strong>, à l'eau filtrée et sans détergent, sans rayer les cellules et sans annuler les garanties constructeur.</p>
+<p>Pour le <a href="/nettoyage-panneaux-solaires-toiture-industrielle">nettoyage de panneaux solaires en toiture industrielle</a>, notre robot traite les grandes surfaces à un rythme de <strong>1 200 m²/h</strong>, à l'eau filtrée et sans détergent, sans rayer les cellules et sans annuler les garanties constructeur.</p>
 
 <h2>Le « 2 en 1 » : une seule intervention pour les deux</h2>
 <p>C'est là tout l'intérêt de notre approche. Puisque nous maîtrisons à la fois le <strong>drone</strong> (pour le bardage et les façades) et le <strong>robot</strong> (pour les panneaux en toiture), nous traitons les deux surfaces lors d'un même passage sur votre site. Les avantages sont concrets :</p>
@@ -1907,7 +1920,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Un seul prestataire pour vos extérieurs industriels, en Occitanie</h2>
 <p>Basés à Montpellier, nous intervenons sur les sites industriels et logistiques de l'Hérault, du Gard et de toute l'Occitanie. Si votre site cumule un bardage à entretenir et des panneaux solaires en toiture, parlons-en : une seule intervention peut traiter les deux.</p>
-<p><strong>Audit gratuit de votre site et devis sous 24 h, appelez le 04 67 20 97 09 ou demandez à être rappelé.</strong></p>
+<p><strong>Audit gratuit de votre site et <a href="/devis">devis sous 24 h</a>, ou appelez le 04 67 20 97 09.</strong></p>
 `,
   },
   {
@@ -2011,6 +2024,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "demoussage-toiture-automne-bon-moment",
+    contenuModifie: "30 Décembre 2026",
     image: "/images/drone-toiture-intervention.png",
     category: "Toiture & Traitement",
     date: "8 Septembre 2026",
@@ -2035,7 +2049,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>La bonne méthode : par drone, sans monter sur le toit</h2>
 <p>Le démoussage traditionnel implique de faire circuler un opérateur sur votre toiture. Sur des tuiles anciennes ou fragiles (tuile canal, ardoise), ce piétinement casse et déplace des tuiles, la réparation coûte parfois plus cher que le démoussage lui-même.</p>
-<p>Notre méthode supprime ce risque : nous appliquons le traitement <strong>par drone, depuis le sol</strong>.</p>
+<p>Notre méthode supprime ce risque : nous appliquons le traitement <strong>par drone, depuis le sol</strong>. Le vol obéit à des règles précises, résumées dans notre page sur la <a href="/reglementation-demoussage-drone">réglementation du démoussage par drone</a>.</p>
 <ul>
   <li><strong>Aucun poids sur la toiture</strong> : pas de tuile fragilisée, pas de casse.</li>
   <li><strong>Produit biocide autorisé</strong>, appliqué par des applicateurs certifiés Certibiocide, uniformément sur toute la surface, y compris les zones difficiles d'accès.</li>
@@ -2060,8 +2074,8 @@ export const blogPosts: BlogPost[] = [
 <p>Le prix dépend de la surface, de la pente, de l'état d'encrassement et du choix démoussage seul ou avec hydrofuge. Nous établissons un devis gratuit sous 24 h, sans frais de déplacement sur Montpellier et sa région.</p>
 
 <h2>Intervention en Occitanie</h2>
-<p>Basés à Montpellier, nous démoussons les toitures dans l'Hérault, le Gard et toute l'Occitanie. Ne laissez pas la mousse passer l'hiver sur vos tuiles : c'est maintenant, avant les grandes pluies, que le traitement est le plus efficace.</p>
-<p><strong>Devis gratuit sous 24 h, appelez le 04 67 20 97 09 ou demandez à être rappelé.</strong></p>
+<p>Basés à Montpellier, nous assurons le <a href="/prestations/traitement-toiture">démoussage de toiture par drone</a> dans l'<a href="/intervention/herault-34">Hérault</a>, le Gard et toute l'Occitanie, sur les maisons comme sur les <a href="/nettoyage-toiture-agricole">toitures agricoles</a>. Ne laissez pas la mousse passer l'hiver sur vos tuiles : c'est maintenant, avant les grandes pluies, que le traitement est le plus efficace.</p>
+<p><strong><a href="/devis">Devis gratuit</a> sous 24 h, ou appelez le 04 67 20 97 09.</strong></p>
 `,
   },
   {
@@ -2229,7 +2243,7 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "nettoyage-facade-drone-vs-echafaudage",
-    contenuModifie: "7 Décembre 2026",
+    contenuModifie: "30 Décembre 2026",
     related: [
       "reglementation-drone-sts-01-sts-02",
       "thermographie-drone-decret-tertiaire",
@@ -2282,6 +2296,8 @@ export const blogPosts: BlogPost[] = [
   <li><strong>Délai total pour 2 façades de 500 m²</strong> : 1 à 2 jours</li>
   <li><strong>Budget</strong> : sur <a href="/devis">devis gratuit</a>, sans location d'échafaudage ni de nacelle à ajouter</li>
 </ul>
+
+<p>Pour aller plus loin : notre page sur le <a href="/nettoyage-facade-drone">nettoyage de façade par drone</a> et celle sur le <a href="/nettoyage-facade-vitree-drone">nettoyage de façade vitrée</a>.</p>
 
 <h2>Le drone Chronos : comment ça fonctionne ?</h2>
 <p>Le Drone Chronos est un système propriétaire développé spécifiquement pour les interventions de nettoyage en façade. Il intègre :</p>

@@ -162,6 +162,7 @@ export default function Page() {
         { href: "/thermographie-panneaux-photovoltaiques-drone", label: "Thermographie de panneaux photovoltaïques" },
         { href: "/nettoyage-centrale-solaire", label: "Nettoyage de centrale solaire" },
         { href: "/nettoyage-toiture-agricole", label: "Nettoyage et démoussage de toiture agricole" },
+        { href: "/nettoyage-serres-photovoltaiques", label: "Nettoyage de serres photovoltaïques" },
       ]}
     />
   );

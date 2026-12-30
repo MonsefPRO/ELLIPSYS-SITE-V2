@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
 };
 
-const devisUrl = "/devis?from=herault-34";
+const devisUrl = "/devis#from=herault-34";
 
 const faqs = [
   {

@@ -155,6 +155,7 @@ export default function Page() {
         { href: "/contrat-nettoyage-centrale-photovoltaique", label: "Contrat de nettoyage de centrale" },
         { href: "/nettoyage-centrale-agrivoltaique", label: "Centrales agrivoltaïques" },
         { href: "/nettoyage-centrale-photovoltaique-paca", label: "Centrales en PACA" },
+        { href: "/nettoyage-centrale-photovoltaique-normandie", label: "Centrales en Normandie" },
       ]}
     />
   );

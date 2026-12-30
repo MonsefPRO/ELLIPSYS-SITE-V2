@@ -167,6 +167,7 @@ export default function Page() {
       liensConnexes={[
         { href: "/nettoyage-centrale-solaire", label: "Nettoyage de centrale solaire" },
         { href: "/nettoyage-centrale-photovoltaique-occitanie", label: "Centrales en Occitanie" },
+        { href: "/nettoyage-centrale-photovoltaique-normandie", label: "Centrales en Normandie" },
         { href: "/thermographie-panneaux-photovoltaiques-drone", label: "Thermographie photovoltaïque" },
       ]}
     />

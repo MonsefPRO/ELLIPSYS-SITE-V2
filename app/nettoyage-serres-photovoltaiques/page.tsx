@@ -148,6 +148,7 @@ export default function Page() {
       liensConnexes={[
         { href: "/nettoyage-centrale-agrivoltaique", label: "Nettoyage de centrale agrivoltaïque" },
         { href: "/nettoyage-panneaux-solaires-hangar-agricole", label: "Panneaux sur hangar agricole" },
+        { href: "/nettoyage-toiture-agricole", label: "Nettoyage de toiture agricole" },
         { href: "/contrat-nettoyage-centrale-photovoltaique", label: "Contrat de nettoyage photovoltaïque" },
         { href: "/blog/agrivoltaisme-ovin-bovin-vigne-serres-entretien-panneaux", label: "Ovin, bovin, vigne, serres : l'entretien des panneaux" },
       ]}

@@ -71,7 +71,12 @@ export default function DevisPage() {
   // → boost conversion sur traffic payant (Google Ads, Meta, LinkedIn, etc.)
   useEffect(() => {
     if (typeof window === "undefined") return;
-    const params = new URLSearchParams(window.location.search);
+    // Les liens internes passent leurs paramètres après # : Google ne voit alors
+    // qu'une seule URL /devis, au lieu d'une copie par provenance (alerte GSC
+    // « Autre page avec balise canonique correcte » du 20/12/2026).
+    // Les annonces et campagnes continuent d'utiliser ?service=…&utm_…, prioritaire.
+    const params = new URLSearchParams(window.location.hash.slice(1));
+    new URLSearchParams(window.location.search).forEach((v, k) => params.set(k, v));
     const serviceParam = params.get("service");
     const clientTypeParam = params.get("clientType");
 

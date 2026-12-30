@@ -131,6 +131,7 @@ export default function Page() {
       liensConnexes={[
         { href: "/demoussage-toiture-beziers", label: "Démoussage de toiture à Béziers" },
         { href: "/demoussage-toiture-montpellier", label: "Démoussage de toiture à Montpellier" },
+        { href: "/demoussage-toiture-marseille", label: "Démoussage de toiture à Marseille" },
         { href: "/hydrofuge-toiture-montpellier", label: "Hydrofuge de toiture" },
       ]}
     />

@@ -53,15 +53,15 @@ export default async function HauteExigencePage() {
   const avantages = [
     {
       title: isEn ? "Strict contamination risk control (NF EN 1672-2)" : "Maîtrise stricte des risques de contamination (NF EN 1672-2)",
-      desc: isEn ? "We enforce strict contamination risk control. Our interventions comply with the directives linked to the NF EN 1672-2 standard by guaranteeing the hygiene and perfect cleanability of your external infrastructure (silos, roofs, ventilation systems)." : "Nous imposons une maitrise stricte des risques de contamination. Nos interventions respectent les directives liees a la norme NF EN 1672-2 en garantissant l'hygiene et la nettoyabilite parfaite de vos infrastructures exterieures (silos, toitures, systemes de ventilation).",
+      desc: isEn ? "We enforce strict contamination risk control. Our interventions comply with the directives linked to the NF EN 1672-2 standard by guaranteeing the hygiene and perfect cleanability of your external infrastructure (silos, roofs, ventilation systems)." : "Nous imposons une maîtrise stricte des risques de contamination. Nos interventions respectent les directives liées à la norme NF EN 1672-2 en garantissant l'hygiène et la nettoyabilité parfaite de vos infrastructures extérieures (silos, toitures, systèmes de ventilation).",
     },
     {
       title: isEn ? "FOD compliance for Aeronautics" : "Conformité FOD pour l'Aéronautique",
-      desc: isEn ? "We guarantee precision cleaning of your infrastructure (assembly buildings, warehouses, aeronautical hangars), meeting the strict cleanliness and safety standards (FOD, Foreign Object Debris) required by the sector." : "Nous garantissons un nettoyage de precision de vos infrastructures (batiments d'assemblage, entrepots, hangars aeronautiques), repondant aux normes de proprete et de securite strictes (FOD - Foreign Object Debris) exigees par le secteur.",
+      desc: isEn ? "We guarantee precision cleaning of your infrastructure (assembly buildings, warehouses, aeronautical hangars), meeting the strict cleanliness and safety standards (FOD, Foreign Object Debris) required by the sector." : "Nous garantissons un nettoyage de précision de vos infrastructures (bâtiments d'assemblage, entrepôts, hangars aéronautiques), répondant aux normes de propreté et de sécurité strictes (FOD - Foreign Object Debris) exigées par le secteur.",
     },
     {
       title: isEn ? "Safety Data Sheet provided after each intervention" : "Fiche de Données de Sécurité fournie à l'issue de chaque intervention",
-      desc: isEn ? "We provide Safety Data Sheets (SDS) for our biocide products or use filtered water to comply with your quality processes. Complete documentation is delivered immediately after each intervention." : "Nous fournissons les Fiches de Donnees de Securite (FDS) de nos produits biocides ou utilisons de l'eau filtree pour respecter vos process qualite. La documentation complète est remise immédiatement après chaque intervention.",
+      desc: isEn ? "We provide Safety Data Sheets (SDS) for our biocide products or use filtered water to comply with your quality processes. Complete documentation is delivered immediately after each intervention." : "Nous fournissons les Fiches de Données de Sécurité (FDS) de nos produits biocides ou utilisons de l'eau filtrée pour respecter vos process qualité. La documentation complète est remise immédiatement après chaque intervention.",
     },
     {
       title: isEn ? "No ground footprint, guaranteed continuity of your operations" : "Aucune emprise au sol, continuité de vos activités garantie",
@@ -79,22 +79,22 @@ export default async function HauteExigencePage() {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-orange-500/20 border border-brand-orange-500/50 text-brand-orange-400 font-medium text-base mb-6">
-              {isEn ? "Pharma · Food Industry · Aeronautics" : "Pharma · Agroalimentaire · Aeronautique"}
+              {isEn ? "Pharma · Food Industry · Aeronautics" : "Pharma · Agroalimentaire · Aéronautique"}
             </div>
             <h1 className="text-4xl lg:text-6xl font-black mb-6 leading-tight">
-              {isEn ? "High-Demand" : "Secteurs a"}{" "}
+              {isEn ? "High-Demand" : "Secteurs à"}{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange-400 to-amber-400">
                 {isEn ? "Sectors" : "Haute Exigence"}
               </span>
             </h1>
             <p className="text-xl text-brand-orange-300 font-semibold mb-4 italic">
-              {isEn ? "Bespoke protocols for Food Industry, Pharma and Aeronautics." : "Des protocoles sur-mesure pour l'Agroalimentaire, la Pharma et l'Aeronautique."}
+              {isEn ? "Bespoke protocols for Food Industry, Pharma and Aeronautics." : "Des protocoles sur-mesure pour l'Agroalimentaire, la Pharma et l'Aéronautique."}
             </p>
           </div>
         </div>
       </section>
 
-      <ExpertQuoteSide quote={isEn ? "In sensitive environments, exterior cleanliness is not optional, it is an unavoidable regulatory standard. Our products and protocols are selected to meet the strictest standards of the sector." : "Dans les environnements sensibles, la proprete exterieure n'est pas une option, c'est un standard reglementaire incontournable. Nos produits et protocoles sont selectionnes pour repondre aux normes les plus strictes du secteur."} />
+      <ExpertQuoteSide quote={isEn ? "In sensitive environments, exterior cleanliness is not optional, it is an unavoidable regulatory standard. Our products and protocols are selected to meet the strictest standards of the sector." : "Dans les environnements sensibles, la propreté extérieure n'est pas une option, c'est un standard réglementaire incontournable. Nos produits et protocoles sont sélectionnés pour répondre aux normes les plus strictes du secteur."} />
 
       {/* SECTION 1 : INTRO IMAGE SPLIT */}
       <section className="py-20 bg-white">
@@ -119,7 +119,7 @@ export default async function HauteExigencePage() {
                 <TestTube className="w-3.5 h-3.5" /> {isEn ? "Regulatory cleanliness" : "Propreté réglementaire"}
               </div>
               <h2 className="text-3xl font-bold text-slate-900 mb-4">
-                {isEn ? "In sensitive environments, exterior cleanliness is an unavoidable standard to prevent cross-contamination." : "Dans les environnements sensibles, la proprete exterieure est un standard d'exigence incontournable pour eviter les contaminations croisees."}
+                {isEn ? "In sensitive environments, exterior cleanliness is an unavoidable standard to prevent cross-contamination." : "Dans les environnements sensibles, la propreté extérieure est un standard d'exigence incontournable pour éviter les contaminations croisées."}
               </h2>
               <p className="text-slate-600 leading-relaxed mb-6">
                 {isEn
@@ -130,7 +130,7 @@ export default async function HauteExigencePage() {
                 <span className="text-brand-orange-500 text-4xl font-bold leading-none -mt-1 select-none shrink-0">&ldquo;</span>
                 <div>
                   <p className="text-xs font-black text-brand-orange-500 uppercase tracking-widest mb-2">{isEn ? "Expert Opinion" : "Avis Expert"}</p>
-                  <p className="text-slate-700 text-sm leading-relaxed italic">{isEn ? "In sensitive environments, exterior cleanliness is not optional, it is an unavoidable regulatory standard. Our products and protocols are selected to meet the strictest standards of the sector." : "Dans les environnements sensibles, la proprete exterieure n'est pas une option, c'est un standard reglementaire incontournable. Nos produits et protocoles sont selectionnes pour repondre aux normes les plus strictes du secteur."}</p>
+                  <p className="text-slate-700 text-sm leading-relaxed italic">{isEn ? "In sensitive environments, exterior cleanliness is not optional, it is an unavoidable regulatory standard. Our products and protocols are selected to meet the strictest standards of the sector." : "Dans les environnements sensibles, la propreté extérieure n'est pas une option, c'est un standard réglementaire incontournable. Nos produits et protocoles sont sélectionnés pour répondre aux normes les plus strictes du secteur."}</p>
                 </div>
               </div>
             </div>
@@ -183,7 +183,7 @@ export default async function HauteExigencePage() {
             </div>
             <div className="space-y-4">
               <h3 className="text-xl font-bold text-slate-900 flex items-center gap-3">
-                <Plane className="w-6 h-6 text-brand-orange-500" /> {isEn ? "Aeronautics" : "Aeronautique"}
+                <Plane className="w-6 h-6 text-brand-orange-500" /> {isEn ? "Aeronautics" : "Aéronautique"}
               </h3>
               <p className="text-slate-600 leading-relaxed text-sm">
                 {isEn
@@ -214,7 +214,7 @@ export default async function HauteExigencePage() {
           <TestTube className="w-10 h-10 text-brand-orange-400 mx-auto mb-6" />
           <h2 className="text-3xl font-bold text-white mb-6">{isEn ? "Schedule an intervention on your site" : "Planifier une intervention sur votre site"}</h2>
           <p className="text-slate-300 mb-10 text-lg">
-            {isEn ? "We provide SDS for our biocide products or use filtered water to comply with your quality processes." : "Nous fournissons les FDS de nos produits biocides ou utilisons de l'eau filtree pour respecter vos process qualite."}
+            {isEn ? "We provide SDS for our biocide products or use filtered water to comply with your quality processes." : "Nous fournissons les FDS de nos produits biocides ou utilisons de l'eau filtrée pour respecter vos process qualité."}
           </p>
           <Link href="/devis" className="inline-flex items-center gap-2 px-10 py-5 bg-gradient-to-r from-brand-orange-500 to-red-600 text-white rounded-xl font-bold text-lg hover:scale-105 transition-transform shadow-2xl">
             {isEn ? "Schedule an intervention" : "Planifier une intervention"} <ChevronRight className="w-5 h-5" />

@@ -242,6 +242,7 @@ export default function Page() {
         { href: "/contrat-nettoyage-centrale-photovoltaique", label: "Contrat de nettoyage de centrale" },
         { href: "/nettoyage-centrale-agrivoltaique", label: "Centrales agrivoltaïques" },
         { href: "/nettoyage-centrale-photovoltaique-paca", label: "Centrales en PACA" },
+        { href: "/nettoyage-centrale-photovoltaique-normandie", label: "Centrales en Normandie" },
         { href: "/nettoyage-robotise-centrale-photovoltaique", label: "Nettoyage robotisé de centrale" },
         { href: "/blog/nettoyer-panneaux-solaires-karcher-eau-osmosee-methode", label: "Quelle eau pour nettoyer des panneaux solaires" },
         { href: "/blog/nettoyage-centrale-solaire-saone-et-loire", label: "Chantier de centrales en Saône-et-Loire" },

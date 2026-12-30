@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
 };
 
-const devisUrl = "/devis?from=reglementation-demoussage";
+const devisUrl = "/devis#from=reglementation-demoussage";
 
 const essentiel = [
   "Le vol se fait en catégorie « spécifique » du règlement européen (UE) 2019/947, en pratique sous le scénario standard STS-01 avec un drone de classe C5.",
